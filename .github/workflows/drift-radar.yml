@@ -1,0 +1,42 @@
+name: Upstream Drift Radar
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  drift-radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.33.2
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile || pnpm install
+      - name: Run Drift Radar (token-only, both directions)
+        id: radar
+        run: |
+          set -o pipefail
+          npx tsx scripts/drift-radar.ts --fail-on-drift | tee drift-report.json
+      - name: Open an issue when drift is found or a source fails
+        if: failure() && steps.radar.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          {
+            echo "Drift Radar reported drift or a failed source on $(date -u +%Y-%m-%d)."
+            echo
+            echo '```json'
+            head -c 60000 drift-report.json
+            echo '```'
+          } > body.md
+          gh issue create --title "Drift Radar: upstream code lists changed or could not be checked" --body-file body.md

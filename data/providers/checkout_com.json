@@ -1,0 +1,1921 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "checkout_com",
+  "provider_display_name": "Checkout.com Response Codes",
+  "official_total": 259,
+  "sources_consulted": [
+    "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+  ],
+  "entries": [
+    {
+      "provider": "checkout_com",
+      "code": "10000",
+      "normalized_code": "10000",
+      "label": "Approved",
+      "description": "Checkout.com 5-digit code 10000: Approved.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "10010",
+      "normalized_code": "10010",
+      "label": "Partially Approved",
+      "description": "Checkout.com 5-digit code 10010: Partially Approved.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20001",
+      "normalized_code": "20001",
+      "label": "Refer to Card Issuer",
+      "description": "Checkout.com 5-digit code 20001: Refer to Card Issuer.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20003",
+      "normalized_code": "20003",
+      "label": "Invalid Merchant",
+      "description": "Checkout.com 5-digit code 20003: Invalid Merchant.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20005",
+      "normalized_code": "20005",
+      "label": "Do Not Honor",
+      "description": "Checkout.com 5-digit code 20005: Do Not Honor.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20006",
+      "normalized_code": "20006",
+      "label": "Error",
+      "description": "Checkout.com 5-digit code 20006: Error.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "06",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20012",
+      "normalized_code": "20012",
+      "label": "Invalid Transaction",
+      "description": "Checkout.com 5-digit code 20012: Invalid Transaction.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20013",
+      "normalized_code": "20013",
+      "label": "Invalid Value / Amount",
+      "description": "Checkout.com 5-digit code 20013: Invalid Value / Amount.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20014",
+      "normalized_code": "20014",
+      "label": "Invalid account number",
+      "description": "Checkout.com 5-digit code 20014: Invalid Card Number.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20015",
+      "normalized_code": "20015",
+      "label": "Transaction cannot be processed through debit network",
+      "description": "Checkout.com response code 20015: Transaction cannot be processed through debit network. Route the transaction to the card's signature network.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20019",
+      "normalized_code": "20019",
+      "label": "Re-enter Transaction",
+      "description": "Checkout.com 5-digit code 20019: Re-enter Transaction.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "19",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20030",
+      "normalized_code": "20030",
+      "label": "Format Error",
+      "description": "Checkout.com 5-digit code 20030: Format Error.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20051",
+      "normalized_code": "20051",
+      "label": "Insufficient Funds",
+      "description": "Checkout.com 5-digit code 20051: Insufficient Funds.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20052",
+      "normalized_code": "20052",
+      "label": "No Checking Account",
+      "description": "Checkout.com 5-digit code 20052: No Checking Account.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "52",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20053",
+      "normalized_code": "20053",
+      "label": "No Savings Account",
+      "description": "Checkout.com 5-digit code 20053: No Savings Account.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "53",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20054",
+      "normalized_code": "20054",
+      "label": "Expired Card",
+      "description": "Checkout.com 5-digit code 20054: Expired Card.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20055",
+      "normalized_code": "20055",
+      "label": "Incorrect PIN",
+      "description": "Checkout.com 5-digit code 20055: Incorrect PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20057",
+      "normalized_code": "20057",
+      "label": "Transaction Not Permitted to Cardholder",
+      "description": "Checkout.com 5-digit code 20057: Transaction Not Permitted to Cardholder.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20058",
+      "normalized_code": "20058",
+      "label": "Transaction Not Permitted to Terminal",
+      "description": "Checkout.com 5-digit code 20058: Transaction Not Permitted to Terminal.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20059",
+      "normalized_code": "20059",
+      "label": "Suspected Fraud",
+      "description": "Checkout.com 5-digit code 20059: Suspected Fraud.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20061",
+      "normalized_code": "20061",
+      "label": "Activity Amount Limit Exceeded",
+      "description": "Checkout.com 5-digit code 20061: Activity Amount Limit Exceeded.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20062",
+      "normalized_code": "20062",
+      "label": "Restricted Card",
+      "description": "Checkout.com 5-digit code 20062: Restricted Card.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20063",
+      "normalized_code": "20063",
+      "label": "Security Violation",
+      "description": "Checkout.com 5-digit code 20063: Security Violation.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20065",
+      "normalized_code": "20065",
+      "label": "Exceeds Withdrawal Frequency Limit",
+      "description": "Checkout.com response code 20065: Exceeds Withdrawal Frequency Limit. The issuer declined the payment.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20075",
+      "normalized_code": "20075",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "Checkout.com 5-digit code 20075: Allowable PIN Tries Exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20078",
+      "normalized_code": "20078",
+      "label": "Blocked at first use",
+      "description": "Checkout.com 5-digit code 20078: Blocked, First Used / Not Activated.",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20082",
+      "normalized_code": "20082",
+      "label": "No security model",
+      "description": "Checkout.com response code 20082: No security model. Also covers PIN cryptographic errors and negative CAM, dCVV, iCVV or CVV results.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "82",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20087",
+      "normalized_code": "20087",
+      "label": "Bad track data (invalid CVV and/or expiry date)",
+      "description": "Checkout.com response code 20087: Bad track data (invalid CVV and/or expiry date). Check the card details and retry.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20091",
+      "normalized_code": "20091",
+      "label": "Issuer or Switch Inoperative",
+      "description": "Checkout.com 5-digit code 20091: Issuer or Switch Inoperative.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20092",
+      "normalized_code": "20092",
+      "label": "Destination Not Found for Routing",
+      "description": "Checkout.com 5-digit code 20092: Destination Not Found for Routing.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "92",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20093",
+      "normalized_code": "20093",
+      "label": "Violation of Law",
+      "description": "Checkout.com 5-digit code 20093: Violation of Law.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "93",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20094",
+      "normalized_code": "20094",
+      "label": "Duplicate Transmission",
+      "description": "Checkout.com 5-digit code 20094: Duplicate Transmission.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20096",
+      "normalized_code": "20096",
+      "label": "System Malfunction",
+      "description": "Checkout.com 5-digit code 20096: System Malfunction.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200N7",
+      "normalized_code": "200n7",
+      "label": "Decline for CVV2 Failure",
+      "description": "Checkout.com 5-digit code 200N7: Decline for CVV2 Failure.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20100",
+      "normalized_code": "20100",
+      "label": "Invalid expiry date format",
+      "description": "Checkout.com response code 20100: Invalid expiry date format. Retry with the correct value.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20150",
+      "normalized_code": "20150",
+      "label": "Card Not 3D Secure Enabled",
+      "description": "Checkout.com response code 20150: Card not 3D Secure (3DS) enabled.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20151",
+      "normalized_code": "20151",
+      "label": "Cardholder Failed 3DS Authentication",
+      "description": "Checkout.com response code 20151: Cardholder failed 3DS authentication.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20154",
+      "normalized_code": "20154",
+      "label": "3DS Authentication Required (SCA)",
+      "description": "Checkout.com response code 20154: 3DS authentication required. The payment was declined due to 3D Secure; retry with the same or another card.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20179",
+      "normalized_code": "20179",
+      "label": "Lifecycle (invalid card data)",
+      "description": "Checkout.com response code 20179: Lifecycle. The transaction uses invalid card data.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "79",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30004",
+      "normalized_code": "30004",
+      "label": "Pick Up Card (No Fraud)",
+      "description": "Checkout.com 5-digit code 30004: Pick Up Card (No Fraud).",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30007",
+      "normalized_code": "30007",
+      "label": "Pick Up Card Special Conditions",
+      "description": "Checkout.com 5-digit code 30007: Pick Up Card Special Conditions.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "07",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30041",
+      "normalized_code": "30041",
+      "label": "Lost Card - Pick Up",
+      "description": "Checkout.com 5-digit code 30041: Lost Card - Pick Up.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "41",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30043",
+      "normalized_code": "30043",
+      "label": "Stolen Card - Pick Up",
+      "description": "Checkout.com 5-digit code 30043: Stolen Card - Pick Up.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30046",
+      "normalized_code": "30046",
+      "label": "Closed Account",
+      "description": "Checkout.com 5-digit code 30046: Closed Account.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "46",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200R1",
+      "normalized_code": "200r1",
+      "label": "Issuer initiated a stop payment (revocation order) for this authorization",
+      "description": "Checkout.com response code 200R1: Issuer initiated a stop payment (revocation order) for this authorization. The cardholder canceled the subscription.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200R3",
+      "normalized_code": "200r3",
+      "label": "Issuer initiated a stop payment (revocation order) for all authorizations",
+      "description": "Checkout.com response code 200R3: Issuer initiated a stop payment (revocation order) for all authorizations. The cardholder canceled all subscriptions.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "30015",
+      "normalized_code": "30015",
+      "label": "No such issuer",
+      "description": "Checkout.com response code 30015: No such issuer",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20068",
+      "normalized_code": "20068",
+      "label": "Response timeout",
+      "description": "Checkout.com response code 20068: Response timeout",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20070",
+      "normalized_code": "20070",
+      "label": "PIN required",
+      "description": "Checkout.com response code 20070: PIN required",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20072",
+      "normalized_code": "20072",
+      "label": "Account not yet activated",
+      "description": "Checkout.com response code 20072: Account not yet activated",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20046",
+      "normalized_code": "20046",
+      "label": "Bank decline",
+      "description": "Checkout.com response code 20046: Bank decline",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "2005C",
+      "normalized_code": "2005c",
+      "label": "Not supported / blocked by issuer",
+      "description": "Checkout.com response code 2005C: Not supported / blocked by issuer",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "2009G",
+      "normalized_code": "2009g",
+      "label": "Blocked by cardholder",
+      "description": "Checkout.com response code 2009G: Blocked by cardholder",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200P1",
+      "normalized_code": "200p1",
+      "label": "Over daily limit",
+      "description": "Checkout.com response code 200P1: Over daily limit",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200P9",
+      "normalized_code": "200p9",
+      "label": "Limit exceeded",
+      "description": "Checkout.com response code 200P9: Limit exceeded",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "200T3",
+      "normalized_code": "200t3",
+      "label": "Card not supported",
+      "description": "Checkout.com response code 200T3: Card not supported",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20103",
+      "normalized_code": "20103",
+      "label": "Card type / payment method not supported",
+      "description": "Checkout.com response code 20103: Card type / payment method not supported",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20106",
+      "normalized_code": "20106",
+      "label": "Unsupported currency",
+      "description": "Checkout.com response code 20106: Unsupported currency",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20107",
+      "normalized_code": "20107",
+      "label": "Billing address missing",
+      "description": "Checkout.com response code 20107: Billing address missing",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20108",
+      "normalized_code": "20108",
+      "label": "Updated cardholder available",
+      "description": "Checkout.com response code 20108: Updated cardholder available",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20124",
+      "normalized_code": "20124",
+      "label": "Missing CVV for ecommerce transaction",
+      "description": "Checkout.com response code 20124: Missing CVV for ecommerce transaction",
+      "primary_canonical_id": "cvv_missing_or_unverified",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20152",
+      "normalized_code": "20152",
+      "label": "Initial 3DS transaction not completed in 15 minutes",
+      "description": "Checkout.com response code 20152: Initial 3DS transaction not completed in 15 minutes",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20153",
+      "normalized_code": "20153",
+      "label": "3DS system malfunction",
+      "description": "Checkout.com response code 20153: 3DS system malfunction",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20159",
+      "normalized_code": "20159",
+      "label": "ACS malfunction",
+      "description": "Checkout.com response code 20159: ACS malfunction",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20182",
+      "normalized_code": "20182",
+      "label": "Policy",
+      "description": "Checkout.com response code 20182: Policy. The transaction does not comply with card policies.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "20183",
+      "normalized_code": "20183",
+      "label": "Security",
+      "description": "Checkout.com response code 20183: Security. The transaction is suspected to be fraudulent.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "41101",
+      "normalized_code": "41101",
+      "label": "Risk blocked transaction (client level)",
+      "description": "Checkout.com response code 41101: Risk blocked transaction (client level)",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "41201",
+      "normalized_code": "41201",
+      "label": "Decline list, card number (client level)",
+      "description": "Checkout.com response code 41201: Decline list, card number (client level)",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "41301",
+      "normalized_code": "41301",
+      "label": "Fraud score exceeds threshold (client level)",
+      "description": "Checkout.com response code 41301: Fraud score exceeds threshold (client level)",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "43101",
+      "normalized_code": "43101",
+      "label": "Potential fraud risk (Checkout.com level)",
+      "description": "Checkout.com response code 43101: Potential fraud risk (Checkout.com level)",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "43401",
+      "normalized_code": "43401",
+      "label": "3DS authentication required (Checkout.com risk)",
+      "description": "Checkout.com response code 43401: 3DS authentication required (Checkout.com risk)",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "checkout_com",
+      "code": "10100",
+      "normalized_code": "10100",
+      "label": "Flagged as potentially risky",
+      "description": "Checkout.com response code 10100: Flagged as potentially risky",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: API response codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/api-response-codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

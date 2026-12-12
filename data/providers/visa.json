@@ -1,0 +1,1809 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "visa",
+  "provider_display_name": "Visa DE39 & Table 7-2",
+  "official_total": null,
+  "sources_consulted": [
+    "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+    "https://docs.stripe.com/declines/network-codes",
+    "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+  ],
+  "entries": [
+    {
+      "provider": "visa",
+      "code": "00",
+      "normalized_code": "00",
+      "label": "Approval",
+      "description": "Visa full authorization approval.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "10",
+      "normalized_code": "10",
+      "label": "Partial Approval",
+      "description": "Visa partial approval for available prepaid balance; reverse if split-tender unsupported.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "85",
+      "normalized_code": "85",
+      "label": "No Reason to Decline ($0 AV Approved)",
+      "description": "Visa positive $0 Account Verification response; NOT a decline.",
+      "primary_canonical_id": "account_verification_approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "85",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "04",
+      "normalized_code": "04",
+      "label": "Pick Up Card",
+      "description": "Visa Cat 1 (0 retries): permanent card revocation.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "07",
+      "normalized_code": "07",
+      "label": "Pick Up Card Special Condition",
+      "description": "Visa Cat 1 (0 retries): fraud-flagged permanent card revocation.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "07",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "12",
+      "normalized_code": "12",
+      "label": "Invalid Transaction",
+      "description": "Visa Cat 1 (0 retries): invalid transaction request or malformed operation.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "14",
+      "normalized_code": "14",
+      "label": "Invalid Card Number",
+      "description": "Visa Cat 1 (0 retries): non-existent or invalid Visa PAN.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "15",
+      "normalized_code": "15",
+      "label": "No Such Issuer",
+      "description": "Visa Cat 1 (0 retries): Visa BIN has no valid issuing institution.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "15",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "41",
+      "normalized_code": "41",
+      "label": "Lost Card",
+      "description": "Visa Cat 1 (0 retries): card reported lost.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "41",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "43",
+      "normalized_code": "43",
+      "label": "Stolen Card",
+      "description": "Visa Cat 1 (0 retries): card reported stolen.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "46",
+      "normalized_code": "46",
+      "label": "Closed Account",
+      "description": "Visa Cat 1 (0 retries): underlying Visa account is permanently closed.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "46",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "57",
+      "normalized_code": "57",
+      "label": "Transaction Not Permitted to Cardholder",
+      "description": "Visa Cat 1 (0 retries): disallowed channel/MCC; mandatory on non-reloadable prepaid recurring verification.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "R0",
+      "normalized_code": "r0",
+      "label": "Stop Payment Order",
+      "description": "Visa Cat 1 (0 retries): cardholder stopped a specific recurring payment.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R0",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "R1",
+      "normalized_code": "r1",
+      "label": "Revocation of Authorization",
+      "description": "Visa Cat 1 (0 retries): cardholder revoked recurring authorization for this merchant.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R1",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "R3",
+      "normalized_code": "r3",
+      "label": "Revocation of All Authorizations",
+      "description": "Visa Cat 1 (0 retries): cardholder revoked all recurring authorizations on card.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R3",
+      "visa_retry_category": 1,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "01",
+      "normalized_code": "01",
+      "label": "Refer to Card Issuer",
+      "description": "Visa Cat 4 (generic): issuer referral; no specific reason given.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "05",
+      "normalized_code": "05",
+      "label": "Do Not Honor",
+      "description": "Visa Cat 4 (generic): do not honor; reattempts limited to 20 in 30 days.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "51",
+      "normalized_code": "51",
+      "label": "Insufficient Funds",
+      "description": "Visa Cat 2: insufficient balance; prohibited for Account Verification since 2026-10-24 (use 00/85/Z5).",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "52",
+      "normalized_code": "52",
+      "label": "No Checking Account",
+      "description": "Visa Cat 2: no checking account linked.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "52",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "53",
+      "normalized_code": "53",
+      "label": "No Savings Account",
+      "description": "Visa Cat 2: no savings account linked.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "53",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "59",
+      "normalized_code": "59",
+      "label": "Suspected Fraud",
+      "description": "Visa Cat 2: issuer suspected fraud decline.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "61",
+      "normalized_code": "61",
+      "label": "Exceeds Approval Amount Limit",
+      "description": "Visa Cat 2: transaction exceeds dollar limit.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "62",
+      "normalized_code": "62",
+      "label": "Restricted Card",
+      "description": "Visa Cat 2: card restricted by issuer or geographic controls.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "63",
+      "normalized_code": "63",
+      "label": "Security Violation",
+      "description": "Visa Cat 4 (generic): security violation (source is not correct issuer).",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "65",
+      "normalized_code": "65",
+      "label": "Exceeds Withdrawal Frequency Limit",
+      "description": "Visa Cat 2: transaction count/velocity threshold reached.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "75",
+      "normalized_code": "75",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "Visa Cat 2: PIN attempts exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "78",
+      "normalized_code": "78",
+      "label": "Blocked, First Used / Not Activated",
+      "description": "Visa Cat 2: card not yet activated or blocked.",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "93",
+      "normalized_code": "93",
+      "label": "Transaction Cannot Be Completed - Violation of Law",
+      "description": "Visa Cat 2: regulatory/compliance prohibition.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "93",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "N0",
+      "normalized_code": "n0",
+      "label": "Force STIP",
+      "description": "Visa Cat 4 (generic): Force STIP — issuer asks VisaNet stand-in to decide.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N0",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "N3",
+      "normalized_code": "n3",
+      "label": "Cash Service Not Available",
+      "description": "Visa Cat 2: cash disbursement service unavailable.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N3",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "N4",
+      "normalized_code": "n4",
+      "label": "Cashback Request Exceeds Issuer Limit",
+      "description": "Visa Cat 2: cashback exceeds issuer ceiling.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N4",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "5C",
+      "normalized_code": "5c",
+      "label": "Transaction Not Supported / Blocked by Issuer",
+      "description": "Visa Cat 2 (since 2025-04-11): transaction not supported/blocked by issuer; used e.g. for Visa Payment Controls blocks on commercial cards.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "5C",
+      "visa_retry_category": 2,
+      "effective_date": "2025-04-11",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "9G",
+      "normalized_code": "9g",
+      "label": "Blocked by Cardholder / Contact Cardholder",
+      "description": "Visa Cat 2 (since 2025-04-11): cardholder has blocked the card or this transaction type/MCC via issuer controls; ask the cardholder to unblock.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "9G",
+      "visa_retry_category": 2,
+      "effective_date": "2025-04-11",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "83",
+      "normalized_code": "83",
+      "label": "Fraud/Security (Visa use only)",
+      "description": "Visa Cat 2 (effective 2026-07-25): fraud/security decline set by Visa (Visa use only).",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "83",
+      "visa_retry_category": 2,
+      "effective_date": "2026-07-25",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "03",
+      "normalized_code": "03",
+      "label": "Invalid Merchant or Service Provider",
+      "description": "Visa Cat 2: invalid merchant.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "13",
+      "normalized_code": "13",
+      "label": "Invalid Amount",
+      "description": "Visa Cat 4 (generic): invalid amount or currency conversion field overflow.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "1A",
+      "normalized_code": "1a",
+      "label": "Additional Customer Authentication Required (SCA)",
+      "description": "Visa: additional customer authentication required (SCA soft decline). Cat 3 in CEMEA and Europe regions only; Cat 4 elsewhere. Step up to 3DS, do not blind-retry.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [
+        "CEMEA",
+        "Europe"
+      ],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "54",
+      "normalized_code": "54",
+      "label": "Expired Card",
+      "description": "Visa Cat 3: card expired; update via VAU or cardholder before retry.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "55",
+      "normalized_code": "55",
+      "label": "Incorrect PIN",
+      "description": "Visa Cat 3: incorrect PIN submitted.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "58",
+      "normalized_code": "58",
+      "label": "Transaction Not Permitted to Terminal",
+      "description": "Visa Cat 4 (generic): transaction not allowed at terminal.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "N7",
+      "normalized_code": "n7",
+      "label": "Decline for CVV2 Failure",
+      "description": "Visa Cat 3: Visa CVV2 security code mismatch.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "Z5",
+      "normalized_code": "z5",
+      "label": "Valid Account, Amount Not Supported (AAV)",
+      "description": "Visa Account Verification with Anticipated Amount Validation: account is valid but balance does not cover the anticipated amount (effective 2026-10-24; LAC Chile 2026-11-02). Issuers must not use 51 on Account Verification.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "Z5",
+      "visa_retry_category": 4,
+      "effective_date": "2026-10-24",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "06",
+      "normalized_code": "06",
+      "label": "Error",
+      "description": "Visa Cat 4: general transient processing error.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "06",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "19",
+      "normalized_code": "19",
+      "label": "Re-Enter Transaction",
+      "description": "Visa Cat 2: re-enter transaction.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "19",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "21",
+      "normalized_code": "21",
+      "label": "No Action Taken",
+      "description": "Visa Cat 4: reversal/advice could not match prior record.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "21",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "25",
+      "normalized_code": "25",
+      "label": "Unable to Locate Record on File",
+      "description": "Visa Cat 4: original authorization record missing.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "25",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "28",
+      "normalized_code": "28",
+      "label": "File Temporarily Unavailable",
+      "description": "Visa Cat 4: issuer file temporarily unavailable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "28",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "91",
+      "normalized_code": "91",
+      "label": "Issuer Unavailable or Switch Inoperative",
+      "description": "Visa Cat 2: issuer or switch inoperative.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "92",
+      "normalized_code": "92",
+      "label": "Destination Cannot Be Found for Routing",
+      "description": "Visa Cat 4: VisaNet routing destination not found.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "92",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "94",
+      "normalized_code": "94",
+      "label": "Duplicate Transmission",
+      "description": "Visa Cat 4: duplicate authorization detected.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "96",
+      "normalized_code": "96",
+      "label": "System Malfunction",
+      "description": "Visa Cat 2: system malfunction.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "39",
+      "normalized_code": "39",
+      "label": "No Credit Account",
+      "description": "Visa Cat 2: no credit account.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "39",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "86",
+      "normalized_code": "86",
+      "label": "Cannot Verify PIN",
+      "description": "Visa Cat 2: cannot verify PIN (e.g., no PVV).",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "86",
+      "visa_retry_category": 2,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "82",
+      "normalized_code": "82",
+      "label": "Negative Online CAM, dCVV, iCVV, or CVV Results",
+      "description": "Visa Cat 3: card verification / chip cryptogram check failed.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "82",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "6P",
+      "normalized_code": "6p",
+      "label": "Verification Failed (Cardholder Identification Does Not Match Issuer Records)",
+      "description": "Visa Cat 3: cardholder identification data does not match issuer records.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "6P",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "70",
+      "normalized_code": "70",
+      "label": "PIN Data Required",
+      "description": "Visa: PIN data required. Cat 3 in CEMEA and Europe regions only; Cat 4 elsewhere.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [
+        "CEMEA",
+        "Europe"
+      ],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "70",
+      "visa_retry_category": 3,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+            "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+            "snapshot_ref": "2026-10-24"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "02",
+      "normalized_code": "02",
+      "label": "Refer to Card Issuer, Special Condition",
+      "description": "Visa Cat 4 (generic): refer to card issuer, special condition.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "02",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "visa",
+      "code": "64",
+      "normalized_code": "64",
+      "label": "Transaction Does Not Fulfill AML Requirement",
+      "description": "Visa Cat 4 (generic): transaction does not fulfill anti-money-laundering requirement.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "64",
+      "visa_retry_category": 4,
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

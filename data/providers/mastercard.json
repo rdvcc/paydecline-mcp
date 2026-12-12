@@ -1,0 +1,1299 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "mastercard",
+  "provider_display_name": "Mastercard DE39",
+  "official_total": 48,
+  "sources_consulted": [
+    "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/",
+    "https://docs.stripe.com/declines/network-codes",
+    "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+  ],
+  "entries": [
+    {
+      "provider": "mastercard",
+      "code": "00",
+      "normalized_code": "00",
+      "label": "Approved",
+      "description": "Mastercard full authorization approval.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "01",
+      "normalized_code": "01",
+      "label": "Refer to Card Issuer",
+      "description": "Issuer requested cardholder referral.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "03",
+      "normalized_code": "03",
+      "label": "Invalid Merchant",
+      "description": "Merchant ID invalid or not enabled on Mastercard.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "04",
+      "normalized_code": "04",
+      "label": "Capture Card",
+      "description": "Issuer instructed permanent card capture.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "05",
+      "normalized_code": "05",
+      "label": "Do Not Honor",
+      "description": "Generic Mastercard issuer decline; ALWAYS check DE48 SE84 MAC.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "10",
+      "normalized_code": "10",
+      "label": "Partial Approval",
+      "description": "Partial approval for available balance; reverse if split-tender unsupported.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "12",
+      "normalized_code": "12",
+      "label": "Invalid Transaction",
+      "description": "Invalid transaction type or payload on Mastercard.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "13",
+      "normalized_code": "13",
+      "label": "Invalid Amount",
+      "description": "Amount format or bounds failure.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "14",
+      "normalized_code": "14",
+      "label": "Invalid Card Number",
+      "description": "Invalid Mastercard PAN.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "15",
+      "normalized_code": "15",
+      "label": "Invalid Issuer",
+      "description": "No valid Mastercard issuing institution for BIN.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "15",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "30",
+      "normalized_code": "30",
+      "label": "Format Error",
+      "description": "Mastercard ISO message format violation.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "41",
+      "normalized_code": "41",
+      "label": "Lost Card",
+      "description": "Mastercard reported lost; stop retries immediately.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "41",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "43",
+      "normalized_code": "43",
+      "label": "Stolen Card",
+      "description": "Mastercard reported stolen; stop retries immediately.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "46",
+      "normalized_code": "46",
+      "label": "Closed Account",
+      "description": "Mastercard dedicated closed-account decline (DE39 46).",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "46",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "51",
+      "normalized_code": "51",
+      "label": "Insufficient Funds",
+      "description": "Available balance below requested authorization.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "54",
+      "normalized_code": "54",
+      "label": "Expired Card",
+      "description": "Card expired; run Mastercard ABU or prompt cardholder.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "55",
+      "normalized_code": "55",
+      "label": "Invalid PIN",
+      "description": "Incorrect PIN submitted.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "57",
+      "normalized_code": "57",
+      "label": "Transaction Not Permitted to Cardholder",
+      "description": "Cardholder program prohibits channel or MCC.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "58",
+      "normalized_code": "58",
+      "label": "Transaction Not Permitted to Terminal",
+      "description": "Terminal/merchant lacks enablement.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "61",
+      "normalized_code": "61",
+      "label": "Exceeds Withdrawal Amount Limit",
+      "description": "Transaction exceeds dollar cap.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "62",
+      "normalized_code": "62",
+      "label": "Restricted Card",
+      "description": "Card restricted or frozen by issuer.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "63",
+      "normalized_code": "63",
+      "label": "Security Violation",
+      "description": "Security/cryptogram failure.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "65",
+      "normalized_code": "65",
+      "label": "Exceeds Withdrawal Count Limit (EEA/UK: Authentication Required)",
+      "description": "Mastercard: exceeds withdrawal count limit. For Mastercard cards in the EEA/UK it is also used as the SCA soft decline (3DS required); pass region to tell the two apart.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [
+        {
+          "canonical_id": "sca_required",
+          "condition": "Mastercard card in the EEA/UK (SCA soft decline)",
+          "weight": 0.5
+        }
+      ],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "broadened",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          },
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "70",
+      "normalized_code": "70",
+      "label": "Contact Card Issuer",
+      "description": "Mastercard issuer contact required.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "70",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "71",
+      "normalized_code": "71",
+      "label": "PIN Not Changed",
+      "description": "PIN change operation failed.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "71",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "72",
+      "normalized_code": "72",
+      "label": "Account Not Yet Activated",
+      "description": "Mastercard dedicated not-yet-activated decline (DE39 72).",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "72",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "75",
+      "normalized_code": "75",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "PIN retry count locked.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "79",
+      "normalized_code": "79",
+      "label": "Life Cycle (Mastercard use only)",
+      "description": "Mastercard-assigned lifecycle decline (Mastercard use only); read the accompanying Merchant Advice Code (01 updated credentials, 02 retry later, 03 do not retry).",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "79",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "82",
+      "normalized_code": "82",
+      "label": "Policy (Mastercard use only)",
+      "description": "Mastercard-assigned policy decline (Mastercard use only); read the accompanying Merchant Advice Code.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "82",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "83",
+      "normalized_code": "83",
+      "label": "Fraud/Security (Mastercard use only)",
+      "description": "Mastercard-assigned fraud/security decline (Mastercard use only); read the accompanying Merchant Advice Code.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "83",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "85",
+      "normalized_code": "85",
+      "label": "Not Declined ($0 Account Verification)",
+      "description": "Positive $0 Account Status Inquiry response; NOT a decline.",
+      "primary_canonical_id": "account_verification_approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "85",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "91",
+      "normalized_code": "91",
+      "label": "Issuer or Switch Inoperative",
+      "description": "Mastercard issuer host temporarily unreachable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "92",
+      "normalized_code": "92",
+      "label": "Unable to Route",
+      "description": "Mastercard routing failure.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "92",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "94",
+      "normalized_code": "94",
+      "label": "Duplicate Transmission",
+      "description": "Duplicate authorization detected.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "96",
+      "normalized_code": "96",
+      "label": "System Error",
+      "description": "Mastercard or issuer system malfunction.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "84",
+      "normalized_code": "84",
+      "label": "Invalid Authorization Life Cycle",
+      "description": "Mastercard: invalid authorization life cycle.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "84",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "78",
+      "normalized_code": "78",
+      "label": "Invalid/Nonexistent Account Specified (General)",
+      "description": "Mastercard: invalid or nonexistent account specified.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "86",
+      "normalized_code": "86",
+      "label": "PIN Validation Not Possible",
+      "description": "Mastercard: PIN validation not possible.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "86",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "88",
+      "normalized_code": "88",
+      "label": "Cryptographic Failure",
+      "description": "Mastercard: cryptographic failure.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "88",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "89",
+      "normalized_code": "89",
+      "label": "Unacceptable PIN — Transaction Declined — Retry",
+      "description": "Mastercard: unacceptable PIN, retry.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "89",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "87",
+      "normalized_code": "87",
+      "label": "Purchase Amount Only, No Cash Back Allowed",
+      "description": "Mastercard: purchase amount only, no cash back allowed.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "87",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "08",
+      "normalized_code": "08",
+      "label": "Honor With ID",
+      "description": "Mastercard: honor with identification.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "08",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "80",
+      "normalized_code": "80",
+      "label": "System Not Available",
+      "description": "Mastercard: system not available.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "80",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard",
+      "code": "90",
+      "normalized_code": "90",
+      "label": "Cutoff Is in Progress",
+      "description": "Mastercard: cutoff is in progress.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "90",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Mastercard Developers: Network Response Codes",
+            "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

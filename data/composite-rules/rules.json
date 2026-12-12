@@ -1,0 +1,609 @@
+{
+  "schema_version": "1.0.0",
+  "rules": [
+    {
+      "rule_id": "mc_mac_03_overrides_soft_decline",
+      "priority": 1000,
+      "title": "Mastercard MAC 03 Overrides Any Decline to Zero-Retry Hard Stop",
+      "when": {
+        "mastercard_macs": [
+          "03"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "canonical_id": "do_not_retry_hard_block",
+        "decline_class": "hard",
+        "severity": "critical",
+        "retryable": false,
+        "retry_strategy": "never",
+        "max_recommended_attempts": 0,
+        "penalty_risk": "immediate"
+      },
+      "explanation": "Mastercard Merchant Advice Code 03 ('Do not try again') takes precedence over soft-looking DE39 codes such as 05 or 51. If the same transaction is retried within 30 days and declined again with MAC 03 or 21, Mastercard charges a fee per declined attempt (PayPal lists US $0.03 / EU €0.50; acquirers may pass on different amounts).",
+      "action_steps": [
+        "Suppress automated retries of this transaction on this card for at least 30 days.",
+        "Prompt the cardholder for a different payment method."
+      ],
+      "primary_sources": [
+        {
+          "title": "PayPal: Avoid excessive retries penalties",
+          "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+        },
+        {
+          "title": "TabaPay Docs: Merchant Advice Codes",
+          "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/guides/payment-failed"
+    },
+    {
+      "rule_id": "mc_mac_21_recurring_stop_override",
+      "priority": 990,
+      "title": "Mastercard MAC 21 Enforces Immediate Recurring Stop-Payment",
+      "when": {
+        "mastercard_macs": [
+          "21"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "canonical_id": "recurring_canceled",
+        "decline_class": "hard",
+        "severity": "critical",
+        "retryable": false,
+        "retry_strategy": "never",
+        "max_recommended_attempts": 0,
+        "penalty_risk": "immediate"
+      },
+      "explanation": "Mastercard MAC 21 (Payment Cancellation) means the cardholder has stopped this recurring payment through the issuer. Whatever the DE39 code (often 05 or 57), if the transaction is retried within 30 days and declined again with MAC 03 or 21, Mastercard charges a fee per declined attempt (PayPal lists US $0.03 / EU €0.50; acquirers may pass on different amounts).",
+      "action_steps": [
+        "Stop the MIT recurring schedule on this card immediately.",
+        "Resume only after the customer gives fresh consent through a new cardholder-initiated payment (same or different card)."
+      ],
+      "primary_sources": [
+        {
+          "title": "PayPal: Avoid excessive retries penalties",
+          "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+        },
+        {
+          "title": "TabaPay Docs: Merchant Advice Codes",
+          "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+        },
+        {
+          "title": "Braintree Docs: Merchant Advice Codes",
+          "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/merchant-initiated-transaction"
+    },
+    {
+      "rule_id": "mc_mac_40_41_prepaid_virtual_block",
+      "priority": 950,
+      "title": "Mastercard MAC 40 / 41 Flags a Non-Reloadable Prepaid or Single-Use Virtual Card (Informational)",
+      "when": {
+        "mastercard_macs": [
+          "40",
+          "41"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "MAC 40 (consumer non-reloadable prepaid card) and MAC 41 (consumer single-use virtual card number) tell the merchant the card type so it can plan recurring billing. They can accompany approvals as well as declines and do not by themselves decline the current transaction; the DE39 response code still decides the outcome.",
+      "action_steps": [
+        "Do not rely on this card for future recurring or metered billing; ask the customer to add a reusable payment method before the next billing date.",
+        "Evaluate the current authorization by its DE39 response code, not by the MAC."
+      ],
+      "primary_sources": [
+        {
+          "title": "Braintree Docs: Merchant Advice Codes",
+          "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+        },
+        {
+          "title": "TabaPay Docs: Merchant Advice Codes",
+          "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/prepaid-card"
+    },
+    {
+      "rule_id": "mc_mac_43_multiuse_virtual_context",
+      "priority": 820,
+      "title": "Mastercard MAC 43 Confirms Multi-Use Virtual Card (Check Balance/Controls)",
+      "when": {
+        "mastercard_macs": [
+          "43"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "Mastercard MAC 43 identifies a multi-use virtual card. Unlike MAC 40/41, the card supports repeat billing once sufficient balance, spend-cap headroom, or merchant permissions are confirmed.",
+      "action_steps": [
+        "Verify available card balance including FX/tax/pre-auth buffer and per-card spend caps.",
+        "Follow bounded soft-decline retry limits once the cardholder confirms funding."
+      ],
+      "primary_sources": [
+        {
+          "title": "Braintree Docs: Merchant Advice Codes",
+          "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+        },
+        {
+          "title": "TabaPay Docs: Merchant Advice Codes",
+          "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+        }
+      ],
+      "source_note": "The balance and spend-cap checks are troubleshooting steps written for this project.",
+      "reference_url": "https://rdvcc.com/en/guides/ad-card-balance-data"
+    },
+    {
+      "rule_id": "mc_mac_24_to_30_timed_cooldown",
+      "priority": 920,
+      "title": "Mastercard MAC 24-30 Mandates Specific Timed Retry Cooldown",
+      "when": {
+        "mastercard_macs": [
+          "24",
+          "25",
+          "26",
+          "27",
+          "28",
+          "29",
+          "30"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "retryable": true,
+        "retry_strategy": "fixed_cooldown",
+        "max_recommended_attempts": 2,
+        "penalty_risk": "after_limit"
+      },
+      "explanation": "Mastercard MAC 24–30 tell the merchant to wait a specific time before retrying: 24 = 1 hour, 25 = 24 hours, 26 = 2 days, 27 = 4 days, 28 = 6 days, 29 = 8 days, 30 = 10 days. An earlier retry is likely to be declined again and still counts toward Mastercard's excess-attempt thresholds (10 in 24 hours / 35 in 30 days).",
+      "action_steps": [
+        "Schedule the next retry strictly AFTER the interval encoded by the specific MAC (24=1h, 25=24h, 26=2d, 27=4d, 28=6d, 29=8d, 30=10d).",
+        "Do not burst-retry during the cooldown window."
+      ],
+      "primary_sources": [
+        {
+          "title": "TabaPay Docs: Merchant Advice Codes",
+          "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+        },
+        {
+          "title": "Braintree Docs: Merchant Advice Codes",
+          "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+        },
+        {
+          "title": "PayPal: Avoid excessive retries penalties",
+          "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/soft-decline"
+    },
+    {
+      "rule_id": "dnh_with_avs_fail_reattribution",
+      "priority": 900,
+      "title": "Generic Decline / 05 with AVS N: Check Billing Address First",
+      "when": {
+        "canonical_ids": [
+          "do_not_honor",
+          "generic_decline"
+        ],
+        "avs_codes": [
+          "N"
+        ]
+      },
+      "overrides": {
+        "owner": "cardholder",
+        "retry_strategy": "after_data_fix"
+      },
+      "explanation": "A generic decline (05 / do_not_honor) returned together with AVS N (neither street nor postal code matched) suggests the billing address may be a contributing factor. Issuers do not disclose the exact reason behind 05, so treat the address as the first thing to check, not as a confirmed cause.",
+      "action_steps": [
+        "Run validate_billing_address to check street house number, state ISO code, and postal code format.",
+        "Have the cardholder correct billing address fields before retrying."
+      ],
+      "primary_sources": [
+        {
+          "title": "Cybersource Docs: AVS codes",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+        },
+        {
+          "title": "Stripe Docs: Card declines",
+          "url": "https://docs.stripe.com/declines/card"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/address-verification-service"
+    },
+    {
+      "rule_id": "dnh_with_cvv_fail_reattribution",
+      "priority": 910,
+      "title": "Generic Decline / 05 with CVV N: Check the Security Code First",
+      "when": {
+        "canonical_ids": [
+          "do_not_honor",
+          "generic_decline"
+        ],
+        "cvv_codes": [
+          "N"
+        ]
+      },
+      "overrides": {
+        "owner": "cardholder",
+        "retry_strategy": "after_data_fix"
+      },
+      "explanation": "A generic decline (05 / do_not_honor) returned together with CVV2/CVC2 result N (security code did not match) suggests the security code may be a contributing factor. Issuers do not disclose the exact reason behind 05, so treat the security code as the first thing to check, not as a confirmed cause.",
+      "action_steps": [
+        "Ask the cardholder to re-enter the 3-digit CVV/CVC (or 4-digit front CID for Amex).",
+        "Do not retry with the same security code that returned N."
+      ],
+      "primary_sources": [
+        {
+          "title": "Cybersource Docs: CVN codes",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+        },
+        {
+          "title": "Stripe Docs: Card declines",
+          "url": "https://docs.stripe.com/declines/card"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/cvv-cvc"
+    },
+    {
+      "rule_id": "approved_00_avs_unavailable_autovoid",
+      "priority": 880,
+      "title": "Issuer Approved (00) with AVS Unavailable: Check for a Merchant-Side Auto-Void",
+      "when": {
+        "canonical_ids": [
+          "approved"
+        ],
+        "avs_codes": [
+          "U",
+          "G",
+          "I",
+          "S",
+          "R",
+          "UNAVAILABLE"
+        ]
+      },
+      "overrides": {
+        "owner": "merchant_risk",
+        "severity": "medium"
+      },
+      "explanation": "AVS 'unavailable' results (U, G, I, S, R; Stripe reports these as 'unavailable') are common on cards from issuers that do not perform AVS. Visa requires AVS participation only from issuers in the US, Canada, Europe, Australia, New Zealand and Singapore regions (and, from 24 Oct 2026, several LAC countries). If checkout failed even though the issuer approved, a merchant fraud rule that requires an AVS 'pass' may have reversed the approval.",
+      "action_steps": [
+        "Check whether the issuer log shows an approved hold followed by an immediate reversal.",
+        "Merchants: decide AVS rules deliberately; blocking only explicit mismatches (N) instead of anything that is not 'pass' avoids rejecting cards whose issuers do not perform AVS."
+      ],
+      "primary_sources": [
+        {
+          "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+          "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+          "snapshot_ref": "2026-10-24"
+        },
+        {
+          "title": "Cybersource Docs: AVS codes",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+        }
+      ],
+      "source_note": "The merchant auto-void explanation is a troubleshooting heuristic written for this project.",
+      "reference_url": "https://rdvcc.com/en/glossary/address-verification-service"
+    },
+    {
+      "rule_id": "discover_avs_inversion_guard",
+      "priority": 960,
+      "title": "Collision Guard: Discover Native AVS A / Y / W / T / X Differ from Visa",
+      "when": {
+        "networks": [
+          "discover"
+        ],
+        "avs_codes": [
+          "A",
+          "Y",
+          "W",
+          "T",
+          "X"
+        ]
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "On Discover native AVS, 'A' means address and 5-digit ZIP both match (Visa: address only), 'Y' means address only (Visa: both match), 'T' means 9-digit ZIP matches but address does not, 'X' means address and 9-digit ZIP both match, and 'W' means no data was returned (on Mastercard, W means 9-digit ZIP matches but address does not). Normalize Discover letters before applying Visa-style rules.",
+      "action_steps": [
+        "Normalize Discover native AVS codes BEFORE applying Visa-centric AVS pass/fail rules.",
+        "Verify whether your gateway already translates Discover AVS into Visa-normalized letters."
+      ],
+      "primary_sources": [
+        {
+          "title": "SoFi (Galileo) Docs: AVS codes",
+          "url": "https://docs.tech.sofi.com/pro/reference/api-reference-avs-codes"
+        },
+        {
+          "title": "Cybersource Docs: AVS codes",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/address-verification-service"
+    },
+    {
+      "rule_id": "amex_avs_name_collision_guard",
+      "priority": 955,
+      "title": "Collision Guard: Amex AVS F / W / M Include Cardholder Name Verification",
+      "when": {
+        "networks": [
+          "amex"
+        ],
+        "avs_codes": [
+          "F",
+          "W",
+          "M"
+        ]
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "On American Express Enhanced AVS, codes F, W and M include a cardholder-name result in addition to address/ZIP. They do not mean the same as the Visa/Mastercard letters (for example Visa F = UK street and postal match, Visa M = international street and postal match, Mastercard W = 9-digit ZIP match only).",
+      "action_steps": [
+        "Check cardholder name exact spelling when diagnosing Amex AVS F/W/M results.",
+        "Do not apply Visa/Mastercard AVS lookup tables directly to raw Amex AVS responses."
+      ],
+      "primary_sources": [
+        {
+          "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+          "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+        },
+        {
+          "title": "Cybersource Docs: AVS codes",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/address-verification-service"
+    },
+    {
+      "rule_id": "threeds_reason_81_visa_vs_mc_collision",
+      "priority": 970,
+      "title": "Collision Guard: EMV 3DS transStatusReason 81 Means Different Things on Visa and Mastercard",
+      "when": {
+        "three_ds_reason": [
+          "81"
+        ]
+      },
+      "overrides": {
+        "severity": "high"
+      },
+      "explanation": "EMVCo reserves transStatusReason 80–99 for Directory Server use, so each network defines them. Reason 81 on Visa indicates an ACS timeout; on Mastercard Identity Check it indicates an acquirer exemption was accepted. Always read DS-range reasons together with the card network.",
+      "action_steps": [
+        "Pass the card network (visa or mastercard) together with transStatus before deciding to retry or decline.",
+        "Read reason 81 together with ECI and transStatus rather than on its own."
+      ],
+      "primary_sources": [
+        {
+          "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+          "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/errors/3ds-authentication-failed"
+    },
+    {
+      "rule_id": "eci_06_visa_vs_mc_liability_collision",
+      "priority": 940,
+      "title": "Collision Guard: ECI 06 Carries Liability Shift on Visa but NOT on Mastercard",
+      "when": {
+        "eci_values": [
+          "06"
+        ]
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "ECI codes differ fundamentally between network groups. On Visa/Amex/Discover/JCB, ECI 06 indicates 3DS Attempted with liability shift; on Mastercard, ECI 06 indicates non-authenticated / no liability shift (Mastercard attempted is ECI 01, fully authenticated is ECI 02).",
+      "action_steps": [
+        "Always branch ECI liability-shift logic on card network (`visa`: 05/06 vs `mastercard`: 02/01).",
+        "Do not grant fraud-chargeback liability shift assumptions to Mastercard ECI 06."
+      ],
+      "primary_sources": [
+        {
+          "title": "Stripe Docs: Electronic Commerce Indicator",
+          "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+        },
+        {
+          "title": "Cybersource Docs: Payer authentication reference (ECI values)",
+          "url": "https://developer.cybersource.com/docs/cybs/en-us/credentials/developer/hsbc/rest/credentials/credentials-ref-info-payerauth.html"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/emv-3d-secure"
+    },
+    {
+      "rule_id": "code_65_eea_sca_disambiguation",
+      "priority": 930,
+      "title": "Code 65 in EEA / UK Signals PSD2 SCA Soft-Decline (Not Velocity Limit)",
+      "when": {
+        "raw_codes": [
+          "65",
+          "20065"
+        ],
+        "regions": [
+          "EEA",
+          "UK"
+        ],
+        "networks": [
+          "mastercard"
+        ]
+      },
+      "overrides": {
+        "canonical_id": "sca_required",
+        "decline_class": "auth_required",
+        "retryable": true,
+        "retry_strategy": "after_sca_challenge",
+        "max_recommended_attempts": 1
+      },
+      "explanation": "Outside Europe, DE39 65 usually means an activity/withdrawal frequency limit. For Mastercard cards in the EEA/UK, 65 is used as the PSD2 Strong Customer Authentication soft decline, so the fix is a 3DS step-up rather than waiting. Visa uses 1A (not 65) for SCA soft declines, and only in the Europe and CEMEA regions.",
+      "action_steps": [
+        "Do NOT wait 24 hours or blind-retry; immediately initiate an EMV 3DS2 challenge.",
+        "For off-session subscriptions, email or notify the customer to complete an interactive authentication link."
+      ],
+      "primary_sources": [
+        {
+          "title": "Stripe Docs: Network decline codes",
+          "url": "https://docs.stripe.com/declines/network-codes"
+        },
+        {
+          "title": "Mastercard Developers: Network Response Codes",
+          "url": "https://developer.mastercard.com/mastercard-send-funding/documentation/response-error-codes/network-response-codes/"
+        },
+        {
+          "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+          "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+          "snapshot_ref": "2026-10-24"
+        }
+      ],
+      "reference_url": "https://rdvcc.com/en/glossary/strong-customer-authentication"
+    },
+    {
+      "rule_id": "insufficient_funds_virtual_cross_border_buffer",
+      "priority": 860,
+      "title": "Insufficient Funds on Cross-Border Prepaid/Virtual Card: Check FX + Tax + Pending Holds",
+      "when": {
+        "canonical_ids": [
+          "insufficient_funds",
+          "credit_limit_exceeded",
+          "velocity_limit_exceeded"
+        ],
+        "card_types": [
+          "prepaid",
+          "virtual"
+        ],
+        "cross_border": true
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "On prepaid and virtual cards, a charge can fail with 51 (or a limit-style code) even when the visible balance is above the list price, because currency conversion, card FX fees, sales tax/VAT and still-pending authorization holds all reduce the spendable balance. Card-absent authorizations can remain valid for up to 10 calendar days on Visa (30 with an extended-authorization indicator), and issuers decide when unused holds are released.",
+      "action_steps": [
+        "Run calculate_auth_buffer with the billing currency, FX fee, tax rate, and any active pending holds.",
+        "Top up the card above the buffered total before attempting one clean retry."
+      ],
+      "primary_sources": [
+        {
+          "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+          "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+          "snapshot_ref": "2026-10-24"
+        }
+      ],
+      "source_note": "The FX, tax and pending-hold explanation is a troubleshooting heuristic written for this project; the authorization validity periods come from the Visa rules.",
+      "reference_url": "https://rdvcc.com/en/guides/ad-card-balance-data"
+    },
+    {
+      "rule_id": "shared_pool_vs_standalone_prepaid_limit",
+      "priority": 850,
+      "title": "Shared-Balance Pool Card Requires Separating Master Pool vs Per-Card Cap",
+      "when": {
+        "canonical_ids": [
+          "insufficient_funds",
+          "credit_limit_exceeded",
+          "velocity_limit_exceeded"
+        ],
+        "shared_balance_pool": true
+      },
+      "overrides": {
+        "severity": "medium"
+      },
+      "explanation": "On shared-balance corporate or virtual card pools, a funds/limit decline can mean either (a) the master account balance pool is depleted or (b) the individual card's per-transaction/daily/monthly/lifetime cap has been reached while the master pool still has funds.",
+      "action_steps": [
+        "Check master account available balance first.",
+        "If master balance is sufficient, inspect and raise the individual card's spend limit rule."
+      ],
+      "primary_sources": [],
+      "source_note": "Troubleshooting heuristic written for this project (shared-balance card programs); no single published source.",
+      "reference_url": "https://rdvcc.com/en/guides/payment-failed"
+    },
+    {
+      "rule_id": "new_card_code_54_autofill_trap",
+      "priority": 840,
+      "title": "Code 54 (Expired) on a Newly Issued Card Indicates MM/YY Entry or Autofill Overwrite",
+      "when": {
+        "canonical_ids": [
+          "expired_card",
+          "invalid_expiry_date"
+        ],
+        "new_card": true
+      },
+      "overrides": {
+        "owner": "cardholder",
+        "retry_strategy": "after_data_fix"
+      },
+      "explanation": "When a freshly issued card is declined as 'expired', a common cause is browser autofill inserting an older card's date or MM/YY being entered in the wrong order. Check the submitted date before assuming the card itself is the problem.",
+      "action_steps": [
+        "Ask the cardholder to re-type expiration MM/YY manually in a clean checkout session with autofill off."
+      ],
+      "primary_sources": [
+        {
+          "title": "Visa Core Rules and Visa Product and Service Rules (public edition)",
+          "url": "https://usa.visa.com/content/dam/VCOM/download/about-visa/visa-rules-public.pdf",
+          "snapshot_ref": "2026-10-24"
+        }
+      ],
+      "source_note": "Visa Table 7-2 defines code 54; the autofill / MM-YY cause is a troubleshooting heuristic written for this project.",
+      "reference_url": "https://rdvcc.com/en/errors/stripe-card-declined"
+    },
+    {
+      "rule_id": "threeds_cancel_05_popup_blocker",
+      "priority": 935,
+      "title": "EMV 3DS challengeCancel 05: ACS Never Received the First Challenge Request",
+      "when": {
+        "three_ds_cancel": [
+          "05"
+        ]
+      },
+      "overrides": {
+        "canonical_id": "three_ds_authentication_failed",
+        "retry_strategy": "after_data_fix"
+      },
+      "explanation": "challengeCancel = 05 means the transaction timed out at the ACS because the first Challenge Request (CReq) never reached it. Typical causes are a blocked or closed challenge window (popup/ad blocker, privacy extension, Content-Security-Policy) or a merchant 3DS integration that did not post the CReq.",
+      "action_steps": [
+        "Ask the customer to allow the bank's verification window (disable popup/ad blockers for the checkout page) and try again.",
+        "Merchants: confirm the 3DS integration posts the CReq and that Content-Security-Policy frame-src allows the issuers' ACS domains."
+      ],
+      "primary_sources": [
+        {
+          "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+          "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+        }
+      ],
+      "source_note": "The popup-blocker and Content-Security-Policy causes are troubleshooting heuristics written for this project.",
+      "reference_url": "https://rdvcc.com/en/errors/3ds-authentication-failed"
+    },
+    {
+      "rule_id": "zero_issuer_record_ghost_decline",
+      "priority": 870,
+      "title": "Zero Issuer Authorization Record Pinpoints Pre-Network Merchant Risk Block",
+      "when": {
+        "zero_issuer_record": true
+      },
+      "overrides": {
+        "owner": "merchant_risk",
+        "retryable": false,
+        "retry_strategy": "after_data_fix"
+      },
+      "explanation": "When the card issuer has zero authorization log for the failed timestamp, the charge never reached the card network (or failed a silent pre-check). Common causes include Stripe Radar rules, prepaid BIN policies, IP/billing region mismatch, or client-side validation failure.",
+      "action_steps": [
+        "Do not ask the card issuer to 'whitelist' a transaction they never received.",
+        "Inspect merchant gateway risk logs, billing address formatting, and prepaid-card acceptance rules."
+      ],
+      "primary_sources": [],
+      "source_note": "Troubleshooting heuristic written for this project; no single published source.",
+      "reference_url": "https://rdvcc.com/en/guides/payment-failed"
+    }
+  ]
+}

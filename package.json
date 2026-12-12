@@ -1,0 +1,96 @@
+{
+  "name": "paydecline-mcp",
+  "version": "1.0.0",
+  "mcpName": "com.rdvcc/paydecline-mcp",
+  "description": "Offline, read-only payment decline diagnostics engine and MCP server covering selected codes from ISO 8583, Visa, Mastercard (incl. MAC), Amex, Stripe, Adyen, PayPal, Braintree, Checkout.com, Square, Paddle, AVS, CVV2 and EMV 3DS2.",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://rdvcc.com/en/tools/paydecline",
+  "author": {
+    "name": "RDVCC Team",
+    "email": "support@rdvcc.com",
+    "url": "https://rdvcc.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rdvcc/paydecline-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/rdvcc/paydecline-mcp/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "payments",
+    "iso-8583",
+    "decline-codes",
+    "stripe",
+    "adyen",
+    "braintree",
+    "paypal",
+    "checkout-com",
+    "paddle",
+    "square",
+    "visa",
+    "mastercard",
+    "merchant-advice-code",
+    "3ds2",
+    "avs",
+    "cvv",
+    "fintech",
+    "virtual-card"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./compiled": "./dist/compiled/index.json"
+  },
+  "bin": {
+    "paydecline-mcp": "./dist/mcp/server.js",
+    "paydecline": "./dist/cli/index.js"
+  },
+  "files": [
+    "dist",
+    "!dist/web-data.json",
+    "schemas",
+    "server.json",
+    "glama.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "TRADEMARKS.md",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:data": "tsx scripts/build-index.ts",
+    "build:code": "tsup src/index.ts src/mcp/server.ts src/cli/index.ts --format esm --dts --clean=false --out-dir dist --target node20 --splitting=false",
+    "build": "pnpm run build:data && pnpm run build:code && chmod +x dist/mcp/server.js dist/cli/index.js",
+    "verify": "tsx scripts/verify-invariants.ts",
+    "drift-radar": "tsx scripts/drift-radar.ts",
+    "export:web": "pnpm run build:data && tsx scripts/export-web-data.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "pnpm run build && pnpm run typecheck && pnpm run verify && pnpm run test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.3"
+  }
+}

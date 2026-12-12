@@ -1,0 +1,646 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "avs",
+  "provider_display_name": "Address Verification Service (AVS)",
+  "official_total": null,
+  "sources_consulted": [
+    "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md",
+    "https://www.checkout.com/docs/developer-resources/codes/avs-codes",
+    "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/",
+    "https://docs.tech.sofi.com/pro/reference/api-reference-avs-codes",
+    "https://www.chase.com/business/support/payments/address-card-verification",
+    "https://doc.wirecard.com/AVS.html"
+  ],
+  "entries": [
+    {
+      "provider": "avs",
+      "code": "Y",
+      "normalized_code": "y",
+      "label": "Street & 5-Digit ZIP Match (Discover: Street Only!)",
+      "description": "Exact street and 5-digit ZIP match on Visa/MC/Amex; WARNING: on Discover native AVS, Y means street ONLY. Discover letters here are native codes; a gateway may already have normalized them to the Visa meaning.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "discover",
+          "warning": "Discover native AVS Y = Address matches, 5-digit ZIP does NOT match (inverted vs Visa)."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "SoFi (Galileo) Docs: AVS codes",
+            "url": "https://docs.tech.sofi.com/pro/reference/api-reference-avs-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "A",
+      "normalized_code": "a",
+      "label": "Street Matches, ZIP Does Not (Discover: Both Match!)",
+      "description": "Street matches but postal code does not on Visa/MC/Amex; WARNING: on Discover native AVS, A means BOTH street and 5-digit ZIP match. Discover letters here are native codes; a gateway may already have normalized them to the Visa meaning.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "discover",
+          "warning": "Discover native AVS A = Both address and 5-digit ZIP match (inverted vs Visa)."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "SoFi (Galileo) Docs: AVS codes",
+            "url": "https://docs.tech.sofi.com/pro/reference/api-reference-avs-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "Z",
+      "normalized_code": "z",
+      "label": "5-Digit ZIP Matches, Street Does Not",
+      "description": "Postal/ZIP code matches but street number did not match (Discover: 5-digit ZIP only).",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "W",
+      "normalized_code": "w",
+      "label": "9-Digit ZIP Matches, Street Does Not (Discover/Amex differ)",
+      "description": "Mastercard (and Visa as normalized by gateways): 9-digit ZIP matches, street does not; for non-US Mastercard, postal code matches, street does not. Discover native W = address information not available. Amex native W = cardholder name, street and postal code all incorrect (no match).",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "discover",
+          "warning": "Discover native W = information not available (not a match). Address + 9-digit ZIP match on Discover is X."
+        },
+        {
+          "network_scope": "amex",
+          "warning": "Amex Enhanced AVS W = cardholder name, address and postal code all incorrect."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Chase: Address and card verification codes",
+            "url": "https://www.chase.com/business/support/payments/address-card-verification"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "X",
+      "normalized_code": "x",
+      "label": "Street & 9-Digit ZIP Match",
+      "description": "Exact street address and 9-digit ZIP+4 match.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: AVS codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/avs-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "N",
+      "normalized_code": "n",
+      "label": "Neither Street Nor Postal Code Matches",
+      "description": "Explicit AVS failure: both street number and ZIP/postal code mismatched issuer record.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "U",
+      "normalized_code": "u",
+      "label": "Address Information Unavailable",
+      "description": "Issuer could not supply AVS data (common for non-US/non-participating issuers).",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "R",
+      "normalized_code": "r",
+      "label": "Retry - System Unavailable or Timed Out",
+      "description": "AVS verification system temporarily timed out.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: AVS codes",
+            "url": "https://www.checkout.com/docs/developer-resources/codes/avs-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "E",
+      "normalized_code": "e",
+      "label": "AVS Error / Invalid Input",
+      "description": "Visa/gateway: AVS data invalid, or AVS not allowed for this card/transaction type. Amex Enhanced AVS E = cardholder name incorrect, address and postal code match.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "amex",
+          "warning": "Amex Enhanced AVS E = cardholder name incorrect, billing address and postal code match."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "S",
+      "normalized_code": "s",
+      "label": "Service Not Supported by Issuer",
+      "description": "Card issuer does not participate in AVS.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "G",
+      "normalized_code": "g",
+      "label": "Non-US Issuer Does Not Participate in AVS",
+      "description": "International (non-US) issuer does not support AVS.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "I",
+      "normalized_code": "i",
+      "label": "Address Not Verified (International)",
+      "description": "International address information was not verified.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "B",
+      "normalized_code": "b",
+      "label": "International Street Match, Postal Not Verified",
+      "description": "International street matched; postal code could not be verified due to incompatible format.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "C",
+      "normalized_code": "c",
+      "label": "International Street & Postal Not Verified",
+      "description": "International street and postal formats incompatible with AVS.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "D",
+      "normalized_code": "d",
+      "label": "International Street & Postal Match",
+      "description": "Visa international: street and postal code match. Amex Enhanced AVS D = cardholder name incorrect, postal code matches.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "amex",
+          "warning": "Amex Enhanced AVS D = cardholder name incorrect, billing postal code matches."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "M",
+      "normalized_code": "m",
+      "label": "International Street & Postal Match (Amex Name Collision!)",
+      "description": "Visa international: street and postal code match. Amex Enhanced AVS M = cardholder name, street and postal code all match.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "amex",
+          "warning": "Amex Enhanced AVS M = cardholder name, billing address and postal code all match."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "P",
+      "normalized_code": "p",
+      "label": "International Postal Match, Street Not Verified",
+      "description": "International postal code matched; street format not verified.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: AVS codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/avs-codes/reference/all/na/avs-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "F",
+      "normalized_code": "f",
+      "label": "UK Street & Postal Match (Amex Name Collision!)",
+      "description": "Visa: street and postal code match (UK only). Amex Enhanced AVS F (native) = cardholder name incorrect, street address matches; some processors (e.g. Cybersource) remap Amex F to name incorrect, postal code matches.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "amex",
+          "warning": "Amex Enhanced AVS F = cardholder name incorrect but address matches (Cybersource remaps F to name incorrect, postal code matches)."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "conflicting_sources",
+        "checked_at": "2026-12-12",
+        "verification_note": "Gateways disagree on Amex F: native Amex Enhanced AVS F = name incorrect, address matches; Cybersource remaps it to name incorrect, postal code matches."
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "K",
+      "normalized_code": "k",
+      "label": "Amex Name Matches Only",
+      "description": "American Express Enhanced AVS: cardholder name matched, address/ZIP did not.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "L",
+      "normalized_code": "l",
+      "label": "Amex Name & Postal Match",
+      "description": "American Express Enhanced AVS: name and postal matched, street did not.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "O",
+      "normalized_code": "o",
+      "label": "Amex Name & Street Match",
+      "description": "American Express Enhanced AVS: name and street matched, postal did not.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal NVP/SOAP: AVS and CVV2 response codes",
+            "url": "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/"
+          }
+        ],
+        "verification_status": "conflicting_sources",
+        "checked_at": "2026-12-12",
+        "verification_note": "Gateways disagree on O: Amex native O = name and address match; Checkout.com describes O as address not verified."
+      }
+    },
+    {
+      "provider": "avs",
+      "code": "T",
+      "normalized_code": "t",
+      "label": "Discover 9-Digit ZIP Matches, Street Does Not",
+      "description": "Discover native AVS: 9-digit ZIP matched while street address did not.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "discover",
+          "warning": "Discover native T = 9-digit ZIP matches, address does not."
+        },
+        {
+          "network_scope": "amex",
+          "warning": "Cybersource returns T for Amex = cardholder name incorrect, street address matches."
+        }
+      ],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "SoFi (Galileo) Docs: AVS codes",
+            "url": "https://docs.tech.sofi.com/pro/reference/api-reference-avs-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

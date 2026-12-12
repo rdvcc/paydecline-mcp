@@ -1,0 +1,263 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "rule_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{3,63}$"
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 140
+    },
+    "when": {
+      "type": "object",
+      "properties": {
+        "canonical_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "raw_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "providers": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "networks": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "mastercard_macs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "avs_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "cvv_codes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "three_ds_status": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "three_ds_reason": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "three_ds_cancel": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "eci_values": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "card_types": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "credit",
+              "debit",
+              "prepaid",
+              "virtual",
+              "commercial",
+              "unknown"
+            ]
+          }
+        },
+        "regions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "US",
+              "EEA",
+              "UK",
+              "APAC",
+              "LATAM",
+              "GLOBAL"
+            ]
+          }
+        },
+        "cross_border": {
+          "type": "boolean"
+        },
+        "new_card": {
+          "type": "boolean"
+        },
+        "zero_issuer_record": {
+          "type": "boolean"
+        },
+        "shared_balance_pool": {
+          "type": "boolean"
+        }
+      },
+      "additionalProperties": false
+    },
+    "overrides": {
+      "type": "object",
+      "properties": {
+        "canonical_id": {
+          "type": "string"
+        },
+        "decline_class": {
+          "type": "string",
+          "enum": [
+            "soft",
+            "hard",
+            "auth_required",
+            "config",
+            "fraud",
+            "approved",
+            "approved_conditional"
+          ]
+        },
+        "severity": {
+          "type": "string",
+          "enum": [
+            "info",
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ]
+        },
+        "owner": {
+          "type": "string",
+          "enum": [
+            "issuer",
+            "network",
+            "merchant_risk",
+            "cardholder",
+            "processor"
+          ]
+        },
+        "retryable": {
+          "type": "boolean"
+        },
+        "retry_strategy": {
+          "type": "string",
+          "enum": [
+            "never",
+            "immediate_once",
+            "exponential_backoff",
+            "fixed_cooldown",
+            "after_data_fix",
+            "after_sca_challenge",
+            "account_updater_first"
+          ]
+        },
+        "max_recommended_attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "penalty_risk": {
+          "type": "string",
+          "enum": [
+            "immediate",
+            "after_limit",
+            "none"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "explanation": {
+      "type": "string",
+      "minLength": 20,
+      "maxLength": 600
+    },
+    "action_steps": {
+      "minItems": 1,
+      "maxItems": 6,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 8
+      }
+    },
+    "primary_sources": {
+      "maxItems": 4,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 160
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "snapshot_ref": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 120
+          }
+        },
+        "required": [
+          "title",
+          "url"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "source_note": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 300
+    },
+    "reference_url": {
+      "type": "string",
+      "format": "uri"
+    }
+  },
+  "required": [
+    "rule_id",
+    "priority",
+    "title",
+    "when",
+    "overrides",
+    "explanation",
+    "action_steps",
+    "primary_sources"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,2034 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "emv_3ds2",
+  "provider_display_name": "EMV 3-D Secure 2 & ECI",
+  "official_total": null,
+  "sources_consulted": [
+    "https://docs.3dsecure.io/3dsv2/specification_231.html",
+    "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures",
+    "https://vcasdocs.cardinalcommerce.com/rdx/docs/trans-status-reason-values",
+    "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values",
+    "https://docs.adyen.com/online-payments/3d-secure/authentication-only",
+    "https://docs.stripe.com/payments/electronic-commerce-indicator",
+    "https://www.checkout.com/docs/developer-resources/codes/eci-values",
+    "https://developer.cybersource.com/docs/cybs/en-us/credentials/developer/hsbc/rest/credentials/credentials-ref-info-payerauth.html"
+  ],
+  "entries": [
+    {
+      "provider": "emv_3ds2",
+      "code": "status:Y",
+      "normalized_code": "status:y",
+      "label": "3DS2 transStatus Y: Authenticated",
+      "description": "Cardholder authentication succeeded cleanly (frictionless or challenge).",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "Y"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:N",
+      "normalized_code": "status:n",
+      "label": "3DS2 transStatus N: Not Authenticated / Denied",
+      "description": "Issuer ACS denied authentication; inspect transStatusReason.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "N"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:U",
+      "normalized_code": "status:u",
+      "label": "3DS2 transStatus U: Authentication Could Not Be Performed",
+      "description": "Technical error, outage, or non-enrolled card prevented 3DS2 completion.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "U"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:A",
+      "normalized_code": "status:a",
+      "label": "3DS2 transStatus A: Attempts Processing Performed",
+      "description": "Proof of authentication attempt generated (check ECI 06 Visa vs 01 MC for liability shift).",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "A"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:C",
+      "normalized_code": "status:c",
+      "label": "3DS2 transStatus C: Challenge Required",
+      "description": "ACS requires interactive cardholder challenge (OTP/biometric) before approval.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "C"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:D",
+      "normalized_code": "status:d",
+      "label": "3DS2 transStatus D: Decoupled Challenge Required",
+      "description": "Challenge required; decoupled authentication confirmed (EMV 3DS 2.2+).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "D"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:R",
+      "normalized_code": "status:r",
+      "label": "3DS2 transStatus R: Authentication Rejected",
+      "description": "Issuer explicitly rejected authentication and requested the authorization not proceed.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "R"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:I",
+      "normalized_code": "status:i",
+      "label": "3DS2 transStatus I: Informational Only",
+      "description": "Informational only; the 3DS Requestor's challenge preference was acknowledged (EMV 3DS 2.2+). No cardholder authentication was performed.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "I"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "status:S",
+      "normalized_code": "status:s",
+      "label": "3DS2 transStatus S: Challenge Using SPC",
+      "description": "Challenge using Secure Payment Confirmation (SPC) is requested (EMV 3DS 2.3.1+). This is a challenge instruction, not a completed authentication.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "S"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatus",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:01",
+      "normalized_code": "reason:01",
+      "label": "3DS2 transStatusReason 01: Card Authentication Failed",
+      "description": "Cardholder failed OTP, biometric, or ACS verification.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:02",
+      "normalized_code": "reason:02",
+      "label": "3DS2 transStatusReason 02: Unknown Device",
+      "description": "Device fingerprint unrecognized by ACS risk engine.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:03",
+      "normalized_code": "reason:03",
+      "label": "3DS2 transStatusReason 03: Unsupported Device",
+      "description": "Device environment unsupported for 3DS2 challenge.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:04",
+      "normalized_code": "reason:04",
+      "label": "3DS2 transStatusReason 04: Exceeds Authentication Frequency Limit",
+      "description": "Cardholder exceeded ACS authentication frequency cap.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:05",
+      "normalized_code": "reason:05",
+      "label": "3DS2 transStatusReason 05: Expired Card",
+      "description": "Card expired during 3DS2 lookup.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:06",
+      "normalized_code": "reason:06",
+      "label": "3DS2 transStatusReason 06: Invalid Card Number",
+      "description": "PAN unrecognized at Directory Server.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:07",
+      "normalized_code": "reason:07",
+      "label": "3DS2 transStatusReason 07: Invalid Transaction",
+      "description": "Invalid 3DS2 message parameters.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:08",
+      "normalized_code": "reason:08",
+      "label": "3DS2 transStatusReason 08: No Card Record",
+      "description": "No issuer record for card at ACS.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:09",
+      "normalized_code": "reason:09",
+      "label": "3DS2 transStatusReason 09: Security Failure",
+      "description": "Cryptographic/security failure in 3DS2 message.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:10",
+      "normalized_code": "reason:10",
+      "label": "3DS2 transStatusReason 10: Stolen Card",
+      "description": "Card flagged stolen at ACS.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:11",
+      "normalized_code": "reason:11",
+      "label": "3DS2 transStatusReason 11: Suspected Fraud",
+      "description": "ACS risk model flagged suspected fraud.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:12",
+      "normalized_code": "reason:12",
+      "label": "3DS2 transStatusReason 12: Transaction Not Permitted to Cardholder",
+      "description": "Cardholder profile disallows 3DS2 online spend.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:13",
+      "normalized_code": "reason:13",
+      "label": "3DS2 transStatusReason 13: Cardholder Not Enrolled in Service",
+      "description": "Card is not enrolled in 3DS2 authentication.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:14",
+      "normalized_code": "reason:14",
+      "label": "3DS2 transStatusReason 14: Transaction Timed Out at the ACS",
+      "description": "Cardholder did not complete challenge before ACS timeout.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:15",
+      "normalized_code": "reason:15",
+      "label": "3DS2 transStatusReason 15: Low Confidence",
+      "description": "ACS risk score yielded insufficient confidence.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:16",
+      "normalized_code": "reason:16",
+      "label": "3DS2 transStatusReason 16: Medium Confidence",
+      "description": "ACS confidence requires step-up verification.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:17",
+      "normalized_code": "reason:17",
+      "label": "3DS2 transStatusReason 17: High Confidence",
+      "description": "ACS risk evaluation showed high confidence.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:18",
+      "normalized_code": "reason:18",
+      "label": "3DS2 transStatusReason 18: Very High Confidence",
+      "description": "ACS risk evaluation showed very high confidence.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:19",
+      "normalized_code": "reason:19",
+      "label": "3DS2 transStatusReason 19: Exceeds ACS Maximum Challenges",
+      "description": "Cardholder exhausted maximum OTP retries at ACS.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:20",
+      "normalized_code": "reason:20",
+      "label": "3DS2 transStatusReason 20: Non-Payment Transaction Not Supported",
+      "description": "Non-payment transaction (NPA) not supported by the ACS.",
+      "primary_canonical_id": "zero_dollar_verification_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:21",
+      "normalized_code": "reason:21",
+      "label": "3DS2 transStatusReason 21: 3RI Transaction Not Supported",
+      "description": "ACS does not support 3DS Requestor Initiated background checks.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:22",
+      "normalized_code": "reason:22",
+      "label": "3DS2 transStatusReason 22: ACS Technical Issue",
+      "description": "Internal ACS server failure.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:23",
+      "normalized_code": "reason:23",
+      "label": "3DS2 transStatusReason 23: Decoupled Authentication Required by ACS",
+      "description": "ACS mandates decoupled mobile approval but merchant did not offer it.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:24",
+      "normalized_code": "reason:24",
+      "label": "3DS2 transStatusReason 24: Decoupled Auth Max Expiry Time Exceeded",
+      "description": "Out-of-band mobile approval timed out.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:25",
+      "normalized_code": "reason:25",
+      "label": "3DS2 transStatusReason 25: Decoupled Auth Was Provided Insufficient Time",
+      "description": "Merchant timeout parameter too short for decoupled app approval.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:26",
+      "normalized_code": "reason:26",
+      "label": "3DS2 transStatusReason 26: Authentication Attempted But Not Performed",
+      "description": "Authentication attempted but not performed by the cardholder.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:27",
+      "normalized_code": "reason:27",
+      "label": "3DS2 transStatusReason 27: Preferred Authentication Method Not Supported",
+      "description": "Requested auth method unsupported by ACS.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:28",
+      "normalized_code": "reason:28",
+      "label": "3DS2 transStatusReason 28: Validation of Content Security Policy Failed",
+      "description": "Validation of content security policy failed (EMV 3DS 2.3.1).",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:29",
+      "normalized_code": "reason:29",
+      "label": "3DS2 transStatusReason 29: Authentication Attempted but Not Completed — Fall Back to Decoupled",
+      "description": "Authentication attempted but not completed by the cardholder; fall back to decoupled authentication (EMV 3DS 2.3.1).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:30",
+      "normalized_code": "reason:30",
+      "label": "3DS2 transStatusReason 30: Authenticated, Additional Authentication Required — Reinitiate as Decoupled",
+      "description": "Authentication completed successfully but additional authentication of the cardholder is required; reinitiate as decoupled authentication (EMV 3DS 2.3.1).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:80",
+      "normalized_code": "reason:80",
+      "label": "3DS2 transStatusReason 80 (DS-specific): Visa Error Connecting to ACS / Mastercard Identity Check Insights",
+      "description": "Range 80–99 is reserved for DS (card network) use. Visa: error connecting to ACS. Mastercard: processed as Identity Check Insights (data-only).",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "conflicting_sources",
+        "checked_at": "2026-12-12",
+        "verification_note": "For Mastercard, Checkout.com calls reason 80 Identity Check Insights while Cardinal calls it Data Only; these appear to be the same data-only service under two names."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:81",
+      "normalized_code": "reason:81",
+      "label": "3DS2 transStatusReason 81 (DS-specific): Visa ACS Timed Out / Mastercard Acquirer Exemption Accepted",
+      "description": "Visa: ACS timed out. Mastercard: acquirer exemption accepted (protocol 2.1). Always interpret with the network.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa",
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "visa vs mastercard",
+          "warning": "Visa 81 = ACS timed out; Mastercard 81 = acquirer exemption accepted (not an issuer exemption, not 'frictionless')."
+        }
+      ],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:82",
+      "normalized_code": "reason:82",
+      "label": "3DS2 transStatusReason 82 (DS-specific): Visa Invalid ACS Response / Mastercard Challenge Mandate Not Performed",
+      "description": "Visa: invalid response from ACS. Mastercard: challenge mandate requested but could not be performed by Smart Authentication Stand-In.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:83",
+      "normalized_code": "reason:83",
+      "label": "3DS2 transStatusReason 83 (DS-specific): Visa ACS System Error / Mastercard DS Dropped ACS Reason",
+      "description": "Visa: system error response from ACS. Mastercard: the DS dropped the ACS reason code because it conflicted with the transaction status (N or R).",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:84",
+      "normalized_code": "reason:84",
+      "label": "3DS2 transStatusReason 84 (DS-specific): Visa CAVV Generation Error / Mastercard Challenge Cancel Indicator Populated",
+      "description": "Visa: internal error while generating CAVV. Mastercard: challenge cancellation indicator populated, so not routed to Smart Authentication Stand-In.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:85",
+      "normalized_code": "reason:85",
+      "label": "3DS2 transStatusReason 85 (Visa DS): VMID Not Eligible for Requested Program",
+      "description": "Visa: VMID not eligible for the requested program.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:86",
+      "normalized_code": "reason:86",
+      "label": "3DS2 transStatusReason 86 (Visa DS): Protocol Version Not Supported by ACS",
+      "description": "Visa: protocol version not supported by the ACS.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "transStatusReason",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:01",
+      "normalized_code": "cancel:01",
+      "label": "3DS2 challengeCancel 01: Cardholder Selected Cancel",
+      "description": "Cardholder clicked Cancel inside the 3DS2 challenge window.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:02",
+      "normalized_code": "cancel:02",
+      "label": "3DS2 challengeCancel 02: 3DS Requestor Cancelled (EMV 3DS 2.1.0 only)",
+      "description": "EMV 3DS 2.1.0: 3DS Requestor cancelled the authentication. In 2.2.0 and later, 02 is reserved for future EMVCo use (invalid).",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:03",
+      "normalized_code": "cancel:03",
+      "label": "3DS2 challengeCancel 03: Timed Out — Decoupled Authentication (2.2+) / Transaction Abandoned (2.1.0)",
+      "description": "EMV 3DS 2.2.0+: transaction timed out — decoupled authentication. EMV 3DS 2.1.0: transaction abandoned.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:04",
+      "normalized_code": "cancel:04",
+      "label": "3DS2 challengeCancel 04: Transaction Timed Out at ACS (Other)",
+      "description": "ACS challenge timed out after CReq arrived.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:05",
+      "normalized_code": "cancel:05",
+      "label": "3DS2 challengeCancel 05: Timed Out at ACS — First CReq Not Received",
+      "description": "Transaction timed out at the ACS: the first CReq was not received by the ACS. Popup/iframe blocking is one possible cause, not the definition.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:06",
+      "normalized_code": "cancel:06",
+      "label": "3DS2 challengeCancel 06: Transaction Error",
+      "description": "Protocol error occurred inside challenge window.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:07",
+      "normalized_code": "cancel:07",
+      "label": "3DS2 challengeCancel 07: Unknown Cancellation",
+      "description": "Unspecified challenge cancellation.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:08",
+      "normalized_code": "cancel:08",
+      "label": "3DS2 challengeCancel 08: Transaction Timed Out at SDK",
+      "description": "Client 3DS SDK timed out waiting for ACS response.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: challengeCancel values",
+            "url": "https://vcasdocs.cardinalcommerce.com/cardinal-adx/docs/challenge-cancel-values"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:09",
+      "normalized_code": "cancel:09",
+      "label": "3DS2 challengeCancel 09: Error Message in Response to the CRes Sent by the ACS",
+      "description": "EMV 3DS 2.3.1: an error message was sent in response to the CRes sent by the ACS.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "cancel:10",
+      "normalized_code": "cancel:10",
+      "label": "3DS2 challengeCancel 10: Error Message in Response to the CReq Received by the ACS",
+      "description": "EMV 3DS 2.3.1: an error message was returned in response to the CReq received by the ACS.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "challengeCancel",
+      "provenance": {
+        "sources": [
+          {
+            "title": "EMV 3DS 2.3.1 specification (public reprint, 3dsecure.io)",
+            "url": "https://docs.3dsecure.io/3dsv2/specification_231.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:visa:05",
+      "normalized_code": "eci:visa:05",
+      "label": "ECI 05 (Visa/Amex/Discover/JCB): Fully Authenticated",
+      "description": "Full 3DS authentication completed with liability shift.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "amex",
+        "discover",
+        "jcb"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:visa:06",
+      "normalized_code": "eci:visa:06",
+      "label": "ECI 06 (Visa/Amex/Discover/JCB): Attempted — Liability Shift",
+      "description": "Authentication attempted (issuer or cardholder not participating). On Visa this generally qualifies for liability shift, subject to network rules and exclusions (e.g. transactions excluded from attempts processing); an authenticated ECI is necessary but not sufficient.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "amex",
+        "discover",
+        "jcb"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "visa vs mastercard",
+          "warning": "ECI 06 grants liability shift on Visa/Amex/Discover/JCB, but means NO liability shift on Mastercard."
+        }
+      ],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:visa:07",
+      "normalized_code": "eci:visa:07",
+      "label": "ECI 07 (Visa/Amex/Discover/JCB): Not Authenticated",
+      "description": "Standard e-commerce without 3DS authentication; no liability shift.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "visa",
+        "amex",
+        "discover",
+        "jcb"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:02",
+      "normalized_code": "eci:mc:02",
+      "label": "ECI 02 (Mastercard): Fully Authenticated",
+      "description": "Mastercard Identity Check full authentication with liability shift.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:01",
+      "normalized_code": "eci:mc:01",
+      "label": "ECI 01 (Mastercard): Attempted — Liability Shift",
+      "description": "Mastercard 3DS attempted; carries liability shift.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:00",
+      "normalized_code": "eci:mc:00",
+      "label": "ECI 00 (Mastercard): Not Authenticated",
+      "description": "Mastercard authentication failed or not performed; no liability shift.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:06",
+      "normalized_code": "eci:mc:06",
+      "label": "ECI 06 (Mastercard): Acquirer SCA Exemption / Network Token Without 3DS — No Liability Shift",
+      "description": "Mastercard ECI 06: merchant-based liability — used for acquirer SCA exemptions or network-token transactions without 3DS. No liability shift.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [
+        {
+          "network_scope": "mastercard vs visa",
+          "warning": "Mastercard ECI 06 provides NO liability shift (unlike Visa ECI 06)."
+        }
+      ],
+      "status": "active",
+      "sub_protocol": "eci",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: Payer authentication reference",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/credentials/developer/hsbc/rest/credentials/credentials-ref-info-payerauth.html"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:87",
+      "normalized_code": "reason:87",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 87 (Visa DS): Excluded from Attempts Processing",
+      "description": "Visa: transaction is excluded from attempts processing (includes non-reloadable prepaid cards and non-payment authentications).",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Checkout.com documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:88",
+      "normalized_code": "reason:88",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 88 (Visa DS): Requested Program Not Supported by ACS",
+      "description": "Visa: the requested program is not supported by the ACS.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Checkout.com documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:89",
+      "normalized_code": "reason:89",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 89 (Visa DS): CAVV Included in Response",
+      "description": "Visa: CAVV included in the response. Informational; the transStatus decides the outcome.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Checkout.com documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:90",
+      "normalized_code": "reason:90",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 90 (Visa DS): Issuer SCA Required",
+      "description": "Visa: the issuer requires strong customer authentication.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Checkout.com Docs: Diagnose 3DS authentication failures",
+            "url": "https://www.checkout.com/docs/payments/authenticate-payments/3d-secure/diagnose-authentication-failures"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Checkout.com documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:91",
+      "normalized_code": "reason:91",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 91 (Visa DS): Can Be Used for FIDO Enrollment",
+      "description": "Visa only: can be used for FIDO enrollment.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: transStatusReason values",
+            "url": "https://vcasdocs.cardinalcommerce.com/rdx/docs/trans-status-reason-values"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Visa Acceptance (Cardinal) documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "reason:92",
+      "normalized_code": "reason:92",
+      "sub_protocol": "transStatusReason",
+      "label": "3DS2 transStatusReason 92 (Visa DS): Cannot Be Used for FIDO Enrollment",
+      "description": "Visa only: cannot be used for FIDO enrollment.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "visa"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Visa Acceptance (Cardinal) Docs: transStatusReason values",
+            "url": "https://vcasdocs.cardinalcommerce.com/rdx/docs/trans-status-reason-values"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Visa Directory Server code; only Visa Acceptance (Cardinal) documentation was checked."
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:04",
+      "normalized_code": "eci:mc:04",
+      "sub_protocol": "eci",
+      "label": "ECI 04 (Mastercard): Identity Check Data Only",
+      "description": "Frictionless data-only transaction through the Mastercard Identity Check Data Only service; not authenticated, no liability shift.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "emv_3ds2",
+      "code": "eci:mc:07",
+      "normalized_code": "eci:mc:07",
+      "sub_protocol": "eci",
+      "label": "ECI 07 (Mastercard): Partial Shipment or Recurring",
+      "description": "Mastercard ECI 07: partial shipment or recurring transaction (gateway descriptions vary; Checkout.com links it to SCA exemption / not attempted).",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Electronic Commerce Indicator",
+            "url": "https://docs.stripe.com/payments/electronic-commerce-indicator"
+          }
+        ],
+        "verification_status": "conflicting_sources",
+        "checked_at": "2026-12-12",
+        "verification_note": "Stripe describes Mastercard ECI 07 as partial shipment or recurring; Checkout.com links it to an SCA exemption / authentication not attempted."
+      }
+    }
+  ]
+}

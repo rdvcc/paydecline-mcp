@@ -1,0 +1,1210 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "adyen",
+  "provider_display_name": "Adyen Refusal Reasons",
+  "official_total": 42,
+  "sources_consulted": [
+    "https://docs.adyen.com/development-resources/refusal-reasons/",
+    "https://docs.adyen.com/development-resources/raw-acquirer-responses",
+    "https://docs.adyen.com/online-payments/auto-rescue/cards"
+  ],
+  "entries": [
+    {
+      "provider": "adyen",
+      "code": "0",
+      "normalized_code": "0",
+      "label": "(no refusal reason)",
+      "description": "Can appear alongside an Authorised result. Ignore it; the transaction succeeded.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "unknown"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "2",
+      "normalized_code": "2",
+      "label": "Refused",
+      "description": "Generic issuer refusal; inspect refusalReasonRaw and Visa/MC MAC.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "refused"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "3",
+      "normalized_code": "3",
+      "label": "Referral",
+      "description": "Issuer requested referral verification.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "referral"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "4",
+      "normalized_code": "4",
+      "label": "Acquirer Error",
+      "description": "Transient error occurred at the acquiring bank.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "acquirer error"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "5",
+      "normalized_code": "5",
+      "label": "Blocked Card",
+      "description": "Card is blocked or restricted by issuer.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "blocked card"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "6",
+      "normalized_code": "6",
+      "label": "Expired Card",
+      "description": "Card expiration date passed.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "expired card"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "7",
+      "normalized_code": "7",
+      "label": "Invalid Amount",
+      "description": "Amount mismatch during processing.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "invalid amount"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "8",
+      "normalized_code": "8",
+      "label": "Invalid Card Number",
+      "description": "PAN failed validation or does not exist.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "invalid card number"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "9",
+      "normalized_code": "9",
+      "label": "Issuer Unavailable",
+      "description": "Issuing bank host could not be reached.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "issuer unavailable"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "10",
+      "normalized_code": "10",
+      "label": "Not Supported",
+      "description": "Card or transaction type unsupported by issuer/acquirer.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "not supported"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "11",
+      "normalized_code": "11",
+      "label": "3D Not Authenticated",
+      "description": "3D Secure authentication was not completed or failed.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "3d not authenticated"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "12",
+      "normalized_code": "12",
+      "label": "Not Enough Balance",
+      "description": "Insufficient funds on card or prepaid balance.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "not enough balance"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "14",
+      "normalized_code": "14",
+      "label": "Acquirer Fraud",
+      "description": "Declined as suspected fraud by acquirer.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "acquirer fraud"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "15",
+      "normalized_code": "15",
+      "label": "Cancelled",
+      "description": "The transaction was cancelled.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "cancelled"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "16",
+      "normalized_code": "16",
+      "label": "Shopper Cancelled",
+      "description": "Shopper explicitly aborted checkout or 3DS challenge.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "shopper cancelled"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "17",
+      "normalized_code": "17",
+      "label": "Invalid PIN",
+      "description": "Incorrect PIN supplied.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "invalid pin"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "18",
+      "normalized_code": "18",
+      "label": "PIN Tries Exceeded",
+      "description": "PIN retry threshold exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "pin tries exceeded"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "19",
+      "normalized_code": "19",
+      "label": "PIN Validation Not Possible",
+      "description": "Issuer could not validate PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "pin validation not possible"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "20",
+      "normalized_code": "20",
+      "label": "FRAUD",
+      "description": "Pre-authorisation risk checks gave a fraud score of 100 or more.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "fraud"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "21",
+      "normalized_code": "21",
+      "label": "Not Submitted",
+      "description": "Transaction was not submitted to acquirer.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "not submitted"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "22",
+      "normalized_code": "22",
+      "label": "FRAUD-CANCELLED",
+      "description": "Pre- and post-authorisation risk checks combined gave a fraud score of 100 or more.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "fraud-cancelled"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "23",
+      "normalized_code": "23",
+      "label": "Transaction Not Permitted",
+      "description": "Card program or issuer prohibits this transaction.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "transaction not permitted"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "24",
+      "normalized_code": "24",
+      "label": "CVC Declined",
+      "description": "CVC/CVV2 security code mismatch.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "cvc declined"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "25",
+      "normalized_code": "25",
+      "label": "Restricted Card",
+      "description": "Maps to issuer decline codes 62 \"Restricted Card\" and 62 \"Invalid card in this country\".",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "restricted card"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "26",
+      "normalized_code": "26",
+      "label": "Revocation Of Auth",
+      "description": "Cardholder revoked recurring authorization.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "revocation of auth"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R1",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "27",
+      "normalized_code": "27",
+      "label": "Declined Non Generic",
+      "description": "Issuer decline that Adyen does not map to a specific refusal reason; check refusalReasonRaw for the issuer's response.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "declined non generic"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "28",
+      "normalized_code": "28",
+      "label": "Withdrawal Amount Exceeded",
+      "description": "Amount limit exceeded for period.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "withdrawal amount exceeded"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "29",
+      "normalized_code": "29",
+      "label": "Withdrawal Count Exceeded",
+      "description": "Transaction count limit exceeded.",
+      "primary_canonical_id": "withdrawal_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "withdrawal count exceeded"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "31",
+      "normalized_code": "31",
+      "label": "Issuer Suspected Fraud",
+      "description": "Issuing bank flagged suspected fraud.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "issuer suspected fraud"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "32",
+      "normalized_code": "32",
+      "label": "AVS Declined",
+      "description": "Billing address verification (AVS) failed.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "avs declined"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "33",
+      "normalized_code": "33",
+      "label": "Card Requires Online PIN",
+      "description": "Online PIN required by card.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "card requires online pin"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "34",
+      "normalized_code": "34",
+      "label": "No Checking Account Available",
+      "description": "No checking account on card.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "no checking account available"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "52",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "35",
+      "normalized_code": "35",
+      "label": "No Savings Account Available",
+      "description": "No savings account on card.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "no savings account available"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "53",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "36",
+      "normalized_code": "36",
+      "label": "Mobile PIN Required",
+      "description": "Mobile wallet PIN verification required.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "mobile pin required"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "37",
+      "normalized_code": "37",
+      "label": "Contactless Fallback",
+      "description": "The shopper abandoned the payment after being asked to use PIN or swipe instead of contactless.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "contactless fallback"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "38",
+      "normalized_code": "38",
+      "label": "Authentication Required",
+      "description": "PSD2 SCA soft decline; step up to EMV 3DS2.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "authentication required"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "39",
+      "normalized_code": "39",
+      "label": "RREQ Not Received From DS",
+      "description": "The issuer or scheme could not report the 3DS outcome via RReq.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "rreq not received from ds"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "40",
+      "normalized_code": "40",
+      "label": "Current AID Is In Penalty Box",
+      "description": "Payment network unreachable. Retry with a different payment method.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "current aid is in penalty box"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "41",
+      "normalized_code": "41",
+      "label": "CVM Required Restart Payment",
+      "description": "Cardholder verification method required.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "cvm required restart payment"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "42",
+      "normalized_code": "42",
+      "label": "3DS Authentication Error",
+      "description": "Technical failure during 3DS2 exchange.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "3ds authentication error"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "46",
+      "normalized_code": "46",
+      "label": "Transaction blocked by Adyen to prevent excessive retry fees",
+      "description": "Adyen's retry-prevention service blocked the payment to avoid scheme penalty fees for excessive retries.",
+      "primary_canonical_id": "excessive_retry_blocked",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "blocked by scheme hard-stop rule"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "adyen",
+      "code": "50",
+      "normalized_code": "50",
+      "label": "Token Revoked",
+      "description": "The shopper disabled the merchant's token for recurring charges.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Adyen Docs: Refusal reasons",
+            "url": "https://docs.adyen.com/development-resources/refusal-reasons/"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

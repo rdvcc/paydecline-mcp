@@ -1,0 +1,592 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "discover_jcb_upi",
+  "provider_display_name": "Discover / UnionPay Differential Codes",
+  "official_total": null,
+  "sources_consulted": [
+    "https://docs.stripe.com/declines/network-codes",
+    "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes",
+    "https://developer.dnapayments.com/docs/ecommerce/checkout/response-codes/",
+    "https://developer.cybersource.com/docs/cybs/en-us/api-fields/reference/all/so/api-fields/cc-credit-reply-processor-response.html"
+  ],
+  "entries": [
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A0",
+      "normalized_code": "unionpay:a0",
+      "label": "UnionPay MAC / Security Verification Failed",
+      "description": "UnionPay message authentication code failure.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A0"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A0",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A2",
+      "normalized_code": "unionpay:a2",
+      "label": "UnionPay Approved With Fault",
+      "description": "UnionPay A2: transaction successful with fault (approved); confirm with the transfer bank.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A2"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A2",
+      "provenance": {
+        "sources": [
+          {
+            "title": "DNA Payments Docs: Response codes",
+            "url": "https://developer.dnapayments.com/docs/ecommerce/checkout/response-codes/"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Meaning read from DNA Payments; the Cybersource description was only seen in a search excerpt."
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A3",
+      "normalized_code": "unionpay:a3",
+      "label": "UnionPay Transfer-in Account Not Found",
+      "description": "UnionPay A3: account not found on the transfer-in side.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A3"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A3",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A4",
+      "normalized_code": "unionpay:a4",
+      "label": "UnionPay Approved With Fault",
+      "description": "UnionPay A4: transaction successful with fault (approved).",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A4"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A4",
+      "provenance": {
+        "sources": [
+          {
+            "title": "DNA Payments Docs: Response codes",
+            "url": "https://developer.dnapayments.com/docs/ecommerce/checkout/response-codes/"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Meaning read from DNA Payments; the Cybersource description was only seen in a search excerpt."
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A5",
+      "normalized_code": "unionpay:a5",
+      "label": "UnionPay Approved With Fault",
+      "description": "UnionPay A5: transaction successful with fault (approved).",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A5"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A5",
+      "provenance": {
+        "sources": [
+          {
+            "title": "DNA Payments Docs: Response codes",
+            "url": "https://developer.dnapayments.com/docs/ecommerce/checkout/response-codes/"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Meaning read from DNA Payments; the Cybersource description was only seen in a search excerpt."
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A6",
+      "normalized_code": "unionpay:a6",
+      "label": "UnionPay Approved With Fault",
+      "description": "UnionPay A6: transaction successful with fault (approved). Treat as approved, not as a decline.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A6"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A6",
+      "provenance": {
+        "sources": [
+          {
+            "title": "DNA Payments Docs: Response codes",
+            "url": "https://developer.dnapayments.com/docs/ecommerce/checkout/response-codes/"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Meaning read from DNA Payments; the Cybersource description was only seen in a search excerpt."
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:A7",
+      "normalized_code": "unionpay:a7",
+      "label": "UnionPay Security Processing Error",
+      "description": "UnionPay cryptographic/security processing error.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "A7"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "A7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:40",
+      "normalized_code": "unionpay:40",
+      "label": "UnionPay/Discover Requested Function Not Supported",
+      "description": "Requested service or channel unsupported by card.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "40"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "40",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:64",
+      "normalized_code": "discover:64",
+      "label": "Discover/UnionPay Original Amount Incorrect",
+      "description": "Submitted reversal or capture amount mismatches original authorization.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "64"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "64",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:78",
+      "normalized_code": "discover:78",
+      "label": "Discover Invalid/Nonexistent Account",
+      "description": "Discover 78: invalid or nonexistent account specified (general).",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "78"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:65",
+      "normalized_code": "discover:65",
+      "label": "Discover Exceeds Withdrawal Count Limit",
+      "description": "Discover 65: exceeds withdrawal count limit.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "65"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:98",
+      "normalized_code": "unionpay:98",
+      "label": "UnionPay Issuer Response Not Received",
+      "description": "Upstream issuer failed to reply within switch SLA.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "98"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "98",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:99",
+      "normalized_code": "unionpay:99",
+      "label": "UnionPay PIN Format Error",
+      "description": "PIN formatting or encryption key error.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "99"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "99",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:N7",
+      "normalized_code": "discover:n7",
+      "label": "Discover AVS or CID Mismatch",
+      "description": "Discover N7: decline for AVS or CID mismatch.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [
+        "N7"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:1A",
+      "normalized_code": "unionpay:1a",
+      "label": "UnionPay Additional Customer Authentication Required",
+      "description": "UnionPay 1A: additional customer authentication required (SCA).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:68",
+      "normalized_code": "unionpay:68",
+      "label": "UnionPay Issuer Response Timeout",
+      "description": "UnionPay 68: issuer response timeout.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "unionpay:34",
+      "normalized_code": "unionpay:34",
+      "label": "UnionPay Fraud",
+      "description": "UnionPay 34: fraud (pick-up).",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "unionpay"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:83",
+      "normalized_code": "discover:83",
+      "label": "Discover Domain Restriction Controls Failure",
+      "description": "Discover 83: domain restriction controls failure.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "discover_jcb_upi",
+      "code": "discover:51",
+      "normalized_code": "discover:51",
+      "label": "Discover Decline",
+      "description": "Discover 51: decline (Discover labels 51 generically as 'Decline').",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "discover"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Network decline codes",
+            "url": "https://docs.stripe.com/declines/network-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

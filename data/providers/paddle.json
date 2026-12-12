@@ -1,0 +1,584 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "paddle",
+  "provider_display_name": "Paddle Billing Error Codes",
+  "official_total": 22,
+  "sources_consulted": [
+    "https://developer.paddle.com/api-reference/transactions/get-transaction",
+    "https://github.com/PaddleHQ/paddle-openapi"
+  ],
+  "entries": [
+    {
+      "provider": "paddle",
+      "code": "already_canceled",
+      "normalized_code": "already_canceled",
+      "label": "Already Canceled",
+      "description": "The amount was already canceled. Paddle notes this is not typically returned for payment attempts.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "already_refunded",
+      "normalized_code": "already_refunded",
+      "label": "Already Refunded",
+      "description": "The amount was already refunded. Paddle notes this is not typically returned for payment attempts.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "authentication_failed",
+      "normalized_code": "authentication_failed",
+      "label": "Authentication Failed",
+      "description": "3D Secure or cardholder authentication failed.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "blocked_by_policy",
+      "normalized_code": "blocked_by_policy",
+      "label": "Blocked by Seller Policy",
+      "description": "Payment blocked by policy checks configured by the seller (not a Paddle-wide risk/compliance policy).",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "blocked_card",
+      "normalized_code": "blocked_card",
+      "label": "Blocked Card",
+      "description": "The issuer reports the card is frozen, lost, damaged or stolen.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "canceled",
+      "normalized_code": "canceled",
+      "label": "Mandate Canceled",
+      "description": "The customer canceled the mandate for recurring payments.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "declined",
+      "normalized_code": "declined",
+      "label": "Declined",
+      "description": "Declined with no further information (generic).",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "declined_not_retryable",
+      "normalized_code": "declined_not_retryable",
+      "label": "Declined (Not Retryable)",
+      "description": "Permanent hard decline; do not retry.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "expired_card",
+      "normalized_code": "expired_card",
+      "label": "Expired Card",
+      "description": "Card expiration date has passed.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "fraud",
+      "normalized_code": "fraud",
+      "label": "Suspected Fraud",
+      "description": "The issuer or the payment provider flagged the payment as potentially fraudulent.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "invalid_amount",
+      "normalized_code": "invalid_amount",
+      "label": "Invalid Amount",
+      "description": "The amount is too high or too low for the issuer or payment provider to process.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "invalid_payment_details",
+      "normalized_code": "invalid_payment_details",
+      "label": "Invalid Payment Details",
+      "description": "The payment provider says the payment method is not valid, typically because it has expired.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "issuer_unavailable",
+      "normalized_code": "issuer_unavailable",
+      "label": "Issuer Unavailable",
+      "description": "Issuing bank host temporarily unavailable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "not_enough_balance",
+      "normalized_code": "not_enough_balance",
+      "label": "Not Enough Balance",
+      "description": "Card balance or credit limit is insufficient.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "preferred_network_not_supported",
+      "normalized_code": "preferred_network_not_supported",
+      "label": "Preferred Network Not Supported",
+      "description": "Requested co-badged card network is unsupported.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "prepaid_card_not_supported",
+      "normalized_code": "prepaid_card_not_supported",
+      "label": "Prepaid Card Not Supported",
+      "description": "Prepaid cards are blocked on this Paddle account (account-level setting).",
+      "primary_canonical_id": "prepaid_or_virtual_card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "psp_error",
+      "normalized_code": "psp_error",
+      "label": "PSP Error",
+      "description": "Error from the payment service provider with no further information.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "redacted_payment_method",
+      "normalized_code": "redacted_payment_method",
+      "label": "Redacted Payment Method",
+      "description": "The payment provider received no payment method details because they were redacted.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "system_error",
+      "normalized_code": "system_error",
+      "label": "System Error",
+      "description": "Internal system malfunction during payment processing.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "transaction_not_permitted",
+      "normalized_code": "transaction_not_permitted",
+      "label": "Transaction Not Permitted",
+      "description": "The issuer does not allow this payment because of account limits or legal/compliance reasons.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "unknown",
+      "normalized_code": "unknown",
+      "label": "Unknown Failure",
+      "description": "Unspecified payment failure reason.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paddle",
+      "code": "payment_attempt_expired",
+      "normalized_code": "payment_attempt_expired",
+      "label": "Payment Attempt Expired",
+      "description": "The customer did not complete the payment before it expired (for example a QR-code approval flow).",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Paddle API Reference: Get a transaction (payments[].error_code)",
+            "url": "https://developer.paddle.com/api-reference/transactions/get-transaction"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

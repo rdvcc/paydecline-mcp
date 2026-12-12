@@ -1,0 +1,505 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "canonical_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{2,63}$"
+    },
+    "domain": {
+      "type": "string",
+      "enum": [
+        "funds_and_limits",
+        "card_lifecycle",
+        "fraud_and_risk",
+        "auth_and_verification",
+        "policy_and_channel",
+        "retry_and_lifecycle",
+        "network_and_infra",
+        "merchant_config",
+        "approval_signals"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 100
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 400
+    },
+    "severity": {
+      "type": "string",
+      "enum": [
+        "info",
+        "low",
+        "medium",
+        "high",
+        "critical"
+      ]
+    },
+    "decline_class": {
+      "type": "string",
+      "enum": [
+        "soft",
+        "hard",
+        "auth_required",
+        "config",
+        "fraud",
+        "approved",
+        "approved_conditional"
+      ]
+    },
+    "owner": {
+      "type": "string",
+      "enum": [
+        "issuer",
+        "network",
+        "merchant_risk",
+        "cardholder",
+        "processor"
+      ]
+    },
+    "retry_guidance": {
+      "type": "object",
+      "properties": {
+        "retryable": {
+          "type": "boolean"
+        },
+        "strategy": {
+          "type": "string",
+          "enum": [
+            "never",
+            "immediate_once",
+            "exponential_backoff",
+            "fixed_cooldown",
+            "after_data_fix",
+            "after_sca_challenge",
+            "account_updater_first"
+          ]
+        },
+        "min_cooldown_seconds": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 9007199254740991
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "recommended_schedule_hours": {
+          "maxItems": 10,
+          "type": "array",
+          "items": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          }
+        },
+        "max_recommended_attempts": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        },
+        "network_limits": {
+          "type": "object",
+          "properties": {
+            "visa": {
+              "type": "object",
+              "properties": {
+                "category": {
+                  "anyOf": [
+                    {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "const": 1
+                        },
+                        {
+                          "type": "number",
+                          "const": 2
+                        },
+                        {
+                          "type": "number",
+                          "const": 3
+                        },
+                        {
+                          "type": "number",
+                          "const": 4
+                        }
+                      ]
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "max_attempts_30d_scheme": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "max_attempts_30d_conservative": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "cit_mit_counted_separately": {
+                  "type": "boolean"
+                },
+                "penalty_risk": {
+                  "type": "string",
+                  "enum": [
+                    "immediate",
+                    "after_limit",
+                    "none"
+                  ]
+                },
+                "notes": {
+                  "type": "string",
+                  "maxLength": 320
+                }
+              },
+              "required": [
+                "category",
+                "max_attempts_30d_scheme",
+                "max_attempts_30d_conservative",
+                "cit_mit_counted_separately",
+                "penalty_risk",
+                "notes"
+              ],
+              "additionalProperties": false
+            },
+            "mastercard": {
+              "type": "object",
+              "properties": {
+                "max_attempts_24h": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "max_attempts_30d": {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 9007199254740991
+                },
+                "mac_override_guidance": {
+                  "type": "string",
+                  "maxLength": 320
+                },
+                "penalty_risk": {
+                  "type": "string",
+                  "enum": [
+                    "immediate",
+                    "after_limit",
+                    "none"
+                  ]
+                }
+              },
+              "required": [
+                "max_attempts_24h",
+                "max_attempts_30d",
+                "mac_override_guidance",
+                "penalty_risk"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "visa",
+            "mastercard"
+          ],
+          "additionalProperties": false
+        },
+        "dunning_engineering_note": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 520
+        }
+      },
+      "required": [
+        "retryable",
+        "strategy",
+        "min_cooldown_seconds",
+        "recommended_schedule_hours",
+        "max_recommended_attempts",
+        "network_limits",
+        "dunning_engineering_note"
+      ],
+      "additionalProperties": false
+    },
+    "end_user_message": {
+      "type": "object",
+      "properties": {
+        "en": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 240
+        },
+        "anti_enumeration_safe": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "en",
+        "anti_enumeration_safe"
+      ],
+      "additionalProperties": false
+    },
+    "developer_actions": {
+      "minItems": 1,
+      "maxItems": 5,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "priority": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 1
+              },
+              {
+                "type": "number",
+                "const": 2
+              },
+              {
+                "type": "number",
+                "const": 3
+              }
+            ]
+          },
+          "action_code": {
+            "type": "string",
+            "pattern": "^[A-Z0-9_]+$"
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 200
+          },
+          "implementation_hint": {
+            "type": "string",
+            "minLength": 15,
+            "maxLength": 500
+          }
+        },
+        "required": [
+          "priority",
+          "action_code",
+          "summary",
+          "implementation_hint"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "virtual_prepaid_pitfalls": {
+      "type": "object",
+      "properties": {
+        "applies_to_virtual_prepaid": {
+          "type": "boolean"
+        },
+        "frequency_tier": {
+          "type": "string",
+          "enum": [
+            "very_high",
+            "high",
+            "medium",
+            "low",
+            "none"
+          ]
+        },
+        "scenarios": {
+          "maxItems": 5,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scenario_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9_]+$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 5,
+                "maxLength": 120
+              },
+              "trigger_signals": {
+                "minItems": 1,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 3
+                }
+              },
+              "root_cause": {
+                "type": "string",
+                "minLength": 15,
+                "maxLength": 600
+              },
+              "diagnostic_steps": {
+                "minItems": 1,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 5
+                }
+              },
+              "resolution_steps": {
+                "minItems": 1,
+                "maxItems": 6,
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 5
+                }
+              },
+              "common_platforms": {
+                "default": [],
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            },
+            "required": [
+              "scenario_id",
+              "title",
+              "trigger_signals",
+              "root_cause",
+              "diagnostic_steps",
+              "resolution_steps",
+              "common_platforms"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "applies_to_virtual_prepaid",
+        "frequency_tier",
+        "scenarios"
+      ],
+      "additionalProperties": false
+    },
+    "reference_urls": {
+      "minItems": 1,
+      "maxItems": 6,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 120
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "guide",
+              "error_page",
+              "research",
+              "glossary",
+              "standard"
+            ]
+          }
+        },
+        "required": [
+          "title",
+          "url",
+          "kind"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 3,
+                "maxLength": 160
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "snapshot_ref": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "title",
+              "url"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "official_source",
+            "secondary_sources",
+            "single_secondary_source",
+            "conflicting_sources",
+            "partially_reviewed"
+          ]
+        },
+        "verification_note": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400
+        },
+        "checked_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": [
+        "sources",
+        "verification_status",
+        "checked_at"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "schema_version",
+    "canonical_id",
+    "domain",
+    "title",
+    "summary",
+    "severity",
+    "decline_class",
+    "owner",
+    "retry_guidance",
+    "end_user_message",
+    "developer_actions",
+    "virtual_prepaid_pitfalls",
+    "reference_urls",
+    "provenance"
+  ],
+  "additionalProperties": false
+}

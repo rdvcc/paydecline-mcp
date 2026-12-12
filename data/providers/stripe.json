@@ -1,0 +1,1484 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "stripe",
+  "provider_display_name": "Stripe Decline & Advice Codes",
+  "official_total": 50,
+  "sources_consulted": [
+    "https://docs.stripe.com/declines/codes",
+    "https://docs.stripe.com/declines/card",
+    "https://docs.stripe.com/error-codes",
+    "https://docs.stripe.com/declines/network-codes"
+  ],
+  "entries": [
+    {
+      "provider": "stripe",
+      "code": "approve_with_id",
+      "normalized_code": "approve_with_id",
+      "label": "Approve With ID",
+      "description": "The payment can't be authorised. Attempt it again; if it still fails, the customer should contact their card issuer.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "08",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "authentication_required",
+      "normalized_code": "authentication_required",
+      "label": "Authentication Required (SCA)",
+      "description": "Card requires 3D Secure / Strong Customer Authentication step-up.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "call_issuer",
+      "normalized_code": "call_issuer",
+      "label": "Call Issuer",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "card_not_supported",
+      "normalized_code": "card_not_supported",
+      "label": "Card Not Supported",
+      "description": "The card doesn't support this type of purchase.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "card_velocity_exceeded",
+      "normalized_code": "card_velocity_exceeded",
+      "label": "Card Velocity Exceeded",
+      "description": "The customer has exceeded the balance, credit limit, or transaction amount limit available on their card.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "currency_not_supported",
+      "normalized_code": "currency_not_supported",
+      "label": "Currency Not Supported",
+      "description": "Card does not accept charges in the requested currency.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "do_not_honor",
+      "normalized_code": "do_not_honor",
+      "label": "Do Not Honor",
+      "description": "Generic issuer decline; inspect network_decline_code and network_advice_code.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "do_not_try_again",
+      "normalized_code": "do_not_try_again",
+      "label": "Do Not Try Again",
+      "description": "(Deprecated) The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "deprecated",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "duplicate_transaction",
+      "normalized_code": "duplicate_transaction",
+      "label": "Duplicate Transaction",
+      "description": "Identical charge submitted recently.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "expired_card",
+      "normalized_code": "expired_card",
+      "label": "Expired Card",
+      "description": "Card expiration date has passed.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "fraudulent",
+      "normalized_code": "fraudulent",
+      "label": "Fraudulent",
+      "description": "The payment was declined because Stripe suspects that it is fraudulent. Do not reveal details to the customer; present it like generic_decline.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "generic_decline",
+      "normalized_code": "generic_decline",
+      "label": "Generic Decline",
+      "description": "The card was declined for an unknown reason, or Stripe Radar / Adaptive Acceptance blocked the payment.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "incorrect_cvc",
+      "normalized_code": "incorrect_cvc",
+      "label": "Incorrect CVC",
+      "description": "Entered security code failed issuer verification.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "incorrect_number",
+      "normalized_code": "incorrect_number",
+      "label": "Incorrect Card Number",
+      "description": "Submitted card number is invalid.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "incorrect_pin",
+      "normalized_code": "incorrect_pin",
+      "label": "Incorrect PIN",
+      "description": "Entered PIN is incorrect.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "incorrect_zip",
+      "normalized_code": "incorrect_zip",
+      "label": "Incorrect ZIP / Postal Code",
+      "description": "Submitted postal/ZIP code failed AVS check.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "insufficient_funds",
+      "normalized_code": "insufficient_funds",
+      "label": "Insufficient Funds",
+      "description": "Card lacks sufficient available funds for authorization.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_account",
+      "normalized_code": "invalid_account",
+      "label": "Invalid Account",
+      "description": "Card or linked account is invalid.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_amount",
+      "normalized_code": "invalid_amount",
+      "label": "Invalid Amount",
+      "description": "Amount invalid or exceeds permitted range.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_cvc",
+      "normalized_code": "invalid_cvc",
+      "label": "Invalid CVC Format",
+      "description": "The CVC number is incorrect.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_expiry_month",
+      "normalized_code": "invalid_expiry_month",
+      "label": "Invalid Expiry Month",
+      "description": "Expiration month is invalid.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_expiry_year",
+      "normalized_code": "invalid_expiry_year",
+      "label": "Invalid Expiry Year",
+      "description": "Expiration year is invalid.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_number",
+      "normalized_code": "invalid_number",
+      "label": "Invalid Card Number Format",
+      "description": "The card number is incorrect.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "invalid_pin",
+      "normalized_code": "invalid_pin",
+      "label": "Invalid PIN",
+      "description": "The PIN entered is incorrect.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "issuer_not_available",
+      "normalized_code": "issuer_not_available",
+      "label": "Issuer Not Available",
+      "description": "Issuing bank host could not be reached.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "lost_card",
+      "normalized_code": "lost_card",
+      "label": "Lost Card",
+      "description": "The payment was declined because the card has been reported as lost. Do not reveal the specific reason to the customer; present it as generic_decline.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "41",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "merchant_blacklist",
+      "normalized_code": "merchant_blacklist",
+      "label": "Merchant Blocklist",
+      "description": "Blocked by merchant's Stripe Radar blocklist.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "new_account_information_available",
+      "normalized_code": "new_account_information_available",
+      "label": "New Account Information Available",
+      "description": "The card, or the account the card is connected to, is invalid. The customer should contact their card issuer.",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "no_action_taken",
+      "normalized_code": "no_action_taken",
+      "label": "No Action Taken",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "21",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "not_permitted",
+      "normalized_code": "not_permitted",
+      "label": "Not Permitted",
+      "description": "The payment isn't permitted. The customer should contact their card issuer.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "offline_pin_required",
+      "normalized_code": "offline_pin_required",
+      "label": "Offline PIN Required",
+      "description": "Card requires offline PIN verification.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "online_or_offline_pin_required",
+      "normalized_code": "online_or_offline_pin_required",
+      "label": "PIN Required",
+      "description": "Card requires online or offline PIN entry.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "pickup_card",
+      "normalized_code": "pickup_card",
+      "label": "Pick Up Card",
+      "description": "The customer can't use this card to make this payment (it may have been reported lost or stolen). They should contact their card issuer.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "pin_try_exceeded",
+      "normalized_code": "pin_try_exceeded",
+      "label": "PIN Tries Exceeded",
+      "description": "PIN retry count exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "processing_error",
+      "normalized_code": "processing_error",
+      "label": "Processing Error",
+      "description": "An error occurred while processing the card. Ask the customer to try again; if it still fails, contact the card issuer.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "reenter_transaction",
+      "normalized_code": "reenter_transaction",
+      "label": "Re-enter Transaction",
+      "description": "The payment couldn't be processed by the issuer for an unknown reason. Attempt it again; if it still fails, the customer should contact their card issuer.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "19",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "restricted_card",
+      "normalized_code": "restricted_card",
+      "label": "Restricted Card",
+      "description": "The customer can't use this card to make this payment (it may have been reported lost or stolen). They should contact their card issuer.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "revocation_of_all_authorizations",
+      "normalized_code": "revocation_of_all_authorizations",
+      "label": "Revocation of All Authorizations",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "R3",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "revocation_of_authorization",
+      "normalized_code": "revocation_of_authorization",
+      "label": "Revocation of Authorization",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "R1",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "security_violation",
+      "normalized_code": "security_violation",
+      "label": "Security Violation",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "service_not_allowed",
+      "normalized_code": "service_not_allowed",
+      "label": "Service Not Allowed",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "stolen_card",
+      "normalized_code": "stolen_card",
+      "label": "Stolen Card",
+      "description": "The payment was declined because the card is reported stolen. Do not reveal the specific reason to the customer; present it as generic_decline.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "stop_payment_order",
+      "normalized_code": "stop_payment_order",
+      "label": "Stop Payment Order",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "R0",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "testmode_decline",
+      "normalized_code": "testmode_decline",
+      "label": "Test Mode Decline",
+      "description": "Stripe test-mode simulated decline card used.",
+      "primary_canonical_id": "test_mode_live_card_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "transaction_not_allowed",
+      "normalized_code": "transaction_not_allowed",
+      "label": "Transaction Not Allowed",
+      "description": "The card was declined for an unknown reason. The customer should contact their card issuer.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "try_again_later",
+      "normalized_code": "try_again_later",
+      "label": "Try Again Later",
+      "description": "(Deprecated) The card was declined for an unknown reason. Ask the customer to try again; if it keeps failing, contact the card issuer.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "deprecated",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "withdrawal_count_limit_exceeded",
+      "normalized_code": "withdrawal_count_limit_exceeded",
+      "label": "Withdrawal Count Limit Exceeded",
+      "description": "The customer has exceeded the balance or credit limit available on their card.",
+      "primary_canonical_id": "withdrawal_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "decline_code",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "advice:confirm_card_data",
+      "normalized_code": "advice:confirm_card_data",
+      "label": "Stripe Advice: Confirm Card Data",
+      "description": "Stripe advice_code: the issuer declined because some of the provided information is incorrect; the customer needs to validate the card information.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "advice_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Card declines",
+            "url": "https://docs.stripe.com/declines/card"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "advice:do_not_try_again",
+      "normalized_code": "advice:do_not_try_again",
+      "label": "Stripe Advice: Do Not Try Again",
+      "description": "Stripe advice_code: the card was declined and you shouldn't use it again for the same transaction. See the decline code for the reason.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "advice_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Card declines",
+            "url": "https://docs.stripe.com/declines/card"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "advice:try_again_later",
+      "normalized_code": "advice:try_again_later",
+      "label": "Stripe Advice: Try Again Later",
+      "description": "Stripe advice_code: the issuer declined the transaction, but you can retry it.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "advice_code",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Card declines",
+            "url": "https://docs.stripe.com/declines/card"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "authentication_not_handled",
+      "normalized_code": "authentication_not_handled",
+      "sub_protocol": "decline_code",
+      "label": "Authentication Not Handled",
+      "description": "Related to authentication_required. The customer tried to proceed without performing the required authentication, so the issuer declined again. Run the EMV 3DS / SCA flow; for off-session payments, collect authentication on-session first.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "incorrect_address",
+      "normalized_code": "incorrect_address",
+      "sub_protocol": "decline_code",
+      "label": "Incorrect Address",
+      "description": "The address entered by the customer is incorrect. The customer should try again with the correct address.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "stripe",
+      "code": "mobile_device_authentication_required",
+      "normalized_code": "mobile_device_authentication_required",
+      "sub_protocol": "decline_code",
+      "label": "Mobile Device Authentication Required",
+      "description": "The card was declined because the transaction requires authentication. Ask the customer to retry by tapping their mobile device again.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Stripe Docs: Decline codes",
+            "url": "https://docs.stripe.com/declines/codes"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

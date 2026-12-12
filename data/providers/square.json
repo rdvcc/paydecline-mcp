@@ -1,0 +1,1390 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "square",
+  "provider_display_name": "Square Payments ErrorCodes",
+  "official_total": 164,
+  "sources_consulted": [
+    "https://developer.squareup.com/reference/square/enums/ErrorCode",
+    "https://github.com/square/connect-api-specification"
+  ],
+  "entries": [
+    {
+      "provider": "square",
+      "code": "CARD_EXPIRED",
+      "normalized_code": "card_expired",
+      "label": "Card Expired",
+      "description": "Square Payments API ErrorCode CARD_EXPIRED: Card Expired.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_EXPIRATION",
+      "normalized_code": "invalid_expiration",
+      "label": "Invalid Expiration",
+      "description": "Square Payments API ErrorCode INVALID_EXPIRATION: Invalid Expiration.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_EXPIRATION_YEAR",
+      "normalized_code": "invalid_expiration_year",
+      "label": "Invalid Expiration Year",
+      "description": "Square Payments API ErrorCode INVALID_EXPIRATION_YEAR: Invalid Expiration Year.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_EXPIRATION_DATE",
+      "normalized_code": "invalid_expiration_date",
+      "label": "Invalid Expiration Date",
+      "description": "Square Payments API ErrorCode INVALID_EXPIRATION_DATE: Invalid Expiration Date.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "BAD_EXPIRATION",
+      "normalized_code": "bad_expiration",
+      "label": "Bad Expiration",
+      "description": "Square Payments API ErrorCode BAD_EXPIRATION: Bad Expiration.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "EXPIRATION_FAILURE",
+      "normalized_code": "expiration_failure",
+      "label": "Expiration Verification Failed",
+      "description": "Square Payments API ErrorCode EXPIRATION_FAILURE: Expiration Verification Failed.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "UNSUPPORTED_CARD_BRAND",
+      "normalized_code": "unsupported_card_brand",
+      "label": "Unsupported Card Brand",
+      "description": "Square Payments API ErrorCode UNSUPPORTED_CARD_BRAND: Unsupported Card Brand.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "UNSUPPORTED_CURRENCY",
+      "normalized_code": "unsupported_currency",
+      "label": "Unsupported Currency",
+      "description": "Square API ErrorCode UNSUPPORTED_CURRENCY: the request references a currency that Square does not support. A general request-validation error, not an issuer decline.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "UNSUPPORTED_COUNTRY",
+      "normalized_code": "unsupported_country",
+      "label": "Unsupported Country",
+      "description": "Square API ErrorCode UNSUPPORTED_COUNTRY: the request references a country that Square does not support. A general request-validation error, not an issuer decline.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CURRENCY_MISMATCH",
+      "normalized_code": "currency_mismatch",
+      "label": "Currency Mismatch",
+      "description": "Square Payments API ErrorCode CURRENCY_MISMATCH: Currency Mismatch.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_CARD",
+      "normalized_code": "invalid_card",
+      "label": "Invalid Card",
+      "description": "Square Payments API ErrorCode INVALID_CARD: Invalid Card.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_CARD_DATA",
+      "normalized_code": "invalid_card_data",
+      "label": "Invalid Card Data",
+      "description": "Square Payments API ErrorCode INVALID_CARD_DATA: Invalid Card Data.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "PAN_FAILURE",
+      "normalized_code": "pan_failure",
+      "label": "PAN Failure",
+      "description": "Square Payments API ErrorCode PAN_FAILURE: PAN Failure.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "GENERIC_DECLINE",
+      "normalized_code": "generic_decline",
+      "label": "Generic Decline",
+      "description": "Square Payments API ErrorCode GENERIC_DECLINE: Generic Decline.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_DECLINED",
+      "normalized_code": "card_declined",
+      "label": "Card Declined",
+      "description": "Square Payments API ErrorCode CARD_DECLINED: Card Declined.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_DECLINED_CALL_ISSUER",
+      "normalized_code": "card_declined_call_issuer",
+      "label": "Card Declined - Call Issuer",
+      "description": "Square Payments API ErrorCode CARD_DECLINED_CALL_ISSUER: Card Declined - Call Issuer.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_DECLINED_VERIFICATION_REQUIRED",
+      "normalized_code": "card_declined_verification_required",
+      "label": "Card Declined - Verification Required (SCA)",
+      "description": "Square Payments API ErrorCode CARD_DECLINED_VERIFICATION_REQUIRED: Card Declined - Verification Required (SCA).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CVV_FAILURE",
+      "normalized_code": "cvv_failure",
+      "label": "CVV Failure",
+      "description": "Square Payments API ErrorCode CVV_FAILURE: CVV Failure.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "VERIFY_CVV_FAILURE",
+      "normalized_code": "verify_cvv_failure",
+      "label": "Verify CVV Failure",
+      "description": "Square Payments API ErrorCode VERIFY_CVV_FAILURE: Verify CVV Failure.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "ADDRESS_VERIFICATION_FAILURE",
+      "normalized_code": "address_verification_failure",
+      "label": "Address Verification (AVS) Failure",
+      "description": "Square Payments API ErrorCode ADDRESS_VERIFICATION_FAILURE: the issuer declined because the postal code did not verify (AVS).",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "VERIFY_AVS_FAILURE",
+      "normalized_code": "verify_avs_failure",
+      "label": "Verify AVS Failure",
+      "description": "Square Payments API ErrorCode VERIFY_AVS_FAILURE: Verify AVS Failure.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_POSTAL_CODE",
+      "normalized_code": "invalid_postal_code",
+      "label": "Invalid Postal Code",
+      "description": "Square API ErrorCode INVALID_POSTAL_CODE: the postal code is incorrectly formatted (request validation, not an issuer AVS mismatch).",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_ACCOUNT",
+      "normalized_code": "invalid_account",
+      "label": "Invalid Account",
+      "description": "Square Payments API ErrorCode INVALID_ACCOUNT: Invalid Account.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "ACCOUNT_UNUSABLE",
+      "normalized_code": "account_unusable",
+      "label": "Account Unusable",
+      "description": "Square Payments API ErrorCode ACCOUNT_UNUSABLE: Account Unusable.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INSUFFICIENT_FUNDS",
+      "normalized_code": "insufficient_funds",
+      "label": "Insufficient Funds",
+      "description": "Square Payments API ErrorCode INSUFFICIENT_FUNDS: Insufficient Funds.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INSUFFICIENT_PERMISSIONS",
+      "normalized_code": "insufficient_permissions",
+      "label": "Insufficient Permissions",
+      "description": "Square Payments API ErrorCode INSUFFICIENT_PERMISSIONS: the Square (merchant) account does not have permission to accept this payment.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARDHOLDER_INSUFFICIENT_PERMISSIONS",
+      "normalized_code": "cardholder_insufficient_permissions",
+      "label": "Cardholder Insufficient Permissions",
+      "description": "Square Payments API ErrorCode CARDHOLDER_INSUFFICIENT_PERMISSIONS: Cardholder Insufficient Permissions.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "TRANSACTION_LIMIT",
+      "normalized_code": "transaction_limit",
+      "label": "Transaction Amount Outside Issuer Limit",
+      "description": "Square Payments API ErrorCode TRANSACTION_LIMIT: the issuer indicates the amount is too high or too low.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "PAYMENT_LIMIT_EXCEEDED",
+      "normalized_code": "payment_limit_exceeded",
+      "label": "Payment Limit Exceeded",
+      "description": "Square Payments API ErrorCode PAYMENT_LIMIT_EXCEEDED: the payment amount exceeds the merchant's Square processing limit (merchant-side, not a cardholder limit).",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "VOICE_FAILURE",
+      "normalized_code": "voice_failure",
+      "label": "Voice Referral Required",
+      "description": "Square Payments API ErrorCode VOICE_FAILURE: Voice Referral Required.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_NOT_SUPPORTED",
+      "normalized_code": "card_not_supported",
+      "label": "Card Not Supported",
+      "description": "Square Payments API ErrorCode CARD_NOT_SUPPORTED: Card Not Supported.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_PIN",
+      "normalized_code": "invalid_pin",
+      "label": "Invalid PIN",
+      "description": "Square Payments API ErrorCode INVALID_PIN: Invalid PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "MISSING_PIN",
+      "normalized_code": "missing_pin",
+      "label": "Missing PIN",
+      "description": "Square Payments API ErrorCode MISSING_PIN: Missing PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "ALLOWABLE_PIN_TRIES_EXCEEDED",
+      "normalized_code": "allowable_pin_tries_exceeded",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "Square Payments API ErrorCode ALLOWABLE_PIN_TRIES_EXCEEDED: Allowable PIN Tries Exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_TOKEN_EXPIRED",
+      "normalized_code": "card_token_expired",
+      "label": "Card Token Expired",
+      "description": "Square API ErrorCode CARD_TOKEN_EXPIRED: the card nonce/token from the Square Web Payments SDK has expired (not a network token or cryptogram).",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_TOKEN_USED",
+      "normalized_code": "card_token_used",
+      "label": "Card Token Already Used",
+      "description": "Square API ErrorCode CARD_TOKEN_USED: the card nonce/token was already used; request a new nonce.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "TEMPORARY_ERROR",
+      "normalized_code": "temporary_error",
+      "label": "Temporary Error",
+      "description": "Square API ErrorCode TEMPORARY_ERROR: a temporary internal Square error; safe to retry with the same idempotency key.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "RATE_LIMITED",
+      "normalized_code": "rate_limited",
+      "label": "Rate Limited",
+      "description": "Square API ErrorCode RATE_LIMITED: the API rate limit was exceeded (HTTP 429). Not related to card-network retry rules.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_PROCESSING_NOT_ENABLED",
+      "normalized_code": "card_processing_not_enabled",
+      "label": "Card Processing Not Enabled",
+      "description": "Square Payments API ErrorCode CARD_PROCESSING_NOT_ENABLED: Card Processing Not Enabled.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "UNSUPPORTED_ENTRY_METHOD",
+      "normalized_code": "unsupported_entry_method",
+      "label": "Unsupported Entry Method",
+      "description": "Square Payments API ErrorCode UNSUPPORTED_ENTRY_METHOD: Unsupported Entry Method.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "READER_DECLINED",
+      "normalized_code": "reader_declined",
+      "label": "Reader Declined",
+      "description": "The card was declined by the card reader for an unknown reason.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CHIP_INSERTION_REQUIRED",
+      "normalized_code": "chip_insertion_required",
+      "label": "Chip Insertion Required",
+      "description": "The issuer requires the card to be read using a chip reader.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_ENCRYPTED_CARD",
+      "normalized_code": "invalid_encrypted_card",
+      "label": "Invalid Encrypted Card",
+      "description": "The encrypted card data is invalid.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "MANUALLY_ENTERED_PAYMENT_NOT_SUPPORTED",
+      "normalized_code": "manually_entered_payment_not_supported",
+      "label": "Manually Entered Payment Not Supported",
+      "description": "The card issuer declined manually keyed card entry.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "AMOUNT_TOO_HIGH",
+      "normalized_code": "amount_too_high",
+      "label": "Amount Too High",
+      "description": "The payment amount is too high for the payment source.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "AMOUNT_TOO_LOW",
+      "normalized_code": "amount_too_low",
+      "label": "Amount Too Low",
+      "description": "The payment amount is too low for the payment source.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "GIFT_CARD_AVAILABLE_AMOUNT",
+      "normalized_code": "gift_card_available_amount",
+      "label": "Gift Card Available Amount",
+      "description": "Returned with an insufficient-funds failure on a gift card; includes the available balance.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "BUYER_REFUSED_PAYMENT",
+      "normalized_code": "buyer_refused_payment",
+      "label": "Buyer Refused Payment",
+      "description": "The bank account rejected or did not authorize the payment.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "INVALID_LOCATION",
+      "normalized_code": "invalid_location",
+      "label": "Invalid Location",
+      "description": "The Square account cannot take payments in the specified region.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "CARD_PRESENCE_REQUIRED",
+      "normalized_code": "card_presence_required",
+      "label": "Card Presence Required",
+      "description": "The transaction requires the card to be physically present.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "PAYMENT_SOURCE_NOT_ENABLED_FOR_TARGET",
+      "normalized_code": "payment_source_not_enabled_for_target",
+      "label": "Payment Source Not Enabled",
+      "description": "The merchant or location cannot accept this payment source.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "APPLE_TTP_PIN_TOKEN",
+      "normalized_code": "apple_ttp_pin_token",
+      "label": "Apple Tap to Pay PIN Required",
+      "description": "The issuer requested PIN entry in an Apple Tap to Pay transaction; a token for the PIN flow is returned.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "square",
+      "code": "REFUND_DECLINED",
+      "normalized_code": "refund_declined",
+      "label": "Refund Declined",
+      "description": "The card issuer declined the refund.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Square API Reference: ErrorCode enum",
+            "url": "https://developer.squareup.com/reference/square/enums/ErrorCode"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

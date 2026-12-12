@@ -1,0 +1,530 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "mastercard_mac",
+  "provider_display_name": "Mastercard Merchant Advice Codes (DE48 SE84)",
+  "official_total": null,
+  "sources_consulted": [
+    "https://developers.tabapay.com/docs/merchant-advice-code-mac",
+    "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/",
+    "https://docs.payabl.com/docs/mastercard-merchant-advice-codes",
+    "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+  ],
+  "entries": [
+    {
+      "provider": "mastercard_mac",
+      "code": "01",
+      "normalized_code": "01",
+      "label": "New Account Information Available",
+      "description": "Updated card credentials exist; query Mastercard ABU / Network Token before retrying.",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Merchant Advice Codes",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "02",
+      "normalized_code": "02",
+      "label": "Cannot Approve at This Time, Try Again Later",
+      "description": "Temporary issuer refusal; retry later within Mastercard TPE 10/24h & 35/30d limits.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal: Avoid excessive retries penalties",
+            "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "03",
+      "normalized_code": "03",
+      "label": "Do Not Try Again",
+      "description": "Do not try again. If the transaction is retried within 30 days and declined again with MAC 03 or 21, Mastercard charges a fee per declined attempt.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal: Avoid excessive retries penalties",
+            "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+          },
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "04",
+      "normalized_code": "04",
+      "label": "Token Requirements Not Fulfilled",
+      "description": "Merchant must submit a valid Mastercard MDES network token/cryptogram.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "21",
+      "normalized_code": "21",
+      "label": "Payment Cancellation (Recurring Stop)",
+      "description": "Payment cancellation (cardholder stopped recurring payments). If the transaction is retried within 30 days and declined again with MAC 03 or 21, Mastercard charges a fee per declined attempt.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal: Avoid excessive retries penalties",
+            "url": "https://www.paypal.com/us/brc/article/avoid-excessive-retries-penalties"
+          },
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "22",
+      "normalized_code": "22",
+      "label": "Merchant Does Not Qualify for Product Code",
+      "description": "Merchant category/product code is ineligible for this Mastercard program.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "payabl. Docs: Mastercard Merchant Advice Codes",
+            "url": "https://docs.payabl.com/docs/mastercard-merchant-advice-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "24",
+      "normalized_code": "24",
+      "label": "Retry After 1 Hour",
+      "description": "Retry after 1 hour (Mastercard use only).",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "25",
+      "normalized_code": "25",
+      "label": "Retry After 24 Hours",
+      "description": "Retry after 24 hours (Mastercard use only).",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "26",
+      "normalized_code": "26",
+      "label": "Retry After 2 Days",
+      "description": "Retry after 2 days (Mastercard use only).",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "27",
+      "normalized_code": "27",
+      "label": "Retry After 4 Days",
+      "description": "Retry after 4 days (Mastercard use only).",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "28",
+      "normalized_code": "28",
+      "label": "Retry After 6 Days",
+      "description": "Retry after 6 days (Mastercard use only).",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "29",
+      "normalized_code": "29",
+      "label": "Retry After 8 Days",
+      "description": "Retry after 8 days (Mastercard use only).",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "30",
+      "normalized_code": "30",
+      "label": "Retry After 10 Days (Max Standard Timed MAC)",
+      "description": "Issuer timed cooldown: wait at least 10 days (highest standard timed Mastercard MAC; no 31/32).",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "40",
+      "normalized_code": "40",
+      "label": "Non-Reloadable Prepaid Card",
+      "description": "Signals a non-reloadable prepaid card; unsuitable for open-ended recurring MIT billing.",
+      "primary_canonical_id": "prepaid_or_virtual_card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Merchant Advice Codes",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "41",
+      "normalized_code": "41",
+      "label": "Single-Use Virtual Card Number",
+      "description": "Signals a single-use virtual card; cannot be reused for subsequent recurring captures.",
+      "primary_canonical_id": "prepaid_or_virtual_card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Merchant Advice Codes",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "42",
+      "normalized_code": "42",
+      "label": "Sanctions Score Limit Exceeded",
+      "description": "Mastercard Sanctions Scoring Service score exceeded the threshold; do not auto-retry.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "43",
+      "normalized_code": "43",
+      "label": "Multi-Use Virtual Card Number",
+      "description": "Signals a reloadable multi-use virtual card; recurring use is possible once balance/controls are satisfied.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Merchant Advice Codes",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/merchant-responses/merchant-advice-codes/"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "mastercard_mac",
+      "code": "05",
+      "normalized_code": "05",
+      "label": "Negotiated Value Not Approved",
+      "description": "Mastercard MAC 05: negotiated value not approved.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "mastercard"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "payabl. Docs: Mastercard Merchant Advice Codes",
+            "url": "https://docs.payabl.com/docs/mastercard-merchant-advice-codes"
+          },
+          {
+            "title": "TabaPay Docs: Merchant Advice Codes",
+            "url": "https://developers.tabapay.com/docs/merchant-advice-code-mac"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "cvv2",
+  "provider_display_name": "CVV2 / CVC2 / CID Response Codes",
+  "official_total": null,
+  "sources_consulted": [
+    "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md",
+    "https://developer.paypal.com/api/nvp-soap/AVSResponseCodes/",
+    "https://www.chase.com/business/support/payments/address-card-verification"
+  ],
+  "entries": [
+    {
+      "provider": "cvv2",
+      "code": "M",
+      "normalized_code": "m",
+      "label": "CVV2 Match",
+      "description": "Card security code matched issuer record.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "N",
+      "normalized_code": "n",
+      "label": "CVV2 No Match",
+      "description": "Entered security code failed verification at issuer.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "P",
+      "normalized_code": "p",
+      "label": "Not Processed",
+      "description": "Security code was not processed by issuer or processor.",
+      "primary_canonical_id": "cvv_missing_or_unverified",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "S",
+      "normalized_code": "s",
+      "label": "Should Have Been Present (Omitted)",
+      "description": "Merchant indicated CVV2 was missing from card although issuer expected it.",
+      "primary_canonical_id": "cvv_missing_or_unverified",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "U",
+      "normalized_code": "u",
+      "label": "Issuer Unable to Process / Not Certified",
+      "description": "Issuing bank does not support CVV2 verification or lacked encryption keys.",
+      "primary_canonical_id": "cvv_missing_or_unverified",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "X",
+      "normalized_code": "x",
+      "label": "Not Supported by Card Association / No Response",
+      "description": "Cybersource: card verification is not supported by the card association. PayPal: no response. Gateway-level code, not a Visa/Mastercard CVV2 result.",
+      "primary_canonical_id": "cvv_missing_or_unverified",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "I",
+      "normalized_code": "i",
+      "label": "Invalid / Failed Format Check",
+      "description": "Gateway-level code (Cybersource, PayPal): the security code failed the processor's data validation (invalid or null). Not a card-network result code.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "cvv2",
+      "code": "D",
+      "normalized_code": "d",
+      "label": "Suspicious (Issuer)",
+      "description": "Cybersource-specific: the issuing bank considered the transaction suspicious. Not a card-network CVV2 result code.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Cybersource Docs: CVN codes",
+            "url": "https://developer.cybersource.com/docs/cybs/en-us/sa/developer/all/sa-checkout/secure-acceptance/sa-cvn-codes.md"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

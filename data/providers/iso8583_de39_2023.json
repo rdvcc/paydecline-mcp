@@ -1,0 +1,1404 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "iso8583_de39_2023",
+  "provider_display_name": "ISO 8583:2023 Table D.3",
+  "official_total": null,
+  "sources_consulted": [
+    "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+  ],
+  "entries": [
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "0000",
+      "normalized_code": "0000",
+      "label": "Approved",
+      "description": "ISO 8583:2023 full authorization approval.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "0002",
+      "normalized_code": "0002",
+      "label": "Approved Partial",
+      "description": "ISO 8583:2023 partial authorization approval for available funds.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "0085",
+      "normalized_code": "0085",
+      "label": "No Reason to Decline",
+      "description": "ISO 8583:2023 action code 0085: no reason to decline (e.g., positive account verification).",
+      "primary_canonical_id": "account_verification_approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "85",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1000",
+      "normalized_code": "1000",
+      "label": "Do Not Honor",
+      "description": "ISO 8583:2023 generic issuer decline.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1001",
+      "normalized_code": "1001",
+      "label": "Expired Card",
+      "description": "ISO 8583:2023 card validity period has ended.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1002",
+      "normalized_code": "1002",
+      "label": "Suspected Fraud",
+      "description": "ISO 8583:2023 issuer fraud-risk decline.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1003",
+      "normalized_code": "1003",
+      "label": "Card Acceptor Contact Acquirer",
+      "description": "ISO 8583:2023: card acceptor contact acquirer.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1004",
+      "normalized_code": "1004",
+      "label": "Restricted Card",
+      "description": "ISO 8583:2023 card usage restricted by issuer controls.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1006",
+      "normalized_code": "1006",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "ISO 8583:2023 PIN retry threshold reached.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1007",
+      "normalized_code": "1007",
+      "label": "Refer to Card Issuer",
+      "description": "ISO 8583:2023 issuer verification required.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1009",
+      "normalized_code": "1009",
+      "label": "Invalid Merchant",
+      "description": "ISO 8583:2023 invalid or inactive merchant configuration.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1010",
+      "normalized_code": "1010",
+      "label": "Invalid Amount",
+      "description": "ISO 8583:2023 authorization amount outside permitted format/range.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1011",
+      "normalized_code": "1011",
+      "label": "Invalid Card Number",
+      "description": "ISO 8583:2023 PAN does not exist or failed validation.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1015",
+      "normalized_code": "1015",
+      "label": "Requested Function Not Supported",
+      "description": "ISO 8583:2023 requested operation is unsupported for this card.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1016",
+      "normalized_code": "1016",
+      "label": "Not Sufficient Funds",
+      "description": "ISO 8583:2023 available funds below requested authorization.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1017",
+      "normalized_code": "1017",
+      "label": "Incorrect PIN",
+      "description": "ISO 8583:2023 submitted PIN mismatch.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1018",
+      "normalized_code": "1018",
+      "label": "No Card Record",
+      "description": "ISO 8583:2023 card record not found at issuer.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1019",
+      "normalized_code": "1019",
+      "label": "Transaction Not Permitted to Cardholder",
+      "description": "ISO 8583:2023 cardholder program disallows this transaction.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1020",
+      "normalized_code": "1020",
+      "label": "Transaction Not Permitted to Terminal",
+      "description": "ISO 8583:2023 terminal or merchant lacks channel enablement.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1079",
+      "normalized_code": "1079",
+      "label": "Exceeds Withdrawal Amount Limit",
+      "description": "ISO 8583:2023: exceeds withdrawal amount limit.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1022",
+      "normalized_code": "1022",
+      "label": "Security Violation",
+      "description": "ISO 8583:2023 security/MAC/cryptogram validation failed.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1023",
+      "normalized_code": "1023",
+      "label": "Exceeds Withdrawal Frequency Limit",
+      "description": "ISO 8583:2023 frequency/count threshold exceeded.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1024",
+      "normalized_code": "1024",
+      "label": "Violation of Law",
+      "description": "ISO 8583:2023 regulatory or geographic compliance block.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "93",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1025",
+      "normalized_code": "1025",
+      "label": "Card Not Effective",
+      "description": "ISO 8583:2023 card not yet active or before valid-from date.",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1026",
+      "normalized_code": "1026",
+      "label": "Invalid PIN Block",
+      "description": "ISO 8583:2023 encrypted PIN block failed validation.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1029",
+      "normalized_code": "1029",
+      "label": "Suspected Counterfeit Card",
+      "description": "ISO 8583:2023 counterfeit or compromised card suspicion.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1030",
+      "normalized_code": "1030",
+      "label": "Currency Not Acceptable",
+      "description": "ISO 8583:2023 currency is not accepted for this card/merchant.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1035",
+      "normalized_code": "1035",
+      "label": "Closed Account",
+      "description": "ISO 8583:2023: closed account, or restricted for closing.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "46",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1061",
+      "normalized_code": "1061",
+      "label": "Transaction Not Supported (5C)",
+      "description": "ISO 8583:2023 modern equivalent mapping to Visa 5C transaction not supported.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "5C",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1067",
+      "normalized_code": "1067",
+      "label": "Strong Customer Authentication Required (1A)",
+      "description": "ISO 8583:2023 explicit SCA soft-decline code corresponding to Visa 1A / MC 65.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1075",
+      "normalized_code": "1075",
+      "label": "Stop Payment Order (R0)",
+      "description": "ISO 8583:2023 single recurring payment stopped by cardholder.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R0",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1076",
+      "normalized_code": "1076",
+      "label": "Revocation of Authorization (R1)",
+      "description": "ISO 8583:2023 recurring authorization revoked for merchant.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R1",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1077",
+      "normalized_code": "1077",
+      "label": "Revocation of All Authorizations (R3)",
+      "description": "ISO 8583:2023 all recurring authorizations revoked on card.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R3",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1083",
+      "normalized_code": "1083",
+      "label": "Transaction Blocked by Cardholder — Contact Cardholder",
+      "description": "ISO 8583:2023: transaction blocked by cardholder; contact cardholder.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "9G",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "2000",
+      "normalized_code": "2000",
+      "label": "Pick-up",
+      "description": "ISO 8583:2023 permanent card capture instruction.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "2008",
+      "normalized_code": "2008",
+      "label": "Lost Card - Pick Up",
+      "description": "ISO 8583:2023 lost card permanent capture.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "41",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "2009",
+      "normalized_code": "2009",
+      "label": "Stolen Card - Pick Up",
+      "description": "ISO 8583:2023 stolen card permanent capture.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9102",
+      "normalized_code": "9102",
+      "label": "Invalid Transaction",
+      "description": "ISO 8583:2023: invalid transaction (could not be processed).",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9107",
+      "normalized_code": "9107",
+      "label": "Issuer or Switch Inoperative",
+      "description": "ISO 8583:2023 issuer host temporarily unreachable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9108",
+      "normalized_code": "9108",
+      "label": "Destination Not Found",
+      "description": "ISO 8583:2023 unable to route transaction to destination.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "92",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9109",
+      "normalized_code": "9109",
+      "label": "System Error",
+      "description": "ISO 8583:2023 upstream system malfunction.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9113",
+      "normalized_code": "9113",
+      "label": "Duplicate Transmission",
+      "description": "ISO 8583:2023 duplicate message detected.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1032",
+      "normalized_code": "1032",
+      "label": "Lost/Stolen Card",
+      "description": "ISO 8583:2023: lost/stolen card.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1033",
+      "normalized_code": "1033",
+      "label": "Authorization Lifecycle Unacceptable",
+      "description": "ISO 8583:2023: authorization lifecycle unacceptable.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1034",
+      "normalized_code": "1034",
+      "label": "Authorization Lifecycle Has Expired",
+      "description": "ISO 8583:2023: authorization lifecycle has expired.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1045",
+      "normalized_code": "1045",
+      "label": "Verification Data Failed",
+      "description": "ISO 8583:2023: verification data failed.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1012",
+      "normalized_code": "1012",
+      "label": "PIN Data Required",
+      "description": "ISO 8583:2023: PIN data required.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "1078",
+      "normalized_code": "1078",
+      "label": "Transaction Does Not Fulfil AML Requirements",
+      "description": "ISO 8583:2023: transaction does not fulfil anti-money-laundering requirements.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "2007",
+      "normalized_code": "2007",
+      "label": "Pick-up Card, Special Condition",
+      "description": "ISO 8583:2023: pick-up card, special condition.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9103",
+      "normalized_code": "9103",
+      "label": "Re-enter Transaction",
+      "description": "ISO 8583:2023: re-enter transaction.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9111",
+      "normalized_code": "9111",
+      "label": "Card Issuer Timed Out",
+      "description": "ISO 8583:2023: card issuer timed out.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_2023",
+      "code": "9112",
+      "normalized_code": "9112",
+      "label": "Card Issuer Unavailable",
+      "description": "ISO 8583:2023: card issuer unavailable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "ASC X9: ISO 8583:2023 Annex D code listings",
+            "url": "https://x9.org/wp-content/uploads/2024/12/iso-8583-ed3-annex-d-code-listings-11-19.pdf"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

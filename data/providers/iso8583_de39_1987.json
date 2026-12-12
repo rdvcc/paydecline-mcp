@@ -1,0 +1,1287 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "iso8583_de39_1987",
+  "provider_display_name": "ISO 8583:1987 DE39",
+  "official_total": null,
+  "sources_consulted": [
+    "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48",
+    "https://en.wikipedia.org/wiki/AS_2805"
+  ],
+  "entries": [
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "00",
+      "normalized_code": "00",
+      "label": "Approved",
+      "description": "Transaction approved for full requested amount by issuer.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "01",
+      "normalized_code": "01",
+      "label": "Refer to Card Issuer",
+      "description": "Issuer requested voice or direct cardholder verification prior to approval.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "02",
+      "normalized_code": "02",
+      "label": "Refer to Issuer Special Condition",
+      "description": "Issuer requested special-condition authorization referral.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "02",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "03",
+      "normalized_code": "03",
+      "label": "Invalid Merchant",
+      "description": "Acquirer or merchant identifier is not recognized or inactive.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "04",
+      "normalized_code": "04",
+      "label": "Pick Up Card",
+      "description": "Pick-up card: issuer instructs the card be retained.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "05",
+      "normalized_code": "05",
+      "label": "Do Not Honor",
+      "description": "Generic issuer refusal without a specific public sub-reason; inspect secondary signals.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "06",
+      "normalized_code": "06",
+      "label": "Error",
+      "description": "General upstream processing error interrupted the authorization.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "06",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "07",
+      "normalized_code": "07",
+      "label": "Pick Up Card Special Condition",
+      "description": "Pick-up card, special condition.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "07",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "08",
+      "normalized_code": "08",
+      "label": "Honor With Identification",
+      "description": "Approved conditionally upon cardholder identity verification at point of sale.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "08",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "10",
+      "normalized_code": "10",
+      "label": "Partial Approval",
+      "description": "Issuer approved less than the requested amount, commonly on prepaid balances.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "11",
+      "normalized_code": "11",
+      "label": "VIP Approval",
+      "description": "Approved under issuer VIP authorization handling.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "11",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "12",
+      "normalized_code": "12",
+      "label": "Invalid Transaction",
+      "description": "Transaction type or message fields are invalid for the target processor.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "13",
+      "normalized_code": "13",
+      "label": "Invalid Amount",
+      "description": "Requested authorization amount failed format or bounds validation.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "14",
+      "normalized_code": "14",
+      "label": "Invalid Card Number",
+      "description": "Primary account number does not exist or failed check-digit verification.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "15",
+      "normalized_code": "15",
+      "label": "No Such Issuer",
+      "description": "Card BIN could not be matched to a valid issuing institution.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "15",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "19",
+      "normalized_code": "19",
+      "label": "Re-Enter Transaction",
+      "description": "Upstream switch requested a clean resubmission of the transaction.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "19",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "21",
+      "normalized_code": "21",
+      "label": "No Action Taken",
+      "description": "Target reversal or lifecycle request could not match an open original authorization.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "21",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "25",
+      "normalized_code": "25",
+      "label": "Unable to Locate Record",
+      "description": "Referenced original transaction record could not be located on file.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "25",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "28",
+      "normalized_code": "28",
+      "label": "File Update File Locked Out",
+      "description": "File update record is locked out (file-maintenance response).",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "28",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "30",
+      "normalized_code": "30",
+      "label": "Format Error",
+      "description": "ISO 8583 message failed syntax or field formatting validation.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "39",
+      "normalized_code": "39",
+      "label": "No Credit Account",
+      "description": "No credit account is associated with the presented card.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "39",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "41",
+      "normalized_code": "41",
+      "label": "Lost Card",
+      "description": "Card was reported lost and permanently blocked.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "41",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "43",
+      "normalized_code": "43",
+      "label": "Stolen Card",
+      "description": "Card was reported stolen and permanently revoked.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "51",
+      "normalized_code": "51",
+      "label": "Insufficient Funds",
+      "description": "Available balance or credit is below the authorization total.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "52",
+      "normalized_code": "52",
+      "label": "No Checking Account",
+      "description": "Card has no linked checking account for the requested debit type.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "52",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "53",
+      "normalized_code": "53",
+      "label": "No Savings Account",
+      "description": "Card has no linked savings account for the requested debit type.",
+      "primary_canonical_id": "no_checking_or_savings_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "53",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "54",
+      "normalized_code": "54",
+      "label": "Expired Card",
+      "description": "Card expiration date has passed according to the issuer.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "55",
+      "normalized_code": "55",
+      "label": "Incorrect PIN",
+      "description": "Entered PIN failed verification at the issuer.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "57",
+      "normalized_code": "57",
+      "label": "Transaction Not Permitted to Cardholder",
+      "description": "Card program or issuer prohibits this merchant category or channel.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "58",
+      "normalized_code": "58",
+      "label": "Transaction Not Permitted to Terminal",
+      "description": "Acquirer terminal or merchant setup is not enabled for this transaction.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "59",
+      "normalized_code": "59",
+      "label": "Suspected Fraud",
+      "description": "Issuer risk engine declined the charge for suspected fraud.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "61",
+      "normalized_code": "61",
+      "label": "Exceeds Withdrawal Amount Limit",
+      "description": "Transaction exceeds single-charge or period dollar ceiling.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "62",
+      "normalized_code": "62",
+      "label": "Restricted Card",
+      "description": "Card is restricted, frozen, or invalid in the requested region/channel.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "63",
+      "normalized_code": "63",
+      "label": "Security Violation",
+      "description": "Security validation, CVV, or cryptographic check failed.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "65",
+      "normalized_code": "65",
+      "label": "Exceeds Withdrawal Frequency Limit",
+      "description": "Exceeds withdrawal frequency limit. (Mastercard reuses 65 for SCA soft declines in Europe — see mastercard.json.)",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [
+        {
+          "canonical_id": "sca_required",
+          "condition": "Mastercard card in the EEA/UK (PSD2 SCA soft decline)",
+          "weight": 0.85
+        }
+      ],
+      "mapping_confidence": "contextual",
+      "translation_fidelity": "broadened",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "75",
+      "normalized_code": "75",
+      "label": "Allowable PIN Tries Exceeded",
+      "description": "Maximum incorrect PIN entries reached; PIN is locked.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "91",
+      "normalized_code": "91",
+      "label": "Issuer or Switch Inoperative",
+      "description": "Issuing bank host or network switch was unreachable or timed out.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "92",
+      "normalized_code": "92",
+      "label": "Destination Cannot Be Found for Routing",
+      "description": "Network could not determine a valid destination for the BIN.",
+      "primary_canonical_id": "network_routing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "92",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "93",
+      "normalized_code": "93",
+      "label": "Transaction Violates Law",
+      "description": "Authorization blocked due to regulatory, sanctions, or compliance prohibition.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "narrowed",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "93",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "94",
+      "normalized_code": "94",
+      "label": "Duplicate Transmission",
+      "description": "Identical authorization message received within duplicate detection window.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "96",
+      "normalized_code": "96",
+      "label": "System Malfunction",
+      "description": "Internal system failure at processor, network, or issuing host.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "40",
+      "normalized_code": "40",
+      "label": "Requested Function Not Supported",
+      "description": "ISO 8583:1987: requested function not supported.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "40",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "56",
+      "normalized_code": "56",
+      "label": "No Card Record",
+      "description": "ISO 8583:1987: no card record.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "56",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "64",
+      "normalized_code": "64",
+      "label": "Original Amount Incorrect",
+      "description": "ISO 8583:1987: original amount incorrect.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "64",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "68",
+      "normalized_code": "68",
+      "label": "Response Received Too Late",
+      "description": "ISO 8583:1987: response received too late.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "68",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "90",
+      "normalized_code": "90",
+      "label": "Cutoff Is in Progress",
+      "description": "ISO 8583:1987: cutoff is in progress.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "90",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "iso8583_de39_1987",
+      "code": "34",
+      "normalized_code": "34",
+      "label": "Suspected Fraud, Pick-up",
+      "description": "ISO 8583:1987: suspected fraud, pick-up.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "34",
+      "provenance": {
+        "sources": [
+          {
+            "title": "NIBSS POS Interface Specification (ISO 8583:1987): DE39",
+            "url": "https://testdocs.nibss-plc.com.ng/pos/pos-interface-specifications-iso-8583-1987-version/data-element-definition-de39-de48"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

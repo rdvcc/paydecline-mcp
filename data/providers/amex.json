@@ -1,0 +1,821 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "amex",
+  "provider_display_name": "American Express Response Codes",
+  "official_total": null,
+  "sources_consulted": [
+    "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes",
+    "https://docs.antom.com/ac/ams/isocode",
+    "https://docs.stripe.com/declines/network-codes"
+  ],
+  "entries": [
+    {
+      "provider": "amex",
+      "code": "000",
+      "normalized_code": "000",
+      "label": "Approved",
+      "description": "American Express 3-digit response code 000: Approved.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "single_secondary_source",
+        "checked_at": "2026-12-12",
+        "verification_note": "Only Worldpay lists this code among the sources checked."
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "002",
+      "normalized_code": "002",
+      "label": "Approved Partial",
+      "description": "American Express 3-digit response code 002: Approved Partial.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Antom Docs: ISO response codes",
+            "url": "https://docs.antom.com/ac/ams/isocode"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "100",
+      "normalized_code": "100",
+      "label": "Deny (Do Not Honor)",
+      "description": "American Express 3-digit response code 100: Deny (Do Not Honor).",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "101",
+      "normalized_code": "101",
+      "label": "Expired Card",
+      "description": "American Express 3-digit response code 101: Expired Card.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "106",
+      "normalized_code": "106",
+      "label": "PIN Tries Exceeded",
+      "description": "American Express 3-digit response code 106: PIN Tries Exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "107",
+      "normalized_code": "107",
+      "label": "Please Call Issuer",
+      "description": "American Express 3-digit response code 107: Please Call Issuer.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Antom Docs: ISO response codes",
+            "url": "https://docs.antom.com/ac/ams/isocode"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "109",
+      "normalized_code": "109",
+      "label": "Invalid Merchant",
+      "description": "American Express 3-digit response code 109: Invalid Merchant.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "110",
+      "normalized_code": "110",
+      "label": "Invalid Amount",
+      "description": "American Express 3-digit response code 110: Invalid Amount.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "111",
+      "normalized_code": "111",
+      "label": "Invalid Account / Card Number",
+      "description": "American Express 3-digit response code 111: Invalid Account / Card Number.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "115",
+      "normalized_code": "115",
+      "label": "Requested Function Not Supported",
+      "description": "American Express 3-digit response code 115: Requested Function Not Supported.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "116",
+      "normalized_code": "116",
+      "label": "Not Sufficient Funds",
+      "description": "American Express 3-digit response code 116: Not Sufficient Funds.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "117",
+      "normalized_code": "117",
+      "label": "Invalid PIN",
+      "description": "American Express 3-digit response code 117: Invalid PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "119",
+      "normalized_code": "119",
+      "label": "Transaction Not Permitted to Cardmember",
+      "description": "American Express 3-digit response code 119: Transaction Not Permitted to Cardmember.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "121",
+      "normalized_code": "121",
+      "label": "Limit Exceeded",
+      "description": "American Express 3-digit response code 121: Limit Exceeded.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "61",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "122",
+      "normalized_code": "122",
+      "label": "Invalid Card Security Code (CID)",
+      "description": "American Express 3-digit response code 122: Invalid Card Security Code (CID).",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "125",
+      "normalized_code": "125",
+      "label": "Invalid Effective Date",
+      "description": "American Express 3-digit response code 125: Card Not Effective / Not Activated.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "130",
+      "normalized_code": "130",
+      "label": "Additional Customer Identification Required",
+      "description": "American Express 3-digit response code 130: Additional Customer Identification Required.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "181",
+      "normalized_code": "181",
+      "label": "Format Error",
+      "description": "American Express 3-digit response code 181: Format Error.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "183",
+      "normalized_code": "183",
+      "label": "Invalid Currency",
+      "description": "American Express 3-digit response code 183: Invalid Currency.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "187",
+      "normalized_code": "187",
+      "label": "Deny - New Card Issued",
+      "description": "American Express 3-digit response code 187: Deny - New Card Issued.",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "189",
+      "normalized_code": "189",
+      "label": "Deny — Canceled or Closed Merchant/SE",
+      "description": "American Express action code 189: deny — the merchant / Service Establishment is canceled or closed.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "200",
+      "normalized_code": "200",
+      "label": "Deny - Pick Up Card",
+      "description": "American Express 3-digit response code 200: Deny - Pick Up Card.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "900",
+      "normalized_code": "900",
+      "label": "Accepted — ATC Synchronization / Advice Accepted",
+      "description": "American Express action code 900: accepted (ATC synchronization / advice accepted). Not a reversal response.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "909",
+      "normalized_code": "909",
+      "label": "System Malfunction",
+      "description": "American Express 3-digit response code 909: System Malfunction.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "912",
+      "normalized_code": "912",
+      "label": "Card Issuer Timed Out / Unavailable",
+      "description": "American Express 3-digit response code 912: Card Issuer Timed Out / Unavailable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "001",
+      "normalized_code": "001",
+      "label": "Approve With ID",
+      "description": "American Express: approve with identification.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Antom Docs: ISO response codes",
+            "url": "https://docs.antom.com/ac/ams/isocode"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "190",
+      "normalized_code": "190",
+      "label": "National ID Mismatch",
+      "description": "American Express: national ID mismatch.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Worldpay Docs: Scheme response codes",
+            "url": "https://docs.worldpay.com/access/products/reference/refusal-response/scheme-codes"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "amex",
+      "code": "400",
+      "normalized_code": "400",
+      "label": "Reversal Accepted",
+      "description": "American Express: reversal accepted.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [
+        "amex"
+      ],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Antom Docs: ISO response codes",
+            "url": "https://docs.antom.com/ac/ams/isocode"
+          }
+        ],
+        "verification_status": "secondary_sources",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

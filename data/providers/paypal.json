@@ -1,0 +1,3129 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "paypal",
+  "provider_display_name": "PayPal Orders v2 Processor Responses",
+  "official_total": 154,
+  "sources_consulted": [
+    "https://developer.paypal.com/api/orders/v2/definitions/processor_response",
+    "https://github.com/paypal/paypal-rest-api-specifications/blob/main/openapi/checkout_orders_v2.json"
+  ],
+  "entries": [
+    {
+      "provider": "paypal",
+      "code": "0000",
+      "normalized_code": "0000",
+      "label": "Approved",
+      "description": "PayPal Orders v2 processor_response.response_code 0000: Approved.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "00",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "00N7",
+      "normalized_code": "00n7",
+      "label": "CVV2 Failure, Possible Retry With CVV",
+      "description": "PayPal Orders v2 processor_response.response_code 00N7: CVV2 Verification Failure.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0100",
+      "normalized_code": "0100",
+      "label": "Refer to Card Issuer",
+      "description": "PayPal Orders v2 processor_response.response_code 0100: Refer to Card Issuer.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "01",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0390",
+      "normalized_code": "0390",
+      "label": "Account Not Found",
+      "description": "PayPal Orders v2 processor_response.response_code 0390: Account Not Found.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0500",
+      "normalized_code": "0500",
+      "label": "Do Not Honor",
+      "description": "PayPal Orders v2 processor_response.response_code 0500: Do Not Honor.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0580",
+      "normalized_code": "0580",
+      "label": "Unauthorized Transaction",
+      "description": "PayPal Orders v2 processor_response.response_code 0580: Unauthorized Transaction.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0800",
+      "normalized_code": "0800",
+      "label": "Bad Response Reversal Required",
+      "description": "PayPal Orders v2 processor_response.response_code 0800: Bad Response Reversal Required.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "06",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0880",
+      "normalized_code": "0880",
+      "label": "Cryptographic Failure",
+      "description": "PayPal Orders v2 processor_response.response_code 0880: Cryptographic Failure.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0890",
+      "normalized_code": "0890",
+      "label": "Unacceptable PIN",
+      "description": "PayPal Orders v2 processor_response.response_code 0890: Unacceptable PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0960",
+      "normalized_code": "0960",
+      "label": "System Malfunction",
+      "description": "PayPal Orders v2 processor_response.response_code 0960: Pin Processing Error.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "0R00",
+      "normalized_code": "0r00",
+      "label": "Cancelled Payment",
+      "description": "PayPal Orders v2 processor_response.response_code 0R00: Cancelled Payment (R0).",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "R0",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1000",
+      "normalized_code": "1000",
+      "label": "Partial Authorization",
+      "description": "PayPal Orders v2 processor_response.response_code 1000: Partial Authorization.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "10",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "10BR",
+      "normalized_code": "10br",
+      "label": "Issuer Rejected",
+      "description": "PayPal Orders v2 processor_response.response_code 10BR: Issuer Rejected.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1300",
+      "normalized_code": "1300",
+      "label": "Invalid Data Format",
+      "description": "PayPal Orders v2 processor_response.response_code 1300: Invalid Data Format.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1310",
+      "normalized_code": "1310",
+      "label": "Invalid Amount",
+      "description": "PayPal Orders v2 processor_response.response_code 1310: Invalid Amount.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "13",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1312",
+      "normalized_code": "1312",
+      "label": "Invalid Transaction Card Issuer Acquirer",
+      "description": "PayPal Orders v2 processor_response.response_code 1312: Invalid Transaction Card Issuer Acquirer.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1317",
+      "normalized_code": "1317",
+      "label": "Invalid Capture Date",
+      "description": "PayPal Orders v2 processor_response.response_code 1317: Invalid Capture Date.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1320",
+      "normalized_code": "1320",
+      "label": "Invalid Currency Code",
+      "description": "PayPal Orders v2 processor_response.response_code 1320: Invalid Currency Code.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1330",
+      "normalized_code": "1330",
+      "label": "Invalid Account",
+      "description": "PayPal Orders v2 processor_response.response_code 1330: Invalid Account.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1335",
+      "normalized_code": "1335",
+      "label": "Invalid Account Recurring",
+      "description": "PayPal Orders v2 processor_response.response_code 1335: Invalid Account Recurring.",
+      "primary_canonical_id": "recurring_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1340",
+      "normalized_code": "1340",
+      "label": "Invalid Terminal",
+      "description": "PayPal Orders v2 processor_response.response_code 1340: Invalid Terminal.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1350",
+      "normalized_code": "1350",
+      "label": "Invalid Merchant",
+      "description": "PayPal Orders v2 processor_response.response_code 1350: Invalid Merchant.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1360",
+      "normalized_code": "1360",
+      "label": "Bad Processing Code",
+      "description": "PayPal Orders v2 processor_response.response_code 1360: Bad Processing Code.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1370",
+      "normalized_code": "1370",
+      "label": "Invalid MCC",
+      "description": "PayPal Orders v2 processor_response.response_code 1370: Invalid MCC.",
+      "primary_canonical_id": "mcc_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1380",
+      "normalized_code": "1380",
+      "label": "Invalid Expiration",
+      "description": "PayPal Orders v2 processor_response.response_code 1380: Invalid Expiration.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1382",
+      "normalized_code": "1382",
+      "label": "Invalid Card Verification Value",
+      "description": "PayPal Orders v2 processor_response.response_code 1382: Invalid Card Verification Value.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1384",
+      "normalized_code": "1384",
+      "label": "Invalid Life Cycle of Transaction",
+      "description": "PayPal Orders v2 processor_response.response_code 1384: Invalid Life Cycle of Transaction.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "79",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1390",
+      "normalized_code": "1390",
+      "label": "Invalid Order",
+      "description": "PayPal Orders v2 processor_response.response_code 1390: Invalid Order.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1393",
+      "normalized_code": "1393",
+      "label": "Transaction Cannot Be Completed",
+      "description": "PayPal Orders v2 processor_response.response_code 1393: Transaction Cannot Be Completed.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "93",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5100",
+      "normalized_code": "5100",
+      "label": "Generic Decline",
+      "description": "PayPal Orders v2 processor_response.response_code 5100: Generic Decline.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5110",
+      "normalized_code": "5110",
+      "label": "CVV2 Verification Failed",
+      "description": "PayPal Orders v2 processor_response.response_code 5110: CVV2 Verification Failed.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5120",
+      "normalized_code": "5120",
+      "label": "Insufficient Funds",
+      "description": "PayPal Orders v2 processor_response.response_code 5120: Insufficient Funds.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "51",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5130",
+      "normalized_code": "5130",
+      "label": "Invalid PIN",
+      "description": "PayPal Orders v2 processor_response.response_code 5130: Invalid PIN.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5135",
+      "normalized_code": "5135",
+      "label": "Declined PIN Try Limit Exceeded",
+      "description": "PayPal Orders v2 processor_response.response_code 5135: Declined PIN Try Limit Exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "75",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5140",
+      "normalized_code": "5140",
+      "label": "Card Closed",
+      "description": "PayPal Orders v2 processor_response.response_code 5140: Card Closed.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "46",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5150",
+      "normalized_code": "5150",
+      "label": "Pick Up Card Special Conditions",
+      "description": "PayPal Orders v2 processor_response.response_code 5150: Pick Up Card Special Conditions.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "07",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5160",
+      "normalized_code": "5160",
+      "label": "Unauthorized User",
+      "description": "PayPal Orders v2 processor_response.response_code 5160: Unauthorized User.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5170",
+      "normalized_code": "5170",
+      "label": "AVS Check Failed",
+      "description": "PayPal Orders v2 processor_response.response_code 5170: AVS Check Failed.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5180",
+      "normalized_code": "5180",
+      "label": "Invalid or Restricted Card",
+      "description": "PayPal Orders v2 processor_response.response_code 5180: Invalid or Restricted Card. Try another card; do not retry the same card.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5190",
+      "normalized_code": "5190",
+      "label": "Soft AVS",
+      "description": "PayPal Orders v2 processor_response.response_code 5190: Soft AVS.",
+      "primary_canonical_id": "avs_partial_or_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5200",
+      "normalized_code": "5200",
+      "label": "Duplicate Transaction",
+      "description": "PayPal Orders v2 processor_response.response_code 5200: Duplicate Transaction.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "94",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5210",
+      "normalized_code": "5210",
+      "label": "Invalid Transaction",
+      "description": "PayPal Orders v2 processor_response.response_code 5210: Invalid Transaction.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "12",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5400",
+      "normalized_code": "5400",
+      "label": "Expired Card",
+      "description": "PayPal Orders v2 processor_response.response_code 5400: Expired Card.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5500",
+      "normalized_code": "5500",
+      "label": "Incorrect PIN Reenter",
+      "description": "PayPal Orders v2 processor_response.response_code 5500: Incorrect PIN Reenter.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5650",
+      "normalized_code": "5650",
+      "label": "Strong Customer Authentication Required",
+      "description": "PayPal Orders v2 processor_response.response_code 5650: Strong Customer Authentication Required.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "1A",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5700",
+      "normalized_code": "5700",
+      "label": "Transaction Not Permitted Outside Business",
+      "description": "PayPal Orders v2 processor_response.response_code 5700: Transaction Not Permitted Outside Business.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "57",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5710",
+      "normalized_code": "5710",
+      "label": "Transaction Attempts Exceed Limit",
+      "description": "PayPal Orders v2 processor_response.response_code 5710: Transaction Attempts Exceed Limit.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5800",
+      "normalized_code": "5800",
+      "label": "Reversal Rejected",
+      "description": "PayPal Orders v2 processor_response.response_code 5800: Reversal Rejected.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5900",
+      "normalized_code": "5900",
+      "label": "Invalid Issue",
+      "description": "PayPal Orders v2 processor_response.response_code 5900: Invalid Issue.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "15",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5910",
+      "normalized_code": "5910",
+      "label": "Issuer Not Available Not Retriable",
+      "description": "PayPal Orders v2 processor_response.response_code 5910: Issuer Not Available Not Retriable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5920",
+      "normalized_code": "5920",
+      "label": "Issuer Not Available Retriable",
+      "description": "PayPal Orders v2 processor_response.response_code 5920: Issuer Not Available Retriable.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5930",
+      "normalized_code": "5930",
+      "label": "Card Not Activated",
+      "description": "PayPal Orders v2 processor_response.response_code 5930: Card Not Activated.",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "78",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "5950",
+      "normalized_code": "5950",
+      "label": "Updated Card Issued",
+      "description": "PayPal Orders v2 processor_response.response_code 5950: Updated Card Issued.",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "6300",
+      "normalized_code": "6300",
+      "label": "Account Not On File",
+      "description": "PayPal Orders v2 processor_response.response_code 6300: Account Not On File.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "7600",
+      "normalized_code": "7600",
+      "label": "Approved Non Capture",
+      "description": "PayPal Orders v2 processor_response.response_code 7600: Approved Non Capture.",
+      "primary_canonical_id": "account_verification_approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "85",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "7700",
+      "normalized_code": "7700",
+      "label": "3DS Error",
+      "description": "PayPal Orders v2 processor_response.response_code 7700: 3DS Error.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "7710",
+      "normalized_code": "7710",
+      "label": "Authentication Failed",
+      "description": "PayPal Orders v2 processor_response.response_code 7710: Authentication Failed.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "7800",
+      "normalized_code": "7800",
+      "label": "BIN Error",
+      "description": "PayPal Orders v2 processor_response.response_code 7800: BIN Error.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "7900",
+      "normalized_code": "7900",
+      "label": "PIN Error",
+      "description": "PayPal Orders v2 processor_response.response_code 7900: PIN Error.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "55",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8000",
+      "normalized_code": "8000",
+      "label": "Processor System Error",
+      "description": "PayPal Orders v2 processor_response.response_code 8000: Processor System Error.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8010",
+      "normalized_code": "8010",
+      "label": "Host Key Error",
+      "description": "PayPal Orders v2 processor_response.response_code 8010: Host Key Error.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8020",
+      "normalized_code": "8020",
+      "label": "Configuration Error",
+      "description": "PayPal Orders v2 processor_response.response_code 8020: Configuration Error.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8030",
+      "normalized_code": "8030",
+      "label": "Unsupported Operation",
+      "description": "PayPal Orders v2 processor_response.response_code 8030: Unsupported Operation.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "58",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8100",
+      "normalized_code": "8100",
+      "label": "Fatal Communication Error",
+      "description": "PayPal Orders v2 processor_response.response_code 8100: Fatal Communication Error.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8110",
+      "normalized_code": "8110",
+      "label": "Retriable Communication Error",
+      "description": "PayPal Orders v2 processor_response.response_code 8110: Retriable Communication Error.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "8220",
+      "normalized_code": "8220",
+      "label": "System Unavailable",
+      "description": "PayPal Orders v2 processor_response.response_code 8220: System Closed.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9100",
+      "normalized_code": "9100",
+      "label": "Declined Please Retry",
+      "description": "PayPal Orders v2 processor_response.response_code 9100: Declined Please Retry.",
+      "primary_canonical_id": "reenter_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "19",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9500",
+      "normalized_code": "9500",
+      "label": "Suspected Fraudulent",
+      "description": "PayPal Orders v2 processor_response.response_code 9500: Suspected Fraudulent.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "59",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9510",
+      "normalized_code": "9510",
+      "label": "Security Violation",
+      "description": "PayPal Orders v2 processor_response.response_code 9510: Security Violation.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "63",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9520",
+      "normalized_code": "9520",
+      "label": "Lost or Stolen Card",
+      "description": "PayPal Orders v2 processor_response.response_code 9520: Lost or Stolen Card.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "43",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9530",
+      "normalized_code": "9530",
+      "label": "Hold Call Center",
+      "description": "PayPal Orders v2 processor_response.response_code 9530: Hold Call Center.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "04",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9540",
+      "normalized_code": "9540",
+      "label": "Card Refused",
+      "description": "PayPal Orders v2 processor_response.response_code 9540: Card Refused.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "9600",
+      "normalized_code": "9600",
+      "label": "Unrecognized Response Code",
+      "description": "PayPal Orders v2 processor_response.response_code 9600: Unrecognized Response Code.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PCNR",
+      "normalized_code": "pcnr",
+      "label": "Contingencies Not Resolved",
+      "description": "PayPal Orders v2 processor_response.response_code PCNR: Contingencies Not Resolved.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PCVV",
+      "normalized_code": "pcvv",
+      "label": "CVV Failure",
+      "description": "PayPal Orders v2 processor_response.response_code PCVV: CVV Failure.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "N7",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAD",
+      "normalized_code": "ppad",
+      "label": "Billing Address Mismatch",
+      "description": "PayPal Orders v2 processor_response.response_code PPAD: Billing Address Mismatch.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPCE",
+      "normalized_code": "ppce",
+      "label": "CE Registration Incomplete",
+      "description": "PayPal Orders v2 processor_response.response_code PPCE: CE Registration Incomplete.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPD3",
+      "normalized_code": "ppd3",
+      "label": "3DS Authentication Error",
+      "description": "PayPal Orders v2 processor_response.response_code PPD3: 3DS Authentication Error.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPEF",
+      "normalized_code": "ppef",
+      "label": "Expired Funding Instrument",
+      "description": "PayPal Orders v2 processor_response.response_code PPEF: Expired Funding Instrument.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPEL",
+      "normalized_code": "ppel",
+      "label": "Frequency Limit Exceeded",
+      "description": "PayPal Orders v2 processor_response.response_code PPEL: Frequency Limit Exceeded.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "65",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPER",
+      "normalized_code": "pper",
+      "label": "Internal System Error",
+      "description": "PayPal Orders v2 processor_response.response_code PPER: Internal System Error.",
+      "primary_canonical_id": "system_malfunction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "96",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPEX",
+      "normalized_code": "ppex",
+      "label": "Expiry Date Invalid",
+      "description": "PayPal Orders v2 processor_response.response_code PPEX: Expiry Date Invalid.",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "54",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPFI",
+      "normalized_code": "ppfi",
+      "label": "Invalid Funding Instrument",
+      "description": "PayPal Orders v2 processor_response.response_code PPFI: Invalid Funding Instrument.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "14",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPFR",
+      "normalized_code": "ppfr",
+      "label": "Restricted Funding Instrument",
+      "description": "PayPal Orders v2 processor_response.response_code PPFR: Restricted Funding Instrument.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "62",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPFV",
+      "normalized_code": "ppfv",
+      "label": "Field Validation Failed",
+      "description": "PayPal Orders v2 processor_response.response_code PPFV: Field Validation Failed.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPII",
+      "normalized_code": "ppii",
+      "label": "Invalid Input Failure",
+      "description": "PayPal Orders v2 processor_response.response_code PPII: Invalid Input Failure.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "30",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPMC",
+      "normalized_code": "ppmc",
+      "label": "Blocked Mastercard",
+      "description": "PayPal Orders v2 processor_response.response_code PPMC: Blocked Mastercard.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPNL",
+      "normalized_code": "ppnl",
+      "label": "Network Frequency Limit Exceeded",
+      "description": "PayPal Orders v2 processor_response.response_code PPNL: Network Frequency Limit Exceeded.",
+      "primary_canonical_id": "excessive_retry_blocked",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPNT",
+      "normalized_code": "ppnt",
+      "label": "Network Error",
+      "description": "PayPal Orders v2 processor_response.response_code PPNT: Network Error.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "91",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPRE",
+      "normalized_code": "ppre",
+      "label": "Unsupported Refund On Pending BC",
+      "description": "PayPal Orders v2 processor_response.response_code PPRE: Unsupported Refund On Pending BC.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "19",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPRF",
+      "normalized_code": "pprf",
+      "label": "Invalid Parent Transaction Status",
+      "description": "PayPal Orders v2 processor_response.response_code PPRF: Invalid Parent Transaction Status.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPRR",
+      "normalized_code": "pprr",
+      "label": "Merchant Not Registered",
+      "description": "PayPal Orders v2 processor_response.response_code PPRR: Merchant Not Registered.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "03",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPSC",
+      "normalized_code": "ppsc",
+      "label": "ARC Score",
+      "description": "PayPal Orders v2 processor_response.response_code PPSC: ARC Score Risk Block.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPSE",
+      "normalized_code": "ppse",
+      "label": "Amex Denied",
+      "description": "PayPal Orders v2 processor_response.response_code PPSE: Amex Denied.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "raw_iso_de39_hint": "05",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPTE",
+      "normalized_code": "ppte",
+      "label": "Verification Token Expired",
+      "description": "PayPal Orders v2 processor_response.response_code PPTE: Verification Token Expired.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPTF",
+      "normalized_code": "pptf",
+      "label": "Invalid Trace Reference",
+      "description": "PayPal Orders v2 processor_response.response_code PPTF: Invalid Trace Reference.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPTI",
+      "normalized_code": "ppti",
+      "label": "Invalid Transaction ID",
+      "description": "PayPal Orders v2 processor_response.response_code PPTI: Invalid Transaction ID.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPTR",
+      "normalized_code": "pptr",
+      "label": "Verification Token Revoked",
+      "description": "PayPal Orders v2 processor_response.response_code PPTR: Verification Token Revoked.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPTV",
+      "normalized_code": "pptv",
+      "label": "Invalid Verification Token",
+      "description": "PayPal Orders v2 processor_response.response_code PPTV: Invalid Verification Token.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPUC",
+      "normalized_code": "ppuc",
+      "label": "Currency Code Unsupported",
+      "description": "PayPal Orders v2 processor_response.response_code PPUC: Currency Code Unsupported.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPUI",
+      "normalized_code": "ppui",
+      "label": "Unsupported Installment",
+      "description": "PayPal Orders v2 processor_response.response_code PPUI: Unsupported Installment.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPVC",
+      "normalized_code": "ppvc",
+      "label": "Validate Currency",
+      "description": "PayPal Orders v2 processor_response.response_code PPVC: Validate Currency.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPRN",
+      "normalized_code": "pprn",
+      "label": "Reattempt Not Permitted",
+      "description": "PayPal Orders v2 processor_response.response_code PPRN: Reattempt Not Permitted.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PP06",
+      "normalized_code": "pp06",
+      "label": "Account Closed",
+      "description": "PayPal Orders v2 processor_response.response_code PP06: Account Closed.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAB",
+      "normalized_code": "ppab",
+      "label": "Account Blocked By Issuer",
+      "description": "PayPal Orders v2 processor_response.response_code PPAB: Account Blocked By Issuer.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "1352",
+      "normalized_code": "1352",
+      "label": "Restricted Or Inactive Account",
+      "description": "PayPal Orders v2 processor_response.response_code 1352: Restricted Or Inactive Account.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPDT",
+      "normalized_code": "ppdt",
+      "label": "Decline Threshold Breach",
+      "description": "PayPal Orders v2 processor_response.response_code PPDT: Decline Threshold Breach.",
+      "primary_canonical_id": "excessive_retry_blocked",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAX",
+      "normalized_code": "ppax",
+      "label": "Amount Exceeded",
+      "description": "PayPal Orders v2 processor_response.response_code PPAX: Amount Exceeded.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPCU",
+      "normalized_code": "ppcu",
+      "label": "Currency Used Invalid",
+      "description": "PayPal Orders v2 processor_response.response_code PPCU: Currency Used Invalid.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPCT",
+      "normalized_code": "ppct",
+      "label": "Card Type Unsupported",
+      "description": "PayPal Orders v2 processor_response.response_code PPCT: Card Type Unsupported.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAV",
+      "normalized_code": "ppav",
+      "label": "ARC AVS",
+      "description": "PayPal Orders v2 processor_response.response_code PPAV: ARC AVS.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPC2",
+      "normalized_code": "ppc2",
+      "label": "ARC CVV",
+      "description": "PayPal Orders v2 processor_response.response_code PPC2: ARC CVV.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAG",
+      "normalized_code": "ppag",
+      "label": "Adult Gaming Unsupported",
+      "description": "PayPal Orders v2 processor_response.response_code PPAG: Adult Gaming Unsupported.",
+      "primary_canonical_id": "mcc_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPCO",
+      "normalized_code": "ppco",
+      "label": "Country",
+      "description": "PayPal Orders v2 processor_response.response_code PPCO: Country.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPAE",
+      "normalized_code": "ppae",
+      "label": "Amex Disabled",
+      "description": "PayPal Orders v2 processor_response.response_code PPAE: Amex Disabled.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPDI",
+      "normalized_code": "ppdi",
+      "label": "Diners Reject",
+      "description": "PayPal Orders v2 processor_response.response_code PPDI: Diners Reject.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "paypal",
+      "code": "PPQC",
+      "normalized_code": "ppqc",
+      "label": "Quasi Cash Unsupported",
+      "description": "PayPal Orders v2 processor_response.response_code PPQC: Quasi Cash Unsupported.",
+      "primary_canonical_id": "mcc_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "PayPal Orders v2 API: processor_response",
+            "url": "https://developer.paypal.com/api/orders/v2/definitions/processor_response"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "provider": {
+      "type": "string",
+      "enum": [
+        "iso8583_de39_1987",
+        "iso8583_de39_2023",
+        "visa",
+        "mastercard",
+        "mastercard_mac",
+        "amex",
+        "discover_jcb_upi",
+        "stripe",
+        "adyen",
+        "braintree",
+        "paypal",
+        "checkout_com",
+        "square",
+        "paddle",
+        "avs",
+        "cvv2",
+        "emv_3ds2"
+      ]
+    },
+    "code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "normalized_code": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "sub_protocol": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "label": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 140
+    },
+    "description": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 420
+    },
+    "primary_canonical_id": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9_]{2,63}$"
+    },
+    "secondary_canonical_ids": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "canonical_id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{2,63}$"
+          },
+          "condition": {
+            "type": "string",
+            "minLength": 4,
+            "maxLength": 200
+          },
+          "weight": {
+            "type": "number",
+            "minimum": 0.05,
+            "maximum": 0.95
+          }
+        },
+        "required": [
+          "canonical_id",
+          "condition",
+          "weight"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "mapping_confidence": {
+      "type": "string",
+      "enum": [
+        "exact",
+        "high",
+        "moderate",
+        "contextual"
+      ]
+    },
+    "translation_fidelity": {
+      "type": "string",
+      "enum": [
+        "lossless",
+        "narrowed",
+        "broadened",
+        "approximate"
+      ]
+    },
+    "raw_iso_de39_hint": {
+      "anyOf": [
+        {
+          "type": "string",
+          "maxLength": 12
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "visa_retry_category": {
+      "anyOf": [
+        {
+          "anyOf": [
+            {
+              "type": "number",
+              "const": 1
+            },
+            {
+              "type": "number",
+              "const": 2
+            },
+            {
+              "type": "number",
+              "const": 3
+            },
+            {
+              "type": "number",
+              "const": 4
+            }
+          ]
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "network_scope": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "region_scope": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "aliases": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "collision_warnings": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "network_scope": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 80
+          },
+          "warning": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 320
+          }
+        },
+        "required": [
+          "network_scope",
+          "warning"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "status": {
+      "default": "active",
+      "type": "string",
+      "enum": [
+        "active",
+        "deprecated",
+        "conditional"
+      ]
+    },
+    "effective_date": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+    },
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "sources": {
+          "minItems": 1,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "title": {
+                "type": "string",
+                "minLength": 3,
+                "maxLength": 160
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "snapshot_ref": {
+                "type": "string",
+                "minLength": 4,
+                "maxLength": 120
+              }
+            },
+            "required": [
+              "title",
+              "url"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "official_source",
+            "secondary_sources",
+            "single_secondary_source",
+            "conflicting_sources",
+            "partially_reviewed"
+          ]
+        },
+        "verification_note": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 400
+        },
+        "checked_at": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      },
+      "required": [
+        "sources",
+        "verification_status",
+        "checked_at"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "provider",
+    "code",
+    "normalized_code",
+    "label",
+    "description",
+    "primary_canonical_id",
+    "secondary_canonical_ids",
+    "mapping_confidence",
+    "translation_fidelity",
+    "network_scope",
+    "region_scope",
+    "aliases",
+    "collision_warnings",
+    "status",
+    "provenance"
+  ],
+  "additionalProperties": false
+}

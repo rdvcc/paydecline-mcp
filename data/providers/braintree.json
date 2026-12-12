@@ -1,0 +1,3460 @@
+{
+  "schema_version": "1.0.0",
+  "provider": "braintree",
+  "provider_display_name": "Braintree Authorization & Gateway Rejections",
+  "official_total": 117,
+  "sources_consulted": [
+    "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses",
+    "https://developer.paypal.com/braintree/articles/control-panel/transactions/gateway-rejections",
+    "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+  ],
+  "entries": [
+    {
+      "provider": "braintree",
+      "code": "1000",
+      "normalized_code": "1000",
+      "label": "Approved",
+      "description": "Authorized by the processor.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "1001",
+      "normalized_code": "1001",
+      "label": "Approved. Check customer ID",
+      "description": "Authorized; verify customer ID.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "1002",
+      "normalized_code": "1002",
+      "label": "Processed",
+      "description": "Processed. Assigned to certain refunds, credits and voice authorizations submitted for settlement without authorization.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "1003",
+      "normalized_code": "1003",
+      "label": "Approved with Risk",
+      "description": "Approved with risk: the account can be used, but some customer data does not match bank records.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "1004",
+      "normalized_code": "1004",
+      "label": "Approved for Partial Amount",
+      "description": "Approved for less than the requested amount.",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "1005",
+      "normalized_code": "1005",
+      "label": "Auth Declined but Settlement Captured",
+      "description": "The refund authorization was declined but the refund was still submitted for settlement.",
+      "primary_canonical_id": "approved",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2000",
+      "normalized_code": "2000",
+      "label": "Do Not Honor",
+      "description": "The customer's bank is unwilling to accept the transaction; generic decline. The customer must contact their bank.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2001",
+      "normalized_code": "2001",
+      "label": "Insufficient Funds",
+      "description": "Not enough funds at the time of the attempt; may succeed later.",
+      "primary_canonical_id": "insufficient_funds",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2002",
+      "normalized_code": "2002",
+      "label": "Limit Exceeded",
+      "description": "The transaction exceeds the account's withdrawal limit.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2003",
+      "normalized_code": "2003",
+      "label": "Cardholder's Activity Limit Exceeded",
+      "description": "The transaction exceeds the account's activity limit.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2004",
+      "normalized_code": "2004",
+      "label": "Expired Card",
+      "description": "The card is expired; use another payment method.",
+      "primary_canonical_id": "expired_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2005",
+      "normalized_code": "2005",
+      "label": "Invalid Credit Card Number",
+      "description": "The customer entered an invalid card number (typo).",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2006",
+      "normalized_code": "2006",
+      "label": "Invalid Expiration Date",
+      "description": "The customer entered an invalid expiration date (typo).",
+      "primary_canonical_id": "invalid_expiry_date",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2007",
+      "normalized_code": "2007",
+      "label": "No Account",
+      "description": "The submitted card number is not on file with the issuer.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2008",
+      "normalized_code": "2008",
+      "label": "Card Account Length Error",
+      "description": "The submitted card number has the wrong number of digits.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2009",
+      "normalized_code": "2009",
+      "label": "No Such Issuer",
+      "description": "Issuer not found; may also indicate a connectivity error.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2010",
+      "normalized_code": "2010",
+      "label": "Card Issuer Declined CVV",
+      "description": "The customer entered an invalid security code.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2011",
+      "normalized_code": "2011",
+      "label": "Voice Authorization Required",
+      "description": "The bank wants the merchant to obtain voice authorization; a new payment method is advised.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2012",
+      "normalized_code": "2012",
+      "label": "Processor Declined – Possible Lost Card",
+      "description": "The card has likely been reported lost.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2013",
+      "normalized_code": "2013",
+      "label": "Processor Declined – Possible Stolen Card",
+      "description": "The card has likely been reported stolen.",
+      "primary_canonical_id": "stolen_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2014",
+      "normalized_code": "2014",
+      "label": "Processor Declined – Fraud Suspected",
+      "description": "The customer's bank suspects fraud.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2015",
+      "normalized_code": "2015",
+      "label": "Transaction Not Allowed",
+      "description": "The customer's bank declined the transaction for unspecified reasons.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2016",
+      "normalized_code": "2016",
+      "label": "Duplicate Transaction",
+      "description": "The transaction appears to duplicate a previous one and was blocked.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2017",
+      "normalized_code": "2017",
+      "label": "Cardholder Stopped Billing",
+      "description": "The customer requested cancellation of a single transaction; contact them for details.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2018",
+      "normalized_code": "2018",
+      "label": "Cardholder Stopped All Billing",
+      "description": "The customer requested cancellation of recurring billing / the subscription.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2019",
+      "normalized_code": "2019",
+      "label": "Invalid Transaction",
+      "description": "The customer's bank declined; the card does not support this transaction type.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2020",
+      "normalized_code": "2020",
+      "label": "Violation",
+      "description": "The customer must contact their bank for more information.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2021",
+      "normalized_code": "2021",
+      "label": "Security Violation",
+      "description": "The customer's bank declined, possibly over a fraud concern.",
+      "primary_canonical_id": "security_violation",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2022",
+      "normalized_code": "2022",
+      "label": "Declined – Updated Cardholder Available",
+      "description": "The submitted card has expired or been lost and replaced; obtain the updated card details.",
+      "primary_canonical_id": "new_account_info_available",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2023",
+      "normalized_code": "2023",
+      "label": "Processor Does Not Support This Feature",
+      "description": "Your account can't process transactions with this feature (for example 3DS or Level 2/3 data).",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2024",
+      "normalized_code": "2024",
+      "label": "Card Type Not Enabled",
+      "description": "Your account isn't enabled to process this card type.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2025",
+      "normalized_code": "2025",
+      "label": "Set Up Error – Merchant",
+      "description": "Merchant set-up error; possible connectivity or set-up issue.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2026",
+      "normalized_code": "2026",
+      "label": "Invalid Merchant ID",
+      "description": "Invalid merchant ID; if persistent, possible connectivity or set-up issue.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2027",
+      "normalized_code": "2027",
+      "label": "Set Up Error – Amount",
+      "description": "Set-up problem processing the transaction amount (rare).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2028",
+      "normalized_code": "2028",
+      "label": "Set Up Error – Hierarchy",
+      "description": "Account set-up (hierarchy) issue; contact Braintree.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2029",
+      "normalized_code": "2029",
+      "label": "Set Up Error – Card",
+      "description": "Problem with the submitted card (set-up error).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2030",
+      "normalized_code": "2030",
+      "label": "Set Up Error – Terminal",
+      "description": "Account set-up (terminal) issue; contact Braintree.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2031",
+      "normalized_code": "2031",
+      "label": "Encryption Error",
+      "description": "The cardholder's bank does not support $0.00 card verifications; enable the retry-all-failed-$0 setting.",
+      "primary_canonical_id": "zero_dollar_verification_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2032",
+      "normalized_code": "2032",
+      "label": "Surcharge Not Permitted",
+      "description": "Surcharge amount is not permitted on this card.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2033",
+      "normalized_code": "2033",
+      "label": "Inconsistent Data",
+      "description": "Error communicating with the processor (inconsistent data).",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2034",
+      "normalized_code": "2034",
+      "label": "No Action Taken",
+      "description": "An error occurred and the transaction was not completed; retry.",
+      "primary_canonical_id": "processing_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2035",
+      "normalized_code": "2035",
+      "label": "Partial Approval For Amount In Group III Version",
+      "description": "The customer's bank approved less than the requested amount (Group III).",
+      "primary_canonical_id": "partial_approval",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2036",
+      "normalized_code": "2036",
+      "label": "Authorization could not be found",
+      "description": "Error processing the authorization; the processor may not allow this action.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2037",
+      "normalized_code": "2037",
+      "label": "Already Reversed",
+      "description": "The indicated authorization has already been reversed.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2038",
+      "normalized_code": "2038",
+      "label": "Processor Declined",
+      "description": "The customer's bank is unwilling to accept the transaction; reasons vary. The customer should contact their bank.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2039",
+      "normalized_code": "2039",
+      "label": "Invalid Authorization Code",
+      "description": "The authorization code was not found or not provided.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2040",
+      "normalized_code": "2040",
+      "label": "Invalid Store",
+      "description": "Possible account configuration issue (invalid store).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2041",
+      "normalized_code": "2041",
+      "label": "Declined – Call For Approval",
+      "description": "The card requires the customer to obtain approval through their bank.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2042",
+      "normalized_code": "2042",
+      "label": "Invalid Client ID",
+      "description": "Possible account configuration issue (invalid client ID).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2043",
+      "normalized_code": "2043",
+      "label": "Error – Do Not Retry, Call Issuer",
+      "description": "The card-issuing bank will not allow this transaction. The customer must contact their bank.",
+      "primary_canonical_id": "do_not_retry_hard_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2044",
+      "normalized_code": "2044",
+      "label": "Declined – Call Issuer",
+      "description": "The card-issuing bank declined; the customer should contact their bank if a retry fails.",
+      "primary_canonical_id": "call_issuer",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2045",
+      "normalized_code": "2045",
+      "label": "Invalid Merchant Number",
+      "description": "Account set-up issue (invalid merchant number).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2046",
+      "normalized_code": "2046",
+      "label": "Declined",
+      "description": "The customer's bank is unwilling to accept the transaction; for PayPal transactions, the customer contacts PayPal.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2047",
+      "normalized_code": "2047",
+      "label": "Call Issuer. Pick Up Card",
+      "description": "The customer's card has been reported lost or stolen; obtain a different payment method. Mastercard prohibits retries on 2047.",
+      "primary_canonical_id": "pickup_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2048",
+      "normalized_code": "2048",
+      "label": "Invalid Amount",
+      "description": "The authorized amount is zero, unreadable or too large.",
+      "primary_canonical_id": "invalid_amount",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2049",
+      "normalized_code": "2049",
+      "label": "Invalid SKU Number",
+      "description": "A non-numeric SKU value was sent.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2050",
+      "normalized_code": "2050",
+      "label": "Invalid Credit Plan",
+      "description": "Possible card or issuer issue (invalid credit plan); use another method.",
+      "primary_canonical_id": "card_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2051",
+      "normalized_code": "2051",
+      "label": "Credit Card Number does not match method of payment",
+      "description": "Card number does not match the method of payment, or a temporary issue.",
+      "primary_canonical_id": "invalid_card_number",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2052",
+      "normalized_code": "2052",
+      "label": "Invalid level III Purchase",
+      "description": "Level III data is inaccurate or missing.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2053",
+      "normalized_code": "2053",
+      "label": "Card reported as lost or stolen",
+      "description": "The card was reported lost or stolen.",
+      "primary_canonical_id": "lost_card",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2054",
+      "normalized_code": "2054",
+      "label": "Reversal amount does not match authorization amount",
+      "description": "The refund amount exceeds the original, or partial refunds are not allowed.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2055",
+      "normalized_code": "2055",
+      "label": "Invalid Transaction Division Number",
+      "description": "Contact Braintree support.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2056",
+      "normalized_code": "2056",
+      "label": "Transaction amount exceeds the transaction division limit",
+      "description": "Contact Braintree support.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2057",
+      "normalized_code": "2057",
+      "label": "Issuer or Cardholder has put a restriction on the card",
+      "description": "The issuer or cardholder has put a restriction on the card; the customer contacts the issuing bank.",
+      "primary_canonical_id": "card_restricted_or_frozen",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2058",
+      "normalized_code": "2058",
+      "label": "Merchant not Mastercard SecureCode enabled",
+      "description": "The card can't be processed because your account is not Mastercard SecureCode / 3D Secure enabled.",
+      "primary_canonical_id": "three_ds_unavailable_or_error",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2059",
+      "normalized_code": "2059",
+      "label": "Address Verification Failed",
+      "description": "PayPal couldn't verify the address; not eligible for Seller Protection.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2060",
+      "normalized_code": "2060",
+      "label": "Address Verification and Card Security Code Failed",
+      "description": "Both the AVS and CVV checks failed.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2061",
+      "normalized_code": "2061",
+      "label": "Invalid Transaction Data",
+      "description": "Possible temporary card or issuer issue; try a different card.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2062",
+      "normalized_code": "2062",
+      "label": "Invalid Tax Amount",
+      "description": "Possible temporary card or issuer issue; retry or use a different card.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2063",
+      "normalized_code": "2063",
+      "label": "PayPal Business Account preference resulted in the transaction failing",
+      "description": "Your PayPal Business account preferences block this payment type (for example eChecks or foreign currency).",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2064",
+      "normalized_code": "2064",
+      "label": "Invalid Currency Code",
+      "description": "Account configuration issue for this currency.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2065",
+      "normalized_code": "2065",
+      "label": "Refund Time Limit Exceeded",
+      "description": "PayPal refunds must be issued within 180 days.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2066",
+      "normalized_code": "2066",
+      "label": "PayPal Business Account Restricted",
+      "description": "Contact PayPal support to resolve the restriction on the Business account.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2067",
+      "normalized_code": "2067",
+      "label": "Authorization Expired",
+      "description": "The PayPal authorization is no longer valid.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2068",
+      "normalized_code": "2068",
+      "label": "PayPal Business Account Locked or Closed",
+      "description": "Contact PayPal support; the Business account is locked or closed.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2069",
+      "normalized_code": "2069",
+      "label": "PayPal Blocking Duplicate Order IDs",
+      "description": "A duplicate PayPal transaction (same order ID) was blocked.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2070",
+      "normalized_code": "2070",
+      "label": "PayPal Buyer Revoked Pre-Approved Payment Authorization",
+      "description": "The customer revoked the PayPal pre-approved payment authorization.",
+      "primary_canonical_id": "recurring_canceled",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2071",
+      "normalized_code": "2071",
+      "label": "PayPal Payee Account Invalid Or Does Not Have a Confirmed Email",
+      "description": "The customer has not finished PayPal account set-up or has no confirmed email.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2072",
+      "normalized_code": "2072",
+      "label": "PayPal Payee Email Incorrectly Formatted",
+      "description": "Typo or invalid PayPal account email.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2073",
+      "normalized_code": "2073",
+      "label": "PayPal Validation Error",
+      "description": "PayPal can't validate this transaction; contact support.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2074",
+      "normalized_code": "2074",
+      "label": "Funding Instrument In The PayPal Account Was Declined By The Processor Or Bank, Or It Can't Be Used For This Payment",
+      "description": "The payment method linked to the customer's PayPal account was declined; ask for another method.",
+      "primary_canonical_id": "generic_decline",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2075",
+      "normalized_code": "2075",
+      "label": "Payer Account Is Locked Or Closed",
+      "description": "The customer's PayPal account is locked or closed.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2076",
+      "normalized_code": "2076",
+      "label": "Payer Cannot Pay For This Transaction With PayPal",
+      "description": "The customer should contact PayPal; can occur when using your own business email.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2077",
+      "normalized_code": "2077",
+      "label": "Transaction Refused Due To PayPal Risk Model",
+      "description": "PayPal declined based on its risk model; contact PayPal support.",
+      "primary_canonical_id": "suspected_fraud",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2078",
+      "normalized_code": "2078",
+      "label": "Invalid Secure Payment Data",
+      "description": "PIN cryptographic error.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2079",
+      "normalized_code": "2079",
+      "label": "PayPal Merchant Account Configuration Error",
+      "description": "Contact Braintree to fix the PayPal merchant account configuration.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2080",
+      "normalized_code": "2080",
+      "label": "Invalid user credentials",
+      "description": "Invalid user credentials.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2081",
+      "normalized_code": "2081",
+      "label": "PayPal pending payments are not supported",
+      "description": "Braintree received an unsupported pending-verification status from PayPal; contact support.",
+      "primary_canonical_id": "transaction_not_permitted_terminal",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2082",
+      "normalized_code": "2082",
+      "label": "PayPal Domestic Transaction Required",
+      "description": "This transaction requires the customer to reside in the merchant's country.",
+      "primary_canonical_id": "cross_border_or_geo_restricted",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2083",
+      "normalized_code": "2083",
+      "label": "PayPal Phone Number Required",
+      "description": "The payer must provide a valid phone number.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2084",
+      "normalized_code": "2084",
+      "label": "PayPal Tax Info Required",
+      "description": "The customer must complete PayPal account and tax information.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2085",
+      "normalized_code": "2085",
+      "label": "PayPal Payee Blocked Transaction",
+      "description": "Your PayPal fraud settings block this payment; adjust under Block Payments.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2086",
+      "normalized_code": "2086",
+      "label": "PayPal Transaction Limit Exceeded",
+      "description": "The settings on the customer's PayPal account are below the amount; the customer contacts PayPal.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2087",
+      "normalized_code": "2087",
+      "label": "PayPal reference transactions not enabled for your account",
+      "description": "PayPal API permissions for reference transactions are missing; contact PayPal support.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2088",
+      "normalized_code": "2088",
+      "label": "Currency not enabled for your PayPal seller account",
+      "description": "This currency is not enabled for your PayPal seller account; update the PayPal profile.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2089",
+      "normalized_code": "2089",
+      "label": "PayPal payee email permission denied for this request",
+      "description": "PayPal API permissions are not set between the accounts.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2090",
+      "normalized_code": "2090",
+      "label": "PayPal or Venmo account not configured to refund more than settled amount",
+      "description": "Your PayPal or Venmo account can't refund more than the settled amount; contact PayPal support.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2091",
+      "normalized_code": "2091",
+      "label": "Currency of this transaction must match currency of your PayPal account",
+      "description": "Your PayPal account can only process transactions in its home-country currency.",
+      "primary_canonical_id": "currency_not_supported",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2092",
+      "normalized_code": "2092",
+      "label": "No Data Found - Try Another Verification Method",
+      "description": "The processor can't give a definitive answer about the bank account; try another US bank verification method.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2093",
+      "normalized_code": "2093",
+      "label": "PayPal payment method is invalid",
+      "description": "The PayPal payment method has expired or been canceled.",
+      "primary_canonical_id": "invalid_account",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2094",
+      "normalized_code": "2094",
+      "label": "PayPal payment has already been completed",
+      "description": "PayPal calls were made out of sequence; the payment has already been completed.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2095",
+      "normalized_code": "2095",
+      "label": "PayPal refund is not allowed after partial refund",
+      "description": "After a partial PayPal refund, only partial refunds are allowed.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2096",
+      "normalized_code": "2096",
+      "label": "PayPal buyer account can't be the same as the seller account",
+      "description": "Buyer and seller PayPal accounts are identical.",
+      "primary_canonical_id": "transaction_not_permitted_cardholder",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2097",
+      "normalized_code": "2097",
+      "label": "PayPal authorization amount limit exceeded",
+      "description": "The PayPal authorization amount exceeds the order limit.",
+      "primary_canonical_id": "amount_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2098",
+      "normalized_code": "2098",
+      "label": "PayPal authorization count limit exceeded",
+      "description": "Too many authorizations on the PayPal order.",
+      "primary_canonical_id": "velocity_limit_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2099",
+      "normalized_code": "2099",
+      "label": "Cardholder Authentication Required",
+      "description": "The customer's bank requires 3D Secure; authenticate, then retry.",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2100",
+      "normalized_code": "2100",
+      "label": "PayPal channel initiated billing not enabled for your account",
+      "description": "PayPal permissions for channel-initiated billing are missing; contact PayPal support.",
+      "primary_canonical_id": "invalid_merchant",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2101",
+      "normalized_code": "2101",
+      "label": "Additional authorization required",
+      "description": "This transaction requires additional customer credentials (for example inserting the chip).",
+      "primary_canonical_id": "sca_required",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2102",
+      "normalized_code": "2102",
+      "label": "Incorrect PIN",
+      "description": "The entered PIN was incorrect.",
+      "primary_canonical_id": "pin_incorrect",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2103",
+      "normalized_code": "2103",
+      "label": "PIN try exceeded",
+      "description": "The allowable number of PIN tries was exceeded.",
+      "primary_canonical_id": "pin_tries_exceeded",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2104",
+      "normalized_code": "2104",
+      "label": "Offline Issuer Declined",
+      "description": "The transaction was declined offline by the issuer; the customer contacts their bank.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2105",
+      "normalized_code": "2105",
+      "label": "Cannot Authorize at this time (Life cycle)",
+      "description": "The transaction is refused due to invalid card data. Try again later.",
+      "primary_canonical_id": "authorization_expired_or_invalid_lifecycle",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2106",
+      "normalized_code": "2106",
+      "label": "Cannot Authorize at this time (Policy)",
+      "description": "The transaction is refused for a policy reason. Try again later.",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2107",
+      "normalized_code": "2107",
+      "label": "Card Not Activated",
+      "description": "The transaction is from a new cardholder and the card has not been properly unblocked.",
+      "primary_canonical_id": "card_not_activated",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2108",
+      "normalized_code": "2108",
+      "label": "Closed Card",
+      "description": "The account is closed. Re-validate the account number; do not reattempt with the same PAN or token.",
+      "primary_canonical_id": "account_closed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "3000",
+      "normalized_code": "3000",
+      "label": "Processor Network Unavailable – Try Again",
+      "description": "Possible back-end processor network problem rather than a payment-method issue; retry.",
+      "primary_canonical_id": "issuer_unavailable",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "high",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "processor_response",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:application_incomplete",
+      "normalized_code": "gateway:application_incomplete",
+      "label": "Gateway Rejection: Application Incomplete",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'application_incomplete'.",
+      "primary_canonical_id": "invalid_transaction_format",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "application_incomplete"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:avs",
+      "normalized_code": "gateway:avs",
+      "label": "Gateway Rejection: AVS Mismatch",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'avs'.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "avs"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:cvv",
+      "normalized_code": "gateway:cvv",
+      "label": "Gateway Rejection: CVV Mismatch",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'cvv'.",
+      "primary_canonical_id": "cvv_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "cvv"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:avs_and_cvv",
+      "normalized_code": "gateway:avs_and_cvv",
+      "label": "Gateway Rejection: AVS and CVV Mismatch",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'avs_and_cvv'.",
+      "primary_canonical_id": "avs_mismatch",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "avs_and_cvv"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:duplicate",
+      "normalized_code": "gateway:duplicate",
+      "label": "Gateway Rejection: Duplicate Transaction",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'duplicate'.",
+      "primary_canonical_id": "duplicate_transaction",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "duplicate"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:fraud",
+      "normalized_code": "gateway:fraud",
+      "label": "Gateway Rejection: Fraud Filter",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'fraud'.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "fraud"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:risk_threshold",
+      "normalized_code": "gateway:risk_threshold",
+      "label": "Gateway Rejection: Risk Threshold",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'risk_threshold'.",
+      "primary_canonical_id": "merchant_risk_block",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "risk_threshold"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:three_d_secure",
+      "normalized_code": "gateway:three_d_secure",
+      "label": "Gateway Rejection: 3D Secure Failed",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'three_d_secure'.",
+      "primary_canonical_id": "three_ds_authentication_failed",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "three_d_secure"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:token_issuance",
+      "normalized_code": "gateway:token_issuance",
+      "label": "Gateway Rejection: Token Issuance Failed",
+      "description": "Braintree gateway-level pre/post-auth rejection reason 'token_issuance'.",
+      "primary_canonical_id": "cryptogram_or_token_invalid",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "exact",
+      "translation_fidelity": "lossless",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [
+        "token_issuance"
+      ],
+      "collision_warnings": [],
+      "status": "active",
+      "sub_protocol": "gateway_rejection",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "2109-2999",
+      "normalized_code": "2109-2999",
+      "sub_protocol": "processor_response",
+      "label": "Processor Declined",
+      "description": "The customer's bank is unwilling to accept the transaction. The customer should contact their bank for details on this generic decline (soft decline range).",
+      "primary_canonical_id": "do_not_honor",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "Braintree Docs: Authorization responses",
+            "url": "https://developer.paypal.com/braintree/docs/reference/general/processor-responses/authorization-responses"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    },
+    {
+      "provider": "braintree",
+      "code": "gateway:excessive_retry",
+      "normalized_code": "gateway:excessive_retry",
+      "sub_protocol": "gateway_rejection",
+      "label": "Gateway Rejection: Excessive Retry",
+      "description": "Braintree gateway_rejection_reason 'excessive_retry'.",
+      "primary_canonical_id": "excessive_retry_blocked",
+      "secondary_canonical_ids": [],
+      "mapping_confidence": "moderate",
+      "translation_fidelity": "approximate",
+      "network_scope": [],
+      "region_scope": [],
+      "aliases": [],
+      "collision_warnings": [],
+      "status": "active",
+      "provenance": {
+        "sources": [
+          {
+            "title": "braintree_python SDK: transaction.py",
+            "url": "https://github.com/braintree/braintree_python/blob/master/braintree/transaction.py"
+          }
+        ],
+        "verification_status": "official_source",
+        "checked_at": "2026-12-12"
+      }
+    }
+  ]
+}
