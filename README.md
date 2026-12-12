@@ -1,5 +1,7 @@
 # PayDecline MCP (`paydecline-mcp`)
 
+[![PayDecline MCP MCP server – quality and maintenance score on Glama](https://glama.ai/mcp/servers/rdvcc/paydecline-mcp/badges/score.svg)](https://glama.ai/mcp/servers/rdvcc/paydecline-mcp)
+
 > **Interactive Online Lookup:** [PayDecline Diagnostics Tool](https://rdvcc.com/en/tools/paydecline) · **Full Troubleshooting Guide:** [Payment Declined Guide](https://rdvcc.com/en/guides/payment-failed)
 
 Offline-first, zero-key, **read-only** payment decline diagnostic engine, CLI, and **Model Context Protocol (MCP)** server covering <!-- stats:start -->59 canonical decline reasons, 853 code entries across 17 registries, and 18 composite multi-signal rules<!-- stats:end -->. Counts are the entries included in this dataset, not the networks' or gateways' full official lists; each entry carries its own verification status.
@@ -24,6 +26,10 @@ Add to **Claude Desktop**, **Cursor**, **Claude Code**, or any MCP client:
   }
 }
 ```
+
+## Glama Listing
+
+The [PayDecline MCP listing on Glama](https://glama.ai/mcp/servers/rdvcc/paydecline-mcp) shows the server's tools and its quality score. You can also try MCP servers online with Glama's [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
 
 ## Available Read-Only MCP Tools
 
